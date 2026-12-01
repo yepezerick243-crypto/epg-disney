@@ -18,14 +18,16 @@ from difflib import SequenceMatcher
 
 PAIS = "co"
 
-CANAL_ID = "DCLA.multicountry"
+CANAL_ID_ANTERIOR = "DCLA.multicountry"
+CANAL_ID = "DisneyChannelLatinAmerica.ar@Panregional"
+
 CANAL_NOMBRE = "Disney Channel Multicountry"
 
 URL_BASE = "https://mi.tv/co/async/channel/disney-multicountry"
 
 LOGO = (
-    "https://upload.wikimedia.org/wikipedia/commons/"
-    "3/38/Disney_channel_2019.png"
+    "https://commons.wikimedia.org/wiki/"
+    "Special:FilePath/2025_Disney_Channel_logo.svg?width=512"
 )
 
 ZONA_HORARIA = ZoneInfo("America/Guayaquil")
@@ -363,6 +365,41 @@ def extraer_datos_episodio(subtitulo):
 
 
 # ==========================================================
+# CONSTRUIR DESCRIPCIÓN DEL EPISODIO
+# ==========================================================
+
+def construir_descripcion(
+    temporada,
+    episodio,
+    nombre_episodio,
+    sinopsis
+):
+    partes = []
+
+    if temporada and episodio:
+
+        encabezado = (
+            f"Temporada {temporada} "
+            f"Episodio {episodio}"
+        )
+
+        if nombre_episodio:
+            encabezado += (
+                f" — {nombre_episodio}"
+            )
+
+        partes.append(encabezado)
+
+    elif nombre_episodio:
+        partes.append(nombre_episodio)
+
+    if sinopsis:
+        partes.append(limpiar(sinopsis))
+
+    return "\n".join(partes)
+
+
+# ==========================================================
 # TVMAZE: CORRECCIÓN SEGURA DE EPISODIOS
 # ==========================================================
 
@@ -520,7 +557,6 @@ def extraer_programas(html, fecha):
 
         minutos_actuales = hora * 60 + minuto
 
-        # Detectar el cambio de día.
         if (
             ultima_hora is not None
             and minutos_actuales < ultima_hora
@@ -561,25 +597,17 @@ def extraer_programas(html, fecha):
                 nombre_episodio
             )
 
-        if temporada and episodio and nombre_episodio:
-            titulo_completo = (
-                f"{titulo} Temporada {temporada} "
-                f"Episodio {episodio} - {nombre_episodio}"
-            )
-
-        elif temporada and episodio:
-            titulo_completo = (
-                f"{titulo} Temporada {temporada} "
-                f"Episodio {episodio}"
-            )
-
-        else:
-            titulo_completo = titulo
+        descripcion = construir_descripcion(
+            temporada,
+            episodio,
+            nombre_episodio,
+            sinopsis
+        )
 
         programas.append({
             "inicio": inicio,
-            "titulo": limpiar(titulo_completo),
-            "sinopsis": sinopsis,
+            "titulo": limpiar(titulo),
+            "sinopsis": descripcion,
             "fecha_consulta": fecha
         })
 
@@ -612,9 +640,7 @@ def eliminar_duplicados(programas):
     duplicados = 0
 
     for programa in programas:
-        # La clave incluye fecha, hora, minutos y segundos.
-        # Dos días diferentes nunca se consideran duplicados
-        # aunque tengan exactamente la misma hora.
+
         clave = programa["inicio"]
 
         if clave not in unicos:
@@ -669,6 +695,68 @@ def crear_xml_vacio():
     return tv
 
 
+def preparar_canal(tv):
+    canales = tv.findall("channel")
+
+    canal_correcto = None
+
+    for canal in canales:
+
+        identificador = canal.get("id", "")
+
+        if identificador in (
+            CANAL_ID,
+            CANAL_ID_ANTERIOR
+        ):
+            if canal_correcto is None:
+                canal_correcto = canal
+            else:
+                tv.remove(canal)
+
+    if canal_correcto is None:
+        canal_correcto = ET.SubElement(
+            tv,
+            "channel",
+            {"id": CANAL_ID}
+        )
+
+    # Actualizar el ID del canal anterior.
+    canal_correcto.set("id", CANAL_ID)
+
+    # Actualizar el nombre.
+    display_name = canal_correcto.find("display-name")
+
+    if display_name is None:
+        display_name = ET.SubElement(
+            canal_correcto,
+            "display-name"
+        )
+
+    display_name.text = CANAL_NOMBRE
+
+    # Actualizar el logo.
+    icono = canal_correcto.find("icon")
+
+    if icono is None:
+        icono = ET.SubElement(
+            canal_correcto,
+            "icon"
+        )
+
+    icono.set("src", LOGO)
+
+    # Migrar también los programas del ID anterior.
+    for programa in tv.findall("programme"):
+
+        if programa.get("channel") in (
+            CANAL_ID,
+            CANAL_ID_ANTERIOR
+        ):
+            programa.set("channel", CANAL_ID)
+
+    return canal_correcto
+
+
 def cargar_xml():
     if not ARCHIVO_XML.exists():
         print("No existe XML anterior. Se creará uno nuevo.")
@@ -678,32 +766,11 @@ def cargar_xml():
         tree = ET.parse(ARCHIVO_XML)
         tv = tree.getroot()
 
-        canal = tv.find(
-            f"./channel[@id='{CANAL_ID}']"
-        )
-
-        if canal is None:
-            canal = ET.SubElement(
-                tv,
-                "channel",
-                {"id": CANAL_ID}
-            )
-
-            ET.SubElement(
-                canal,
-                "display-name"
-            ).text = CANAL_NOMBRE
-
-            ET.SubElement(
-                canal,
-                "icon",
-                {"src": LOGO}
-            )
+        preparar_canal(tv)
 
         return tv
 
     except Exception as error:
-        # No reemplazar silenciosamente un XML que no se pudo leer.
         raise RuntimeError(
             "No se pudo leer el XML anterior. "
             "Se detiene el proceso para proteger los datos."
@@ -724,8 +791,6 @@ def leer_programas_existentes(tv, fechas_actualizadas):
 
         fecha = fecha_programa(elemento)
 
-        # Los programas de los días que se actualizarán
-        # no se conservan, porque serán reemplazados.
         if fecha in fechas_actualizadas:
             continue
 
@@ -756,7 +821,7 @@ def leer_programas_existentes(tv, fechas_actualizadas):
 
 
 # ==========================================================
-# GUARDAR PROGRAMAS EN XMLTV
+# CREAR ELEMENTOS XMLTV
 # ==========================================================
 
 def crear_elemento_programa(
@@ -803,6 +868,10 @@ def fecha_programa(elemento):
         return None
 
 
+# ==========================================================
+# ACTUALIZAR XML
+# ==========================================================
+
 def actualizar_xml(
     tv,
     programas_por_fecha,
@@ -823,25 +892,18 @@ def actualizar_xml(
 
     print("\nPreparando actualización del XML...")
 
-    # ------------------------------------------------------
-    # 1. Reunir todos los programas recién extraídos.
-    # ------------------------------------------------------
-
+    # Reunir los programas nuevos.
     programas_nuevos_brutos = []
 
     for programas in programas_por_fecha.values():
         programas_nuevos_brutos.extend(programas)
 
-    # Los programas del día adicional sirven para calcular
-    # el final del último programa, pero no se insertan.
+    # Incluir el día adicional para calcular finales.
     programas_nuevos_brutos.extend(
         programas_adicionales
     )
 
-    # ------------------------------------------------------
-    # 2. Eliminar duplicados exactos.
-    # ------------------------------------------------------
-
+    # Eliminar duplicados por fecha y hora completas.
     todos_nuevos, duplicados = eliminar_duplicados(
         programas_nuevos_brutos
     )
@@ -851,22 +913,16 @@ def actualizar_xml(
         len(todos_nuevos)
     )
 
-    # ------------------------------------------------------
-    # 3. Seleccionar los programas que sí se insertarán.
-    # ------------------------------------------------------
-
+    # Seleccionar únicamente los programas que se insertarán.
     programas_para_insertar = []
 
     for programa in todos_nuevos:
 
         inicio = programa["inicio"]
 
-        # No insertar programas del día adicional.
         if not (medianoche <= inicio < limite):
             continue
 
-        # Solo insertar programas procedentes de una fecha
-        # que se consultó y extrajo correctamente.
         if programa.get("fecha_consulta") not in fechas_actualizadas:
             continue
 
@@ -876,10 +932,7 @@ def actualizar_xml(
         key=lambda programa: programa["inicio"]
     )
 
-    # ------------------------------------------------------
-    # 4. Leer los horarios conservados del XML anterior.
-    # ------------------------------------------------------
-
+    # Recuperar horarios anteriores que no serán reemplazados.
     programas_existentes = leer_programas_existentes(
         tv,
         fechas_actualizadas
@@ -900,11 +953,7 @@ def actualizar_xml(
         len(programas_existentes)
     )
 
-    # ------------------------------------------------------
-    # 5. Eliminar los registros anteriores únicamente
-    #    de los días que se actualizaron correctamente.
-    # ------------------------------------------------------
-
+    # Eliminar únicamente los registros de días actualizados.
     for elemento in list(tv.findall("programme")):
 
         if elemento.get("channel") != CANAL_ID:
@@ -915,10 +964,7 @@ def actualizar_xml(
         if fecha in fechas_actualizadas:
             tv.remove(elemento)
 
-    # ------------------------------------------------------
-    # 6. Calcular los finales usando el siguiente inicio.
-    # ------------------------------------------------------
-
+    # Calcular los finales de los programas.
     insertados = 0
     sin_final = 0
 
@@ -926,7 +972,6 @@ def actualizar_xml(
 
         inicio = programa["inicio"]
 
-        # Siguiente programa nuevo, incluyendo el día adicional.
         finales_nuevos = [
             fecha
             for fecha in inicios_nuevos
@@ -939,7 +984,6 @@ def actualizar_xml(
             else None
         )
 
-        # Siguiente programa que ya estaba conservado en el XML.
         finales_conservados = [
             fecha
             for fecha in inicios_conservados
@@ -961,7 +1005,6 @@ def actualizar_xml(
             if fecha is not None
         ]
 
-        # No inventar una duración si no hay siguiente horario.
         if not candidatos:
             sin_final += 1
 
@@ -995,10 +1038,7 @@ def actualizar_xml(
 
         insertados += 1
 
-    # ------------------------------------------------------
-    # 7. Ordenar todos los programas del XML.
-    # ------------------------------------------------------
-
+    # Ordenar los programas por fecha y hora.
     programas_xml = list(
         tv.findall("programme")
     )
@@ -1043,7 +1083,6 @@ def guardar_xml(tv):
         xml_declaration=True
     )
 
-    # Reemplazo atómico del archivo anterior.
     archivo_temporal.replace(ARCHIVO_XML)
 
     print("\nXML guardado correctamente:")
@@ -1060,6 +1099,7 @@ def main():
     print("=" * 60)
 
     print("Canal:", CANAL_NOMBRE)
+    print("ID:", CANAL_ID)
     print("País:", PAIS)
     print("Fecha inicial:", FECHA_INICIAL)
     print("Máximo de días:", MAX_DIAS)
@@ -1069,7 +1109,6 @@ def main():
     tv = cargar_xml()
 
     programas_por_fecha = {}
-
     programas_adicionales = []
 
     dias_correctos = 0
@@ -1078,10 +1117,7 @@ def main():
 
     detener_consultas = False
 
-    # ------------------------------------------------------
-    # 1. Consultar los siete días principales.
-    # ------------------------------------------------------
-
+    # Consultar los siete días principales.
     for numero_dia in range(MAX_DIAS):
 
         fecha = FECHA_INICIAL + timedelta(
@@ -1141,14 +1177,7 @@ def main():
 
         time.sleep(1)
 
-    # ------------------------------------------------------
-    # 2. Consultar un día adicional.
-    # ------------------------------------------------------
-
-    # Se utiliza exclusivamente para conocer el siguiente
-    # inicio después del último día del período principal.
-    # Nunca se incorporan sus programas al XML.
-
+    # Consultar un día adicional para calcular finales.
     if not detener_consultas:
 
         fecha_adicional = FECHA_INICIAL + timedelta(
@@ -1212,10 +1241,7 @@ def main():
 
             dias_con_error += 1
 
-    # ------------------------------------------------------
-    # 3. Actualizar el XML.
-    # ------------------------------------------------------
-
+    # Actualizar el XML.
     insertados = 0
     sin_final = 0
     duplicados = 0
@@ -1240,10 +1266,7 @@ def main():
             "Se conserva el XML anterior sin modificarlo."
         )
 
-    # ------------------------------------------------------
-    # 4. Resumen.
-    # ------------------------------------------------------
-
+    # Resumen.
     print("\n" + "=" * 60)
     print("RESUMEN DE ACTUALIZACIÓN")
     print("=" * 60)
@@ -1251,21 +1274,9 @@ def main():
     print("Días actualizados:", dias_correctos)
     print("Días sin programación:", dias_sin_datos)
     print("Días con errores:", dias_con_error)
-
-    print(
-        "Programas insertados:",
-        insertados
-    )
-
-    print(
-        "Programas omitidos sin horario final:",
-        sin_final
-    )
-
-    print(
-        "Duplicados exactos eliminados:",
-        duplicados
-    )
+    print("Programas insertados:", insertados)
+    print("Programas omitidos sin horario final:", sin_final)
+    print("Duplicados exactos eliminados:", duplicados)
 
     print("\nProceso finalizado.")
 
