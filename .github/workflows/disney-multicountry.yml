@@ -1,4 +1,4 @@
-```yaml
+
 name: Actualizar EPG Disney Multicountry
 
 on:
@@ -49,4 +49,4 @@ jobs:
           else
             echo "No hay cambios nuevos"
           fi
-```
+      
