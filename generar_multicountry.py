@@ -1566,7 +1566,7 @@ def actualizar_xml(
     )
 
     for elemento in programas_xml:
-        tv.remove(element)
+        tv.remove(elemento)
 
     for elemento in programas_xml:
         tv.append(elemento)
