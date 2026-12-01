@@ -1,49 +1,45 @@
 
-name: Disney Multicountry EPG
+name: Actualizar EPG Disney Multicountry
 
 on:
+  schedule:
+    - cron: "*/30 * * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
 
 jobs:
-  generar-epg:
+  generar:
     runs-on: ubuntu-latest
 
     steps:
       - name: Descargar repositorio
         uses: actions/checkout@v4
+        with:
+          ref: main
 
       - name: Configurar Python
         uses: actions/setup-python@v5
         with:
-          python-version: '3.12'
+          python-version: "3.12"
 
       - name: Instalar dependencias
         run: |
-          pip install requests beautifulsoup4
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
 
-      - name: Generar XML
+      - name: Generar programación Disney Multicountry
         run: python generar_multicountry.py
 
       - name: Guardar XML actualizado
         run: |
-          echo "Archivos XML encontrados:"
-          find . -name "*.xml"
-
-          if [ -f disney_multicountry.xml ]; then
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add disney_multicountry.xml
-
-            if ! git diff --cached --quiet; then
-              git commit -m "Actualizar Disney Multicountry EPG"
-              git push
-            else
-              echo "No hay cambios en el XML"
-            fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add disney_multicountry.xml
+          if ! git diff --cached --quiet; then
+            git commit -m "Actualizar programación Disney Multicountry"
+            git push
           else
-            echo "ERROR: No se encontró disney_multicountry.xml"
-            exit 1
+            echo "No hay cambios nuevos"
           fi
