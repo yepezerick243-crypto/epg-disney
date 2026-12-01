@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<tv generator-info-name="EPG Disney Multicountry mi.tv">
+    <channel id="DCLA.multicountry">
+        <display-name>Disney Channel Multicountry</display-name>
+        <icon src="https://upload.wikimedia.org/wikipedia/commons/3/38/Disney_channel_2019.png" />
+    </channel>
+</tv>
