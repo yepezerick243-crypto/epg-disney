@@ -1,4 +1,3 @@
-
 import re
 import time
 import requests
@@ -50,8 +49,7 @@ TIMEOUT = 30
 INTENTOS = 4
 ESPERA = 2
 
-# Similitud mínima del nombre para considerar el mismo programa.
-# Ya no existe límite de diferencia horaria.
+# Similitud mínima entre los nombres de los programas
 SIMILITUD_MINIMA = 0.70
 
 HEADERS = {
@@ -119,36 +117,25 @@ def similitud(a, b):
     if a_normalizado == b_normalizado:
         return 1.0
 
-    # Comparación normal de nombres
     puntuacion_normal = SequenceMatcher(
         None,
         a_normalizado,
         b_normalizado
     ).ratio()
 
-    # Comparación por palabras, para variaciones del nombre
     palabras_a = set(a_normalizado.split())
     palabras_b = set(b_normalizado.split())
 
     if palabras_a and palabras_b:
-        interseccion = len(
-            palabras_a & palabras_b
-        )
-
-        union = len(
-            palabras_a | palabras_b
-        )
+        interseccion = len(palabras_a & palabras_b)
+        union = len(palabras_a | palabras_b)
 
         puntuacion_palabras = (
-            interseccion / union
-            if union
-            else 0
+            interseccion / union if union else 0
         )
-
     else:
         puntuacion_palabras = 0
 
-    # Nombres que contienen uno al otro
     if (
         len(a_normalizado) >= 4
         and a_normalizado in b_normalizado
@@ -226,7 +213,6 @@ def obtener_horas(texto):
 
     for hora, minuto, periodo in coincidencias:
         texto_hora = f"{hora}:{minuto} {periodo}"
-
         convertido = convertir_hora(texto_hora)
 
         if convertido is not None:
@@ -251,13 +237,9 @@ def datetime_hora(fecha, hora, minuto):
 # ==========================================================
 
 def obtener_html_gatotv(fecha):
-    # CORREGIDO: antes se usaba una variable inexistente
     fecha_texto = fecha.strftime("%Y-%m-%d")
 
-    url = (
-        f"{URL_GATOTV}/"
-        f"{fecha_texto}"
-    )
+    url = f"{URL_GATOTV}/{fecha_texto}"
 
     print("\nConsultando GatoTV:", fecha_texto)
     print("URL:", url)
@@ -383,7 +365,6 @@ def texto_elemento(elemento):
 
 
 def buscar_nombre_gatotv(elemento, celdas):
-    # Primero buscar enlaces que suelen contener el nombre
     enlaces = elemento.find_all("a")
 
     for enlace in enlaces:
@@ -399,7 +380,6 @@ def buscar_nombre_gatotv(elemento, celdas):
 
             return texto
 
-    # Buscar nombres en encabezados
     for selector in (
         "h2", "h3", "h4",
         "[class*='title']",
@@ -413,14 +393,12 @@ def buscar_nombre_gatotv(elemento, celdas):
             if texto:
                 return texto
 
-    # En tablas, normalmente el nombre está en la tercera celda
     if len(celdas) >= 3:
         texto = texto_elemento(celdas[2])
 
         if texto:
             return texto
 
-    # Último recurso: quitar las horas del texto completo
     texto = texto_elemento(elemento)
 
     for hora in re.findall(
@@ -436,7 +414,6 @@ def buscar_nombre_gatotv(elemento, celdas):
 def extraer_filas_gatotv(soup):
     filas = []
 
-    # Método 1: tablas HTML
     for fila in soup.find_all("tr"):
         celdas = fila.find_all(
             ["td", "th"],
@@ -449,7 +426,6 @@ def extraer_filas_gatotv(soup):
     if filas:
         return filas
 
-    # Método 2: elementos estructurados tipo div
     selectores = [
         "[class*='schedule-row']",
         "[class*='program-row']",
@@ -466,7 +442,6 @@ def extraer_filas_gatotv(soup):
             soup.select(selector)
         )
 
-    # Eliminar duplicados conservando el orden
     unicos = []
     vistos = set()
 
@@ -487,7 +462,6 @@ def interpretar_fila_gatotv(elemento, fecha):
     )
 
     texto = texto_elemento(elemento)
-
     horas = []
 
     for celda in celdas:
@@ -506,12 +480,9 @@ def interpretar_fila_gatotv(elemento, fecha):
 
     hora_inicio, hora_fin = horas[0], horas[1]
 
-    titulo = buscar_nombre_gatotv(
-        elemento,
-        celdas
+    titulo = limpiar(
+        buscar_nombre_gatotv(elemento, celdas)
     )
-
-    titulo = limpiar(titulo)
 
     if not titulo:
         return None
@@ -816,9 +787,7 @@ def extraer_metadatos_mitv(html, fecha):
 
         hora_texto = buscar_hora_mitv(elemento)
 
-        convertido = convertir_hora(
-            hora_texto
-        )
+        convertido = convertir_hora(hora_texto)
 
         if convertido is None:
             continue
@@ -877,7 +846,7 @@ def extraer_metadatos_mitv(html, fecha):
 
 # ==========================================================
 # EMPAREJAR GATOTV CON MI.TV
-# NUEVO SISTEMA: NOMBRE + HORA MÁS CERCANA
+# MISMA SERIE + VENTANA TEMPORAL
 # ==========================================================
 
 def enriquecer_programacion(
@@ -885,8 +854,8 @@ def enriquecer_programacion(
     metadatos_mitv
 ):
     print("\nEmparejando GatoTV con Mi.tv...")
-    print("Método: mismo programa + hora más cercana")
-    print("No se exige diferencia máxima de horario.")
+    print("Método: misma serie + ventana temporal.")
+    print("Regla especial: si GatoTV comienza en :59, buscar desde :59.")
 
     usados_mitv = set()
     enriquecidos = 0
@@ -899,30 +868,81 @@ def enriquecer_programacion(
         mejor_diferencia = float("inf")
         mejor_similitud = 0
 
+        inicio_gatotv = programa["inicio"]
+
+        # Si GatoTV comienza en :59, la búsqueda empieza
+        # en ese mismo minuto.
+        #
+        # Para cualquier otro minuto, empieza desde :00.
+
+        if inicio_gatotv.minute == 59:
+
+            inicio_ventana = inicio_gatotv
+
+        else:
+
+            inicio_ventana = inicio_gatotv.replace(
+                minute=0,
+                second=0,
+                microsecond=0
+            )
+
+        # La ventana termina en la siguiente hora.
+        # El límite superior se incluye.
+
+        fin_ventana = inicio_ventana.replace(
+            minute=0,
+            second=0,
+            microsecond=0
+        ) + timedelta(hours=1)
+
+        print(
+            "\n  BUSCANDO:",
+            programa["titulo"],
+            "| GatoTV:",
+            inicio_gatotv.strftime("%H:%M"),
+            "| Ventana Mi.tv:",
+            inicio_ventana.strftime("%H:%M"),
+            "a",
+            fin_ventana.strftime("%H:%M")
+        )
+
         for indice, candidato in enumerate(metadatos_mitv):
 
             if indice in usados_mitv:
                 continue
+
+            hora_mitv = candidato["inicio"]
+
+            # Comprobar que Mi.tv esté dentro
+            # del intervalo permitido.
+
+            if not (
+                inicio_ventana
+                <= hora_mitv
+                <= fin_ventana
+            ):
+                continue
+
+            # Comprobar que sea la misma serie.
 
             puntuacion_nombre = similitud(
                 programa["titulo"],
                 candidato["titulo"]
             )
 
-            # Solo aceptar si parece ser el mismo programa
             if puntuacion_nombre < SIMILITUD_MINIMA:
                 continue
 
+            # Elegir la emisión más cercana al horario
+            # exacto de inicio de GatoTV.
+
             diferencia = abs(
                 (
-                    programa["inicio"]
-                    - candidato["inicio"]
+                    inicio_gatotv
+                    - hora_mitv
                 ).total_seconds()
             ) / 60
-
-            # No existe límite de 5 minutos.
-            # Se busca el horario más cercano entre
-            # los candidatos del mismo programa.
 
             if mejor_candidato is None:
 
@@ -931,39 +951,35 @@ def enriquecer_programacion(
                 mejor_diferencia = diferencia
                 mejor_similitud = puntuacion_nombre
 
-            else:
+            elif diferencia < mejor_diferencia:
 
-                # Prioridad 1: horario más cercano
-                if diferencia < mejor_diferencia:
+                mejor_candidato = candidato
+                mejor_indice = indice
+                mejor_diferencia = diferencia
+                mejor_similitud = puntuacion_nombre
 
-                    mejor_candidato = candidato
-                    mejor_indice = indice
-                    mejor_diferencia = diferencia
-                    mejor_similitud = puntuacion_nombre
+            elif (
+                diferencia == mejor_diferencia
+                and puntuacion_nombre > mejor_similitud
+            ):
 
-                # Si la diferencia horaria es igual,
-                # elegir el nombre más parecido.
-                elif (
-                    diferencia == mejor_diferencia
-                    and puntuacion_nombre > mejor_similitud
-                ):
-
-                    mejor_candidato = candidato
-                    mejor_indice = indice
-                    mejor_diferencia = diferencia
-                    mejor_similitud = puntuacion_nombre
+                mejor_candidato = candidato
+                mejor_indice = indice
+                mejor_diferencia = diferencia
+                mejor_similitud = puntuacion_nombre
 
         if mejor_candidato:
-
-            usados_mitv.add(
-                mejor_indice
-            )
 
             descripcion = limpiar(
                 mejor_candidato["descripcion"]
             )
 
+            # Solo consumir el candidato cuando tiene
+            # información de episodio o sinopsis.
+
             if descripcion:
+
+                usados_mitv.add(mejor_indice)
 
                 programa["sinopsis"] = descripcion
                 enriquecidos += 1
@@ -973,6 +989,8 @@ def enriquecer_programacion(
                     programa["titulo"],
                     "| Mi.tv:",
                     mejor_candidato["titulo"],
+                    "| Hora Mi.tv:",
+                    mejor_candidato["inicio"].strftime("%H:%M"),
                     "| Diferencia:",
                     round(mejor_diferencia, 1),
                     "min",
@@ -985,21 +1003,25 @@ def enriquecer_programacion(
                 print(
                     "  COINCIDE, PERO SIN METADATOS:",
                     programa["titulo"],
-                    "| Diferencia:",
-                    round(mejor_diferencia, 1),
-                    "min"
+                    "| Mi.tv:",
+                    mejor_candidato["inicio"].strftime("%H:%M"),
+                    "| Se conserva solo el título."
                 )
 
         else:
 
             print(
-                "  SIN COINCIDENCIA:",
+                "  SIN COINCIDENCIA EN LA VENTANA:",
                 programa["titulo"],
-                "| se conserva solo el título"
+                "| Ventana:",
+                inicio_ventana.strftime("%H:%M"),
+                "a",
+                fin_ventana.strftime("%H:%M"),
+                "| Se conserva solo el título."
             )
 
     print(
-        "Programas enriquecidos con Mi.tv:",
+        "\nProgramas enriquecidos con Mi.tv:",
         enriquecidos
     )
 
@@ -1064,9 +1086,7 @@ def corregir_episodio_tvmaze(
     if not serie or not nombre_episodio:
         return temporada, episodio, nombre_episodio
 
-    episodios = buscar_episodios_tvmaze(
-        serie
-    )
+    episodios = buscar_episodios_tvmaze(serie)
 
     if not episodios:
         return temporada, episodio, nombre_episodio
@@ -1198,14 +1218,9 @@ def preparar_canal(tv):
             {"id": CANAL_ID}
         )
 
-    canal_correcto.set(
-        "id",
-        CANAL_ID
-    )
+    canal_correcto.set("id", CANAL_ID)
 
-    display_name = canal_correcto.find(
-        "display-name"
-    )
+    display_name = canal_correcto.find("display-name")
 
     if display_name is None:
         display_name = ET.SubElement(
@@ -1231,10 +1246,7 @@ def preparar_canal(tv):
             CANAL_ID,
             CANAL_ID_ANTERIOR
         ):
-            programa.set(
-                "channel",
-                CANAL_ID
-            )
+            programa.set("channel", CANAL_ID)
 
     return canal_correcto
 
@@ -1284,10 +1296,7 @@ def leer_programas_existentes(
             continue
 
         try:
-            inicio_texto = elemento.get(
-                "start",
-                ""
-            )
+            inicio_texto = elemento.get("start", "")
 
             inicio = datetime.strptime(
                 inicio_texto[:14],
@@ -1341,7 +1350,6 @@ def crear_elemento_programa(
         {"lang": "es"}
     ).text = titulo
 
-    # Solo crea desc si Mi.tv aportó información válida
     if sinopsis:
         ET.SubElement(
             programa,
@@ -1351,10 +1359,7 @@ def crear_elemento_programa(
 
 
 def fecha_programa(elemento):
-    inicio = elemento.get(
-        "start",
-        ""
-    )
+    inicio = elemento.get("start", "")
 
     try:
         return datetime.strptime(
@@ -1395,9 +1400,7 @@ def actualizar_xml(
     programas_nuevos_brutos = []
 
     for programas in programas_por_fecha.values():
-        programas_nuevos_brutos.extend(
-            programas
-        )
+        programas_nuevos_brutos.extend(programas)
 
     programas_nuevos_brutos.extend(
         programas_adicionales
@@ -1418,9 +1421,7 @@ def actualizar_xml(
 
         inicio = programa["inicio"]
 
-        if not (
-            medianoche <= inicio < limite
-        ):
+        if not (medianoche <= inicio < limite):
             continue
 
         if (
@@ -1429,9 +1430,7 @@ def actualizar_xml(
         ):
             continue
 
-        programas_para_insertar.append(
-            programa
-        )
+        programas_para_insertar.append(programa)
 
     programas_para_insertar.sort(
         key=lambda programa: programa["inicio"]
@@ -1458,9 +1457,7 @@ def actualizar_xml(
     )
 
     # Retirar únicamente los días actualizados
-    for elemento in list(
-        tv.findall("programme")
-    ):
+    for elemento in list(tv.findall("programme")):
 
         if elemento.get("channel") != CANAL_ID:
             continue
@@ -1477,13 +1474,9 @@ def actualizar_xml(
 
         inicio = programa["inicio"]
 
-        # Preferir el fin oficial de GatoTV
         fin_gatotv = programa.get("fin")
 
-        if (
-            fin_gatotv
-            and fin_gatotv > inicio
-        ):
+        if fin_gatotv and fin_gatotv > inicio:
             fin = fin_gatotv
 
         else:
@@ -1554,15 +1547,10 @@ def actualizar_xml(
         insertados += 1
 
     # Ordenar todos los programas cronológicamente
-    programas_xml = list(
-        tv.findall("programme")
-    )
+    programas_xml = list(tv.findall("programme"))
 
     programas_xml.sort(
-        key=lambda elemento: elemento.get(
-            "start",
-            ""
-        )
+        key=lambda elemento: elemento.get("start", "")
     )
 
     for elemento in programas_xml:
@@ -1601,9 +1589,7 @@ def guardar_xml(tv):
         xml_declaration=True
     )
 
-    archivo_temporal.replace(
-        ARCHIVO_XML
-    )
+    archivo_temporal.replace(ARCHIVO_XML)
 
     print("\nXML guardado correctamente:")
     print(ARCHIVO_XML)
@@ -1626,7 +1612,8 @@ def main():
     print("Fecha inicial:", FECHA_INICIAL)
     print("Máximo de días:", MAX_DIAS)
     print("Zona horaria: Ecuador UTC-5")
-    print("Método de coincidencia: programa + hora más cercana")
+    print("Método: misma serie + ventana temporal")
+    print("Regla especial: si GatoTV comienza en :59, buscar desde :59")
     print("XML:", ARCHIVO_XML)
 
     tv = cargar_xml()
@@ -1641,7 +1628,7 @@ def main():
     detener_consultas = False
 
     # ------------------------------------------------------
-    # Consultar los siete días principales
+    # CONSULTAR LOS SIETE DÍAS PRINCIPALES
     # ------------------------------------------------------
 
     for numero_dia in range(MAX_DIAS):
@@ -1650,7 +1637,6 @@ def main():
             days=numero_dia
         )
 
-        # GatoTV es la fuente principal
         html_gatotv, estado_gatotv = (
             obtener_html_gatotv(fecha)
         )
@@ -1695,7 +1681,7 @@ def main():
             continue
 
         # --------------------------------------------------
-        # Mi.tv solo aporta episodios y sinopsis
+        # MI.TV SOLO APORTA EPISODIOS Y SINOPSIS
         # --------------------------------------------------
 
         html_mitv, estado_mitv = (
@@ -1736,7 +1722,6 @@ def main():
                 ". Se usarán solo los títulos de GatoTV."
             )
 
-        # Guardar el día, aunque Mi.tv haya fallado
         programas_por_fecha[fecha] = programas
 
         dias_correctos += 1
@@ -1751,7 +1736,7 @@ def main():
         time.sleep(1)
 
     # ------------------------------------------------------
-    # Consultar día adicional para finales
+    # CONSULTAR DÍA ADICIONAL PARA FINALES
     # ------------------------------------------------------
 
     if not detener_consultas:
@@ -1770,9 +1755,7 @@ def main():
         )
 
         html_gatotv, estado = (
-            obtener_html_gatotv(
-                fecha_adicional
-            )
+            obtener_html_gatotv(fecha_adicional)
         )
 
         if estado == "correcto":
@@ -1825,7 +1808,7 @@ def main():
             dias_con_error += 1
 
     # ------------------------------------------------------
-    # Actualizar XML
+    # ACTUALIZAR XML
     # ------------------------------------------------------
 
     insertados = 0
@@ -1857,7 +1840,7 @@ def main():
         )
 
     # ------------------------------------------------------
-    # Resumen
+    # RESUMEN
     # ------------------------------------------------------
 
     print("\n" + "=" * 65)
