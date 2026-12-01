@@ -1,11 +1,10 @@
+
+
 import re
 import time
-import json
-import unicodedata
 import requests
 import xml.etree.ElementTree as ET
 
-from difflib import SequenceMatcher
 from bs4 import BeautifulSoup
 from datetime import datetime, timedelta, time as dt_time
 from zoneinfo import ZoneInfo
@@ -13,7 +12,7 @@ from pathlib import Path
 
 
 # =====================================================
-# CONFIGURACIÓN DISNEY MULTICOUNTRY
+# CONFIGURACIÓN
 # =====================================================
 
 BASE = "https://mi.tv"
@@ -23,45 +22,25 @@ CANAL_URI = "disney-multicountry"
 CANAL = "DCLA.multicountry"
 NOMBRE = "Disney Channel Multicountry"
 
+URL_CANAL = (
+    "https://mi.tv/co/canales/disney-multicountry"
+)
+
 LOGO = (
     "https://upload.wikimedia.org/wikipedia/commons/"
     "3/38/Disney_channel_2019.png"
 )
 
 ZONA = ZoneInfo("America/Guayaquil")
-OFFSET = -300  # Ecuador UTC-05
+OFFSET = -300
 
 ARCHIVO = Path("disney_multicountry.xml")
 
-# Fecha inicial fija
+# Fecha inicial fija solicitada
 FECHA_INICIO = datetime(2026, 11, 25).date()
 
-# Máximo de días a consultar, incluyendo el día inicial
-MAX_DIAS_BUSQUEDA = 7
-
-
-# =====================================================
-# CONFIGURACIÓN TVMAZE
-# =====================================================
-
-TVMAZE_BASE = "https://api.tvmaze.com"
-TVMAZE_SHOW_SEARCH = "Phineas and Ferb"
-
-TVMAZE_CACHE_FILE = Path("tvmaze_phineas_episodes.json")
-
-# Coincidencia conservadora para evitar corregir episodios equivocados
-TVMAZE_MATCH_THRESHOLD = 0.88
-
-PHINEAS_ALIASES = {
-    "phineas y ferb",
-    "phineas and ferb",
-    "phineas ferb"
-}
-
-
-# =====================================================
-# SESIÓN HTTP
-# =====================================================
+# Máximo de días que se actualizarán
+MAX_DIAS = 7
 
 SESION = requests.Session()
 
@@ -72,384 +51,11 @@ SESION.headers.update({
         "Chrome/120.0.0.0 Safari/537.36"
     ),
     "Accept": (
-        "text/html,application/xhtml+xml,application/xml;"
-        "q=0.9,*/*;q=0.8"
+        "text/html,application/xhtml+xml,"
+        "application/xml;q=0.9,*/*;q=0.8"
     ),
-    "Referer": (
-        "https://mi.tv/co/canales/disney-multicountry"
-    ),
+    "Referer": URL_CANAL,
 })
-
-
-# =====================================================
-# UTILIDADES
-# =====================================================
-
-def limpiar(valor):
-    if not valor:
-        return ""
-
-    return re.sub(r"\s+", " ", str(valor)).strip()
-
-
-def normalizar(valor):
-    valor = limpiar(valor).lower()
-
-    valor = unicodedata.normalize("NFD", valor)
-
-    valor = "".join(
-        c for c in valor
-        if unicodedata.category(c) != "Mn"
-    )
-
-    valor = re.sub(r"[^a-z0-9]+", " ", valor)
-
-    return re.sub(r"\s+", " ", valor).strip()
-
-
-def obtener_json(url, params=None, timeout=35, intentos=4):
-
-    for intento in range(intentos):
-
-        try:
-            respuesta = SESION.get(
-                url,
-                params=params,
-                timeout=timeout
-            )
-
-            respuesta.raise_for_status()
-
-            return respuesta.json()
-
-        except Exception as error:
-
-            print(
-                f"Error API/HTTP ({intento + 1}/{intentos}): "
-                f"{error}"
-            )
-
-            if intento < intentos - 1:
-                time.sleep(2 + intento)
-
-    return None
-
-
-# =====================================================
-# TVMAZE: CACHÉ DE EPISODIOS
-# =====================================================
-
-def cargar_cache_tvmaze():
-
-    if TVMAZE_CACHE_FILE.exists():
-
-        try:
-
-            datos = json.loads(
-                TVMAZE_CACHE_FILE.read_text(
-                    encoding="utf-8"
-                )
-            )
-
-            if isinstance(datos, list) and datos:
-
-                print(
-                    "TVMaze: episodios cargados desde caché "
-                    f"({len(datos)})."
-                )
-
-                return datos
-
-        except Exception as error:
-
-            print(
-                "No se pudo leer la caché TVMaze:",
-                error
-            )
-
-    return None
-
-
-def guardar_cache_tvmaze(episodios):
-
-    try:
-
-        TVMAZE_CACHE_FILE.write_text(
-            json.dumps(
-                episodios,
-                ensure_ascii=False,
-                indent=2
-            ),
-            encoding="utf-8"
-        )
-
-    except Exception as error:
-
-        print(
-            "No se pudo guardar caché TVMaze:",
-            error
-        )
-
-
-# =====================================================
-# TVMAZE: OBTENER EPISODIOS
-# =====================================================
-
-def obtener_episodios_tvmaze():
-
-    cache = cargar_cache_tvmaze()
-
-    if cache:
-        return cache
-
-    # Buscar la serie
-    resultados = obtener_json(
-        f"{TVMAZE_BASE}/search/shows",
-        params={"q": TVMAZE_SHOW_SEARCH}
-    )
-
-    if not resultados:
-
-        print(
-            "TVMaze no respondió a la búsqueda. "
-            "Se conservarán los datos de Mi.tv."
-        )
-
-        return []
-
-    elegido = None
-
-    for resultado in resultados:
-
-        nombre = normalizar(
-            resultado.get("show", {}).get("name", "")
-        )
-
-        if nombre == normalizar(TVMAZE_SHOW_SEARCH):
-
-            elegido = resultado.get("show")
-            break
-
-    if elegido is None and resultados:
-
-        elegido = resultados[0].get("show")
-
-    if not elegido or not elegido.get("id"):
-
-        print(
-            "No se pudo identificar Phineas and Ferb "
-            "en TVMaze."
-        )
-
-        return []
-
-    show_id = elegido["id"]
-
-    print(
-        f"TVMaze: serie identificada como "
-        f"{elegido.get('name')} (ID {show_id})."
-    )
-
-    # Obtener la lista de episodios
-    episodios = obtener_json(
-        f"{TVMAZE_BASE}/shows/{show_id}/episodes"
-    )
-
-    if not isinstance(episodios, list) or not episodios:
-
-        print(
-            "TVMaze no entregó episodios. "
-            "Se conservarán los datos de Mi.tv."
-        )
-
-        return []
-
-    guardar_cache_tvmaze(episodios)
-
-    print(
-        f"TVMaze: {len(episodios)} episodios descargados."
-    )
-
-    return episodios
-
-
-# =====================================================
-# TVMAZE: IDENTIFICAR PHINEAS Y FERB
-# =====================================================
-
-def es_phineas_ferb(programa):
-
-    nombre = normalizar(programa)
-
-    return any(
-        alias in nombre
-        for alias in PHINEAS_ALIASES
-    )
-
-
-def extraer_titulo_episodio(subtitulo):
-
-    if not subtitulo:
-        return ""
-
-    patron = re.search(
-        r"temporada\s+\d+\s+episodio\s+\d+"
-        r"\s*[-–:]\s*(.+)$",
-        subtitulo,
-        flags=re.IGNORECASE
-    )
-
-    if patron:
-
-        return limpiar(patron.group(1))
-
-    # Si no trae numeración, usar el subtítulo
-    # como posible título del episodio.
-    if not re.search(
-        r"temporada\s+\d+|episodio\s+\d+",
-        subtitulo,
-        re.IGNORECASE
-    ):
-
-        return limpiar(subtitulo)
-
-    return ""
-
-
-def buscar_episodio_tvmaze(
-    titulo_mitv,
-    episodios
-):
-
-    buscado = normalizar(titulo_mitv)
-
-    if not buscado or not episodios:
-        return None
-
-    # Coincidencia exacta
-    for episodio in episodios:
-
-        nombre = normalizar(
-            episodio.get("name", "")
-        )
-
-        if nombre == buscado:
-            return episodio
-
-    # Coincidencia aproximada
-    mejor = None
-    mejor_puntaje = 0.0
-
-    for episodio in episodios:
-
-        nombre = normalizar(
-            episodio.get("name", "")
-        )
-
-        if not nombre:
-            continue
-
-        puntaje = SequenceMatcher(
-            None,
-            buscado,
-            nombre
-        ).ratio()
-
-        if buscado in nombre or nombre in buscado:
-
-            puntaje = max(
-                puntaje,
-                0.90
-            )
-
-        if puntaje > mejor_puntaje:
-
-            mejor_puntaje = puntaje
-            mejor = episodio
-
-    if (
-        mejor
-        and mejor_puntaje >= TVMAZE_MATCH_THRESHOLD
-    ):
-
-        print(
-            f"TVMaze match: '{titulo_mitv}' -> "
-            f"'{mejor.get('name')}' "
-            f"(similaridad {mejor_puntaje:.2f})"
-        )
-
-        return mejor
-
-    print(
-        "TVMaze sin coincidencia segura para:",
-        titulo_mitv
-    )
-
-    return None
-
-
-# =====================================================
-# TVMAZE: CORREGIR EPISODIOS
-# =====================================================
-
-def corregir_phineas_ferb(
-    programa,
-    episodios_tvmaze
-):
-
-    if not es_phineas_ferb(
-        programa.get("titulo", "")
-    ):
-
-        return programa
-
-    if not episodios_tvmaze:
-        return programa
-
-    titulo_mitv = extraer_titulo_episodio(
-        programa.get("subtitulo", "")
-    )
-
-    if not titulo_mitv:
-        return programa
-
-    episodio_tvmaze = buscar_episodio_tvmaze(
-        titulo_mitv,
-        episodios_tvmaze
-    )
-
-    if not episodio_tvmaze:
-        return programa
-
-    temporada = episodio_tvmaze.get("season")
-    numero = episodio_tvmaze.get("number")
-
-    titulo_oficial = limpiar(
-        episodio_tvmaze.get("name", "")
-    )
-
-    if (
-        temporada is None
-        or numero is None
-        or not titulo_oficial
-    ):
-
-        return programa
-
-    # Se reemplaza la numeración incorrecta de Mi.tv
-    # por la numeración del listado de TVMaze.
-    programa["temporada"] = str(temporada)
-    programa["episodio"] = str(numero)
-    programa["titulo_episodio"] = titulo_oficial
-
-    programa["episodio_corregido_tvmaze"] = True
-
-    print(
-        f"Episodio corregido: Temporada {temporada} "
-        f"Episodio {numero} - {titulo_oficial}"
-    )
-
-    return programa
 
 
 # =====================================================
@@ -458,10 +64,14 @@ def corregir_phineas_ferb(
 
 def obtener_html(fecha):
 
+    fecha_texto = fecha.strftime("%Y-%m-%d")
+
     url = (
-        f"{BASE}/{PAIS}/async/channel/{CANAL_URI}/"
-        f"{fecha.strftime('%Y-%m-%d')}/{OFFSET}"
+        f"{BASE}/{PAIS}/async/channel/"
+        f"{CANAL_URI}/{fecha_texto}/{OFFSET}"
     )
+
+    print("URL:", url)
 
     for intento in range(4):
 
@@ -472,12 +82,9 @@ def obtener_html(fecha):
                 timeout=40
             )
 
-            # 404: Mi.tv no tiene esa fecha disponible.
             if respuesta.status_code == 404:
 
-                print(
-                    f"Fecha no disponible en Mi.tv: {fecha}"
-                )
+                print("Fecha no disponible:", fecha_texto)
 
                 return "NO_DATA"
 
@@ -494,19 +101,130 @@ def obtener_html(fecha):
         except Exception as error:
 
             print(
-                f"Error de conexión ({intento + 1}/4): "
-                f"{error}"
+                f"Error de conexión "
+                f"({intento + 1}/4): {error}"
             )
 
             if intento < 3:
                 time.sleep(3)
 
-    return None
+    return "ERROR"
 
 
 # =====================================================
-# EXTRACCIÓN DE PROGRAMACIÓN
+# LIMPIEZA DE TEXTO
 # =====================================================
+
+def limpiar(valor):
+
+    if not valor:
+        return ""
+
+    return re.sub(
+        r"\s+",
+        " ",
+        str(valor)
+    ).strip()
+
+
+# =====================================================
+# EXTRACCIÓN DE HORARIOS
+# =====================================================
+
+def buscar_hora(elemento):
+
+    selectores = [
+        ".time",
+        "time",
+        "[class*='time']",
+        "[class*='hour']"
+    ]
+
+    for selector in selectores:
+
+        encontrado = elemento.select_one(selector)
+
+        if encontrado:
+
+            texto = limpiar(
+                encontrado.get_text(" ", strip=True)
+            )
+
+            coincidencia = re.search(
+                r"\b(\d{1,2}):(\d{2})\b",
+                texto
+            )
+
+            if coincidencia:
+                return coincidencia.group(0)
+
+            atributo = encontrado.get("datetime", "")
+
+            coincidencia = re.search(
+                r"\b(\d{1,2}):(\d{2})\b",
+                atributo
+            )
+
+            if coincidencia:
+                return coincidencia.group(0)
+
+    texto_completo = limpiar(
+        elemento.get_text(" ", strip=True)
+    )
+
+    coincidencia = re.search(
+        r"\b(\d{1,2}):(\d{2})\b",
+        texto_completo
+    )
+
+    if coincidencia:
+        return coincidencia.group(0)
+
+    return ""
+
+
+def buscar_titulo(elemento):
+
+    selectores = [
+        "h2",
+        "h3",
+        ".title",
+        "[class*='title']"
+    ]
+
+    for selector in selectores:
+
+        encontrado = elemento.select_one(selector)
+
+        if encontrado:
+
+            titulo = limpiar(
+                encontrado.get_text(" ", strip=True)
+            )
+
+            if titulo:
+                return titulo
+
+    # Alternativa: buscar el enlace principal
+    enlace = elemento.select_one("a[href]")
+
+    if enlace:
+
+        titulo = limpiar(
+            enlace.get_text(" ", strip=True)
+        )
+
+        titulo = re.sub(
+            r"\b\d{1,2}:\d{2}\b",
+            "",
+            titulo
+        ).strip()
+
+        if titulo:
+            return titulo
+
+    return ""
+
 
 def extraer_programas(html, fecha):
 
@@ -515,85 +233,89 @@ def extraer_programas(html, fecha):
         "html.parser"
     )
 
-    lista = soup.select_one(
-        "ul.broadcasts"
+    # Buscar primero la estructura habitual de Mi.tv
+    contenedores = soup.select(
+        "ul.broadcasts, .broadcasts"
     )
 
-    if lista is not None:
+    elementos = []
 
-        elementos = lista.find_all(
-            "li",
-            recursive=False
-        )
+    if contenedores:
+
+        for contenedor in contenedores:
+
+            elementos.extend(
+                contenedor.find_all(
+                    ["li", "article", "div"],
+                    recursive=False
+                )
+            )
 
     else:
 
+        # Estructura alternativa
         elementos = soup.find_all("li")
+
+    # Evitar repetir elementos
+    elementos_unicos = []
+    vistos = set()
+
+    for elemento in elementos:
+
+        identificador = id(elemento)
+
+        if identificador not in vistos:
+
+            vistos.add(identificador)
+            elementos_unicos.append(elemento)
 
     programas = []
 
     ultimo_inicio = None
     dia_actual = fecha
 
-    for item in elementos:
+    for item in elementos_unicos:
 
-        clases = item.get("class", [])
+        hora_texto = buscar_hora(item)
 
-        # Ignorar publicidad
-        if "native" in clases:
+        if not hora_texto:
             continue
-
-        hora_elemento = item.select_one(".time")
-        titulo_elemento = item.select_one("h2")
-
-        if (
-            hora_elemento is None
-            or titulo_elemento is None
-        ):
-
-            continue
-
-        hora_texto = limpiar(
-            hora_elemento.get_text(
-                " ",
-                strip=True
-            )
-        )
 
         coincidencia = re.search(
-            r"\b(\d{1,2}):(\d{2})\b",
+            r"(\d{1,2}):(\d{2})",
             hora_texto
         )
 
         if not coincidencia:
             continue
 
-        hora = int(
-            coincidencia.group(1)
-        )
-
-        minuto = int(
-            coincidencia.group(2)
-        )
+        hora = int(coincidencia.group(1))
+        minuto = int(coincidencia.group(2))
 
         if hora > 23 or minuto > 59:
             continue
 
-        # Detectar cambio de día al cruzar medianoche
+        titulo = buscar_titulo(item)
+
+        if not titulo:
+            continue
+
+        # Excluir anuncios sin horario de programación
+        clases = item.get("class", [])
+
+        if "native" in clases:
+            continue
+
         if ultimo_inicio is not None:
 
-            hora_anterior = (
+            anterior = (
                 ultimo_inicio.hour * 60
                 + ultimo_inicio.minute
             )
 
-            hora_nueva = (
-                hora * 60
-                + minuto
-            )
+            nuevo = hora * 60 + minuto
 
-            if hora_nueva < hora_anterior:
-
+            if nuevo < anterior:
                 dia_actual += timedelta(days=1)
 
         inicio = datetime.combine(
@@ -607,23 +329,9 @@ def extraer_programas(html, fecha):
 
         ultimo_inicio = inicio
 
-        titulo = limpiar(
-            titulo_elemento.get_text(
-                " ",
-                strip=True
-            )
-        )
-
+        # Subtítulo
         subtitulo_elemento = item.select_one(
-            ".sub-title"
-        )
-
-        sinopsis_elemento = item.select_one(
-            ".synopsis"
-        )
-
-        enlace = item.select_one(
-            "a[href]"
+            ".sub-title, [class*='sub-title']"
         )
 
         subtitulo = (
@@ -633,8 +341,12 @@ def extraer_programas(html, fecha):
                     strip=True
                 )
             )
-            if subtitulo_elemento
-            else ""
+            if subtitulo_elemento else ""
+        )
+
+        # Sinopsis original de Mi.tv
+        sinopsis_elemento = item.select_one(
+            ".synopsis, [class*='synopsis']"
         )
 
         sinopsis = (
@@ -644,21 +356,20 @@ def extraer_programas(html, fecha):
                     strip=True
                 )
             )
-            if sinopsis_elemento
-            else ""
+            if sinopsis_elemento else ""
         )
+
+        enlace = item.select_one("a[href]")
 
         url_programa = (
             enlace.get("href", "")
-            if enlace
-            else ""
+            if enlace else ""
         )
 
         temporada = ""
         episodio = ""
         titulo_episodio = ""
 
-        # Detectar información de episodio que trae Mi.tv
         patron = re.search(
             r"temporada\s+(\d+)\s+episodio\s+(\d+)"
             r"(?:\s*[-–:]\s*(.*))?",
@@ -676,6 +387,7 @@ def extraer_programas(html, fecha):
             )
 
         programas.append({
+
             "inicio": inicio,
             "titulo": titulo,
             "subtitulo": subtitulo,
@@ -683,15 +395,44 @@ def extraer_programas(html, fecha):
             "sinopsis": sinopsis,
             "temporada": temporada,
             "episodio": episodio,
-            "url": url_programa,
-            "episodio_corregido_tvmaze": False,
+            "url": url_programa
+
         })
+
+    # Diagnóstico cuando no se encuentran programas
+    if not programas:
+
+        print("Diagnóstico de Mi.tv:")
+        print(
+            "Contenedores broadcasts:",
+            len(contenedores)
+        )
+
+        print(
+            "Elementos LI encontrados:",
+            len(soup.find_all("li"))
+        )
+
+        print(
+            "Elementos con horario:",
+            len([
+                x for x in soup.find_all(
+                    ["li", "article", "div"]
+                )
+                if buscar_hora(x)
+            ])
+        )
+
+        print(
+            "Fragmento recibido:",
+            limpiar(soup.get_text(" ", strip=True))[:500]
+        )
 
     return programas
 
 
 # =====================================================
-# CONSTRUCCIÓN XMLTV
+# XMLTV
 # =====================================================
 
 def fecha_xml(instante):
@@ -726,22 +467,11 @@ def agregar_texto(
     return elemento
 
 
-# =====================================================
-# DESCRIPCIÓN COMPLETA DEL EPISODIO
-# =====================================================
-
-def agregar_descripcion_episodio(
-    nodo,
-    datos
-):
+def agregar_descripcion_episodio(nodo, datos):
 
     temporada = datos["temporada"]
     episodio = datos["episodio"]
-
-    titulo_episodio = datos[
-        "titulo_episodio"
-    ]
-
+    titulo_episodio = datos["titulo_episodio"]
     sinopsis = datos["sinopsis"]
 
     partes = []
@@ -769,7 +499,6 @@ def agregar_descripcion_episodio(
 
         identificacion = ""
 
-    # Formato completo solicitado
     if identificacion and titulo_episodio:
 
         partes.append(
@@ -778,22 +507,14 @@ def agregar_descripcion_episodio(
 
     elif identificacion:
 
-        partes.append(
-            identificacion
-        )
+        partes.append(identificacion)
 
     elif titulo_episodio:
 
-        partes.append(
-            titulo_episodio
-        )
+        partes.append(titulo_episodio)
 
-    # Sinopsis original de Mi.tv
     if sinopsis:
-
-        partes.append(
-            sinopsis
-        )
+        partes.append(sinopsis)
 
     if not partes:
         return
@@ -803,24 +524,12 @@ def agregar_descripcion_episodio(
         "desc"
     )
 
-    descripcion.set(
-        "lang",
-        "es"
-    )
+    descripcion.set("lang", "es")
 
-    descripcion.text = "\n".join(
-        partes
-    )
+    descripcion.text = "\n".join(partes)
 
 
-# =====================================================
-# CREAR NODO DE PROGRAMACIÓN
-# =====================================================
-
-def crear_nodo_programa(
-    datos,
-    final
-):
+def crear_nodo_programa(datos, final):
 
     inicio = datos["inicio"]
 
@@ -832,7 +541,7 @@ def crear_nodo_programa(
         {
             "start": fecha_xml(inicio),
             "stop": fecha_xml(final),
-            "channel": CANAL,
+            "channel": CANAL
         }
     )
 
@@ -855,32 +564,86 @@ def crear_nodo_programa(
         partes = []
 
         if temporada:
-
             partes.append(
                 f"Temporada {temporada}"
             )
 
         if episodio:
-
             partes.append(
                 f"Episodio {episodio}"
             )
 
-        elemento_episodio = ET.SubElement(
+        elemento = ET.SubElement(
             nodo,
             "episode-num"
         )
 
-        elemento_episodio.text = " ".join(
-            partes
-        )
+        elemento.text = " ".join(partes)
 
     return nodo
 
 
 # =====================================================
-# CARGAR XML ANTERIOR
+# CANAL
 # =====================================================
+
+def actualizar_canal(root):
+
+    canal = next(
+        (
+            elemento
+            for elemento in root.findall("channel")
+            if elemento.get("id") == CANAL
+        ),
+        None
+    )
+
+    if canal is None:
+
+        canal = ET.SubElement(
+            root,
+            "channel",
+            {"id": CANAL}
+        )
+
+    nombres = canal.findall("display-name")
+
+    if nombres:
+
+        nombres[0].text = NOMBRE
+
+        for extra in nombres[1:]:
+            canal.remove(extra)
+
+    else:
+
+        agregar_texto(
+            canal,
+            "display-name",
+            NOMBRE,
+            None
+        )
+
+    iconos = canal.findall("icon")
+
+    if iconos:
+
+        iconos[0].set(
+            "src",
+            LOGO
+        )
+
+        for extra in iconos[1:]:
+            canal.remove(extra)
+
+    else:
+
+        ET.SubElement(
+            canal,
+            "icon",
+            {"src": LOGO}
+        )
+
 
 def cargar_xml():
 
@@ -919,75 +682,7 @@ def cargar_xml():
 
 
 # =====================================================
-# ACTUALIZACIÓN DEL CANAL
-# =====================================================
-
-def actualizar_canal(root):
-
-    canal = next(
-        (
-            elemento
-            for elemento in root.findall("channel")
-            if elemento.get("id") == CANAL
-        ),
-        None
-    )
-
-    if canal is None:
-
-        canal = ET.SubElement(
-            root,
-            "channel",
-            {"id": CANAL}
-        )
-
-    nombres = canal.findall(
-        "display-name"
-    )
-
-    if nombres:
-
-        nombres[0].text = NOMBRE
-
-        for extra in nombres[1:]:
-
-            canal.remove(extra)
-
-    else:
-
-        agregar_texto(
-            canal,
-            "display-name",
-            NOMBRE,
-            None
-        )
-
-    iconos = canal.findall(
-        "icon"
-    )
-
-    if iconos:
-
-        iconos[0].set(
-            "src",
-            LOGO
-        )
-
-        for extra in iconos[1:]:
-
-            canal.remove(extra)
-
-    else:
-
-        ET.SubElement(
-            canal,
-            "icon",
-            {"src": LOGO}
-        )
-
-
-# =====================================================
-# FUNCIONES AUXILIARES XML
+# FUNCIONES AUXILIARES
 # =====================================================
 
 def obtener_inicio_xml(nodo):
@@ -999,16 +694,31 @@ def obtener_inicio_xml(nodo):
             "%Y%m%d%H%M%S %z"
         )
 
-        return inicio.astimezone(
-            ZONA
-        )
+        return inicio.astimezone(ZONA)
 
-    except (
-        ValueError,
-        TypeError
-    ):
+    except (ValueError, TypeError):
 
         return None
+
+
+def guardar_xml(root):
+
+    ET.indent(
+        root,
+        space="    "
+    )
+
+    temporal = ARCHIVO.with_suffix(
+        ARCHIVO.suffix + ".tmp"
+    )
+
+    ET.ElementTree(root).write(
+        temporal,
+        encoding="utf-8",
+        xml_declaration=True
+    )
+
+    temporal.replace(ARCHIVO)
 
 
 # =====================================================
@@ -1025,158 +735,80 @@ def main():
         tzinfo=ZONA
     )
 
-    limite = (
-        medianoche
-        + timedelta(days=MAX_DIAS_BUSQUEDA)
+    limite = medianoche + timedelta(
+        days=MAX_DIAS
     )
 
     fechas_objetivo = [
-        fecha_inicio + timedelta(days=d)
-        for d in range(MAX_DIAS_BUSQUEDA)
+        fecha_inicio + timedelta(days=i)
+        for i in range(MAX_DIAS)
     ]
 
+    # Día adicional para calcular el final del último programa
+    fecha_adicional = (
+        fecha_inicio + timedelta(days=MAX_DIAS)
+    )
+
+    fechas_consulta = (
+        fechas_objetivo + [fecha_adicional]
+    )
+
     print("=" * 58)
-    print(
-        "GENERADOR EPG DISNEY MULTICOUNTRY - MI.TV"
-    )
+    print("GENERADOR EPG DISNEY MULTICOUNTRY - MI.TV")
     print("=" * 58)
 
-    print(
-        "Fecha inicial:",
-        fecha_inicio
-    )
-
-    print(
-        "Máximo de días:",
-        MAX_DIAS_BUSQUEDA
-    )
-
-    print(
-        "Zona horaria: Ecuador UTC-05:00"
-    )
-
-    print(
-        "Última fecha prevista:",
-        fecha_inicio
-        + timedelta(days=MAX_DIAS_BUSQUEDA - 1)
-    )
-
-    # TVMaze es opcional.
-    # Si falla, se conserva la información de Mi.tv.
-    episodios_tvmaze = (
-        obtener_episodios_tvmaze()
-    )
+    print("Canal:", NOMBRE)
+    print("País:", PAIS)
+    print("URL:", URL_CANAL)
+    print("Fecha inicial:", fecha_inicio)
+    print("Máximo de días:", MAX_DIAS)
+    print("Zona horaria: Ecuador UTC-05:00")
+    print("Última fecha prevista:", fechas_objetivo[-1])
 
     todos = []
-
     fechas_actualizables = set()
     fechas_vacias = []
     fechas_error = []
 
-    fecha_ultima_disponible = None
-
-    # Consultar hasta un máximo de 7 días
-    for fecha in fechas_objetivo:
+    for fecha in fechas_consulta:
 
         fecha_texto = fecha.strftime(
             "%Y-%m-%d"
         )
 
         print(
-            f"\nConsultando Mi.tv: {fecha_texto}"
+            "\nConsultando Mi.tv:",
+            fecha_texto
         )
 
-        html = obtener_html(
-            fecha
-        )
+        html = obtener_html(fecha)
 
-        # 404 significa que Mi.tv no ofrece datos para ese día.
         if html == "NO_DATA":
 
-            fechas_vacias.append(
-                fecha_texto
-            )
-
             print(
-                "Mi.tv indicó fecha no disponible. "
-                "Se detiene la búsqueda."
+                "Mi.tv no ofrece datos para esta fecha."
             )
 
+            # No seguir consultando fechas posteriores
             break
 
-        # Error de conexión: conservar programación anterior.
-        if html is None:
+        if html == "ERROR":
 
-            fechas_error.append(
-                fecha_texto
-            )
+            fechas_error.append(fecha_texto)
 
             print(
-                "No se recibió HTML válido. "
-                "Se conserva la programación previa."
+                "Error de descarga. "
+                "Se conserva la información anterior."
             )
 
             continue
 
         try:
 
-            soup = BeautifulSoup(
+            registros = extraer_programas(
                 html,
-                "html.parser"
+                fecha
             )
-
-            lista = soup.select_one(
-                "ul.broadcasts"
-            )
-
-            if lista is None:
-
-                if soup.find("li"):
-
-                    registros = extraer_programas(
-                        html,
-                        fecha
-                    )
-
-                else:
-
-                    raise RuntimeError(
-                        "Respuesta sin estructura de programación."
-                    )
-
-            else:
-
-                elementos = lista.find_all(
-                    "li",
-                    recursive=False
-                )
-
-                elementos_validos = [
-                    item
-                    for item in elementos
-                    if "native"
-                    not in item.get("class", [])
-                ]
-
-                # Si el día no tiene programas,
-                # detener las consultas.
-                if not elementos_validos:
-
-                    fechas_vacias.append(
-                        fecha_texto
-                    )
-
-                    print(
-                        "Mi.tv no tiene programación "
-                        "para este día. Se detiene."
-                    )
-
-                    break
-
-                registros = extraer_programas(
-                    html,
-                    fecha
-                )
 
             print(
                 "Programas encontrados:",
@@ -1185,66 +817,92 @@ def main():
 
             if registros:
 
-                fecha_ultima_disponible = fecha
+                todos.extend(registros)
 
-                todos.extend(
-                    registros
-                )
+                if fecha in fechas_objetivo:
 
-                fechas_actualizables.add(
-                    fecha
-                )
-
-                # Corregir Phineas y Ferb con TVMaze.
-                for programa in registros:
-
-                    corregir_phineas_ferb(
-                        programa,
-                        episodios_tvmaze
+                    fechas_actualizables.add(
+                        fecha
                     )
 
             else:
 
-                fechas_vacias.append(
-                    fecha_texto
+                soup = BeautifulSoup(
+                    html,
+                    "html.parser"
                 )
+
+                # Una respuesta con estructura desconocida
+                # no se considera un día vacío válido.
+                if (
+                    soup.select_one("ul.broadcasts")
+                    is None
+                    and not soup.find("li")
+                ):
+
+                    raise RuntimeError(
+                        "Mi.tv devolvió HTML sin "
+                        "estructura reconocible."
+                    )
+
+                fechas_error.append(fecha_texto)
 
                 print(
-                    "Sin programas interpretables. "
-                    "Se conserva el XML anterior."
+                    "No se pudo interpretar la programación. "
+                    "Se conservarán los datos anteriores."
                 )
-
-                break
 
         except Exception as error:
 
-            fechas_error.append(
-                fecha_texto
-            )
+            fechas_error.append(fecha_texto)
 
             print(
-                "Error interpretando programación:",
+                "Error al interpretar:",
                 error
             )
 
-        time.sleep(0.4)
+        time.sleep(0.5)
 
-    # Si no se obtuvo programación nueva,
-    # no modificar el XML existente.
+    # =================================================
+    # CARGAR XML ANTERIOR
+    # =================================================
+
+    root = cargar_xml()
+
     if not fechas_actualizables:
 
+        print("\n" + "=" * 58)
+
         print(
-            "\nACTUALIZACIÓN CANCELADA: "
-            "no hubo programación nueva válida."
+            "ACTUALIZACIÓN CANCELADA"
+        )
+
+        print(
+            "No se encontró programación nueva válida."
         )
 
         print(
             "El XML anterior se conserva sin cambios."
         )
 
+        # Crear XML inicial si todavía no existe.
+        # Así el workflow no falla con git add.
+        if not ARCHIVO.exists():
+
+            guardar_xml(root)
+
+            print(
+                "Se creó XML inicial con los datos del canal."
+            )
+
+        print("=" * 58)
+
         return
 
-    # Eliminar duplicados por hora de inicio.
+    # =================================================
+    # ELIMINAR DUPLICADOS
+    # =================================================
+
     unicos = {}
 
     for programa in todos:
@@ -1260,28 +918,23 @@ def main():
         key=lambda p: p["inicio"]
     )
 
-    # Cargar XML anterior
-    root = cargar_xml()
+    # =================================================
+    # CONSERVAR DÍAS ANTERIORES
+    # =================================================
 
-    # Conservar horarios de días que no se actualizaron.
     inicios_conservados = []
 
-    for nodo in root.findall(
-        "programme"
-    ):
+    for nodo in root.findall("programme"):
 
         if nodo.get("channel") != CANAL:
             continue
 
-        inicio = obtener_inicio_xml(
-            nodo
-        )
+        inicio = obtener_inicio_xml(nodo)
 
-        if (
-            inicio is not None
-            and inicio.date()
-            not in fechas_actualizables
-        ):
+        if inicio is None:
+            continue
+
+        if inicio.date() not in fechas_actualizables:
 
             inicios_conservados.append(
                 inicio
@@ -1295,16 +948,15 @@ def main():
     nuevos_nodos = []
     sin_final = 0
 
-    # Crear nuevos nodos XMLTV.
+    # =================================================
+    # CONSTRUIR PROGRAMAS
+    # =================================================
+
     for programa in programas:
 
         inicio = programa["inicio"]
 
-        if (
-            inicio < medianoche
-            or inicio >= limite
-        ):
-
+        if inicio < medianoche or inicio >= limite:
             continue
 
         siguientes_nuevos = [
@@ -1340,17 +992,12 @@ def main():
             if valor is not None
         ]
 
-        # No inventar duración si no existe
-        # un programa posterior para calcularla.
         if not candidatos:
 
             sin_final += 1
-
             continue
 
-        final = min(
-            candidatos
-        )
+        final = min(candidatos)
 
         nodo = crear_nodo_programa(
             programa,
@@ -1366,18 +1013,21 @@ def main():
     if not nuevos_nodos:
 
         print(
-            "No se generaron programas con "
-            "horarios completos."
+            "\nNo se generaron programas "
+            "con horarios completos."
         )
 
         print(
             "El XML anterior se conserva."
         )
 
+        if not ARCHIVO.exists():
+            guardar_xml(root)
+
         return
 
     # =================================================
-    # ACTUALIZAR HORARIOS SIN BORRAR DÍAS ANTERIORES
+    # REEMPLAZAR SOLO LOS DÍAS ACTUALIZADOS
     # =================================================
 
     eliminados = 0
@@ -1389,48 +1039,31 @@ def main():
         if nodo.get("channel") != CANAL:
             continue
 
-        inicio = obtener_inicio_xml(
-            nodo
-        )
+        inicio = obtener_inicio_xml(nodo)
 
-        # SOLO reemplazar los días que se extrajeron
-        # correctamente. Los demás quedan intactos.
-        if (
-            inicio is not None
-            and inicio.date()
-            in fechas_actualizables
-        ):
+        if inicio is None:
+            continue
 
-            root.remove(
-                nodo
-            )
+        if inicio.date() in fechas_actualizables:
+
+            root.remove(nodo)
 
             eliminados += 1
 
-    # Insertar la nueva programación.
-    # Si Mi.tv cambió un horario, el viejo ya fue retirado
-    # y aquí se agrega el horario actualizado.
     for nodo in nuevos_nodos:
 
-        root.append(
-            nodo
-        )
+        root.append(nodo)
 
-    # Actualizar canal y logo
-    actualizar_canal(
-        root
-    )
+    actualizar_canal(root)
 
-    # Ordenar cronológicamente
-    nodos = root.findall(
-        "programme"
-    )
+    # =================================================
+    # ORDENAR CRONOLÓGICAMENTE
+    # =================================================
+
+    nodos = root.findall("programme")
 
     for nodo in nodos:
-
-        root.remove(
-            nodo
-        )
+        root.remove(nodo)
 
     for nodo in sorted(
         nodos,
@@ -1440,85 +1073,47 @@ def main():
         )
     ):
 
-        root.append(
-            nodo
-        )
+        root.append(nodo)
 
     # =================================================
-    # GUARDAR XML DE FORMA SEGURA
+    # GUARDAR XML
     # =================================================
 
-    ET.indent(
-        root,
-        space="    "
-    )
-
-    temporal = ARCHIVO.with_suffix(
-        ARCHIVO.suffix + ".tmp"
-    )
-
-    ET.ElementTree(root).write(
-        temporal,
-        encoding="utf-8",
-        xml_declaration=True
-    )
-
-    # Reemplazo atómico del archivo
-    temporal.replace(
-        ARCHIVO
-    )
+    guardar_xml(root)
 
     # =================================================
     # RESUMEN
     # =================================================
 
     print("\n" + "=" * 58)
-    print(
-        "EXTRACCIÓN MULTICOUNTRY TERMINADA"
-    )
+    print("EXTRACCIÓN TERMINADA")
+    print("=" * 58)
 
     print(
-        "Días actualizados:",
+        "Fechas actualizadas:",
         len(fechas_actualizables)
     )
 
-    for fecha_actualizada in sorted(
+    for fecha in sorted(
         fechas_actualizables
     ):
 
         print(
-            "  Actualizada:",
-            fecha_actualizada
+            "Actualizada:",
+            fecha
         )
 
     print(
-        "Días sin programación:",
-        len(fechas_vacias)
-    )
-
-    for fecha_vacia in fechas_vacias:
-
-        print(
-            "  Sin datos:",
-            fecha_vacia
-        )
-
-    print(
-        "Días con errores:",
+        "Fechas con errores:",
         len(fechas_error)
     )
 
-    for fecha_error in fechas_error:
+    for fecha in fechas_error:
 
         print(
-            "  Error:",
-            fecha_error
+            "Error:",
+            fecha
         )
-
-    print(
-        "Último día con programación:",
-        fecha_ultima_disponible
-    )
 
     print(
         "Programas nuevos:",
@@ -1541,26 +1136,18 @@ def main():
     )
 
     print(
-        "ID del canal:",
-        CANAL
-    )
-
-    print(
-        "XML generado:",
+        "Archivo generado:",
         ARCHIVO
     )
 
     print(
-        "Caché TVMaze:",
-        TVMAZE_CACHE_FILE
+        "ID del canal:",
+        CANAL
     )
 
     print("=" * 58)
 
 
-# =====================================================
-# EJECUCIÓN
-# =====================================================
-
 if __name__ == "__main__":
+
     main()
