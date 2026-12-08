@@ -9,13 +9,14 @@ from datetime import datetime, date, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+
 # =====================================================
 # CONFIGURACION
 # =====================================================
 
 BASE = "https://mi.tv"
-CANAL_URI = "disney-multicountry"
 PAIS = "co"
+CANAL_URI = "disney-multicountry"
 
 CANAL_ID = "DisneyChannelLatinAmerica.ar@Panregional"
 CANAL_ID_ANTERIOR = "DCLA.multicountry"
@@ -41,12 +42,31 @@ URL = (
 )
 
 HEADERS = {
-    "User-Agent": "Mozilla/5.0",
+    "User-Agent": (
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+        "AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36"
+    ),
     "Referer": f"{BASE}/{PAIS}/canales/{CANAL_URI}",
 }
 
 SESION = requests.Session()
 SESION.headers.update(HEADERS)
+
+
+# =====================================================
+# FUNCIONES GENERALES
+# =====================================================
+
+def limpiar(texto):
+    return re.sub(
+        r"\s+",
+        " ",
+        (texto or "").replace("\xa0", " ")
+    ).strip()
+
+
+def formato_fecha(fecha):
+    return fecha.strftime("%Y%m%d%H%M%S %z")
 
 
 # =====================================================
@@ -61,6 +81,8 @@ def consultar_mitv(fecha):
         f"{URL}/{fecha_txt}/{OFFSET}"
     )
 
+    print(f"\nConsultando Mi.tv: {fecha_txt}")
+
     for intento in range(1, 4):
 
         try:
@@ -70,40 +92,31 @@ def consultar_mitv(fecha):
             )
 
             if respuesta.status_code == 404:
-                print(f"{fecha_txt}: todavía no publicado.")
+                print("Fecha todavía no publicada.")
                 return None
 
             respuesta.raise_for_status()
 
             if not respuesta.text.strip():
-                raise ValueError("Respuesta vacía")
+                raise ValueError("Respuesta vacía.")
 
             return respuesta.text
 
         except Exception as error:
 
             print(
-                f"Error en {fecha_txt}, "
-                f"intento {intento}: {error}"
+                f"Error, intento {intento}/3: {error}"
             )
 
-            time.sleep(2)
+            if intento < 3:
+                time.sleep(2)
 
     return None
 
 
 # =====================================================
-# EXTRAER PROGRAMAS
+# EXTRAER PROGRAMACION
 # =====================================================
-
-def limpiar(texto):
-
-    return re.sub(
-        r"\s+",
-        " ",
-        (texto or "").replace("\xa0", " ")
-    ).strip()
-
 
 def extraer_programas(html, fecha):
 
@@ -112,7 +125,7 @@ def extraer_programas(html, fecha):
     lista = soup.select_one("ul.broadcasts")
 
     if lista is None:
-        print("No se encontró la programación.")
+        print("No se encontró la lista de programación.")
         return None
 
     programas = []
@@ -158,6 +171,8 @@ def extraer_programas(html, fecha):
         if not titulo:
             continue
 
+        # Cada programa pertenece al día consultado.
+        # No se cambia automáticamente al día siguiente.
         inicio = datetime(
             fecha.year,
             fecha.month,
@@ -192,6 +207,7 @@ def extraer_programas(html, fecha):
         )
 
         if patron:
+
             temporada = patron.group(1)
             episodio = patron.group(2)
             titulo_episodio = limpiar(
@@ -219,12 +235,16 @@ def extraer_programas(html, fecha):
             "fecha": fecha
         })
 
-    # Ordenar por hora, sin cambiar la fecha consultada.
+    if not programas:
+        print("No se encontraron programas válidos.")
+        return None
+
+    # Ordenar los horarios del mismo día.
     programas.sort(
         key=lambda p: p["inicio"]
     )
 
-    # Evitar horarios duplicados.
+    # Eliminar horarios duplicados.
     unicos = {}
 
     for programa in programas:
@@ -235,38 +255,60 @@ def extraer_programas(html, fecha):
 
     programas = list(unicos.values())
 
-    if not programas:
-        print(f"{fecha}: no se encontraron programas.")
-        return None
-
     print(
-        f"{fecha}: {len(programas)} programas encontrados."
+        f"Programas encontrados: {len(programas)}"
     )
+
+    for programa in programas[:5]:
+
+        print(
+            programa["inicio"].strftime("%H:%M"),
+            "-",
+            programa["titulo"]
+        )
 
     return programas
 
 
 # =====================================================
-# CARGAR XML EXISTENTE
+# CARGAR O CREAR XML
 # =====================================================
 
 def cargar_xml():
 
+    tv = None
+
     if ARCHIVO_XML.exists():
 
         try:
-            tv = ET.parse(ARCHIVO_XML).getroot()
 
-            if tv.tag != "tv":
-                raise ValueError("XML inválido")
+            contenido = ARCHIVO_XML.read_text(
+                encoding="utf-8"
+            ).strip()
+
+            if contenido:
+
+                tv = ET.fromstring(contenido)
+
+                if tv.tag != "tv":
+                    raise ValueError("La raíz no es <tv>.")
+
+                print("XML anterior cargado correctamente.")
+
+            else:
+
+                print(
+                    "XML vacío. Se creará uno nuevo."
+                )
 
         except Exception as error:
+
             raise RuntimeError(
-                "No se pudo leer el XML anterior. "
-                "No se modificará el archivo."
+                "El XML contiene errores y no se modificará. "
+                f"Detalle: {error}"
             ) from error
 
-    else:
+    if tv is None:
 
         tv = ET.Element(
             "tv",
@@ -278,7 +320,7 @@ def cargar_xml():
             }
         )
 
-    # Unificar el ID antiguo con el actual.
+    # Unificar el canal antiguo con el nuevo.
     canales = [
         c for c in tv.findall("channel")
         if c.get("id") in (
@@ -288,14 +330,18 @@ def cargar_xml():
     ]
 
     if canales:
+
         canal = canales[0]
 
         for repetido in canales[1:]:
             tv.remove(repetido)
 
     else:
+
         canal = ET.SubElement(
-            tv, "channel", {"id": CANAL_ID}
+            tv,
+            "channel",
+            {"id": CANAL_ID}
         )
 
     canal.set("id", CANAL_ID)
@@ -304,13 +350,18 @@ def cargar_xml():
         canal.remove(hijo)
 
     ET.SubElement(
-        canal, "display-name", {"lang": "es"}
+        canal,
+        "display-name",
+        {"lang": "es"}
     ).text = CANAL_NOMBRE
 
     ET.SubElement(
-        canal, "icon", {"src": LOGO}
+        canal,
+        "icon",
+        {"src": LOGO}
     )
 
+    # Actualizar referencias al ID antiguo.
     for programa in tv.findall("programme"):
 
         if programa.get("channel") == CANAL_ID_ANTERIOR:
@@ -323,11 +374,6 @@ def cargar_xml():
 # CREAR PROGRAMA XMLTV
 # =====================================================
 
-def formato_fecha(fecha):
-
-    return fecha.strftime("%Y%m%d%H%M%S %z")
-
-
 def crear_programa(tv, datos, fin):
 
     atributos = {
@@ -335,16 +381,20 @@ def crear_programa(tv, datos, fin):
         "channel": CANAL_ID
     }
 
-    # El final es opcional. No inventar duración.
+    # No inventar una hora de finalización.
     if fin is not None:
         atributos["stop"] = formato_fecha(fin)
 
     elemento = ET.SubElement(
-        tv, "programme", atributos
+        tv,
+        "programme",
+        atributos
     )
 
     ET.SubElement(
-        elemento, "title", {"lang": "es"}
+        elemento,
+        "title",
+        {"lang": "es"}
     ).text = datos["titulo"]
 
     partes = []
@@ -376,7 +426,9 @@ def crear_programa(tv, datos, fin):
     if partes:
 
         ET.SubElement(
-            elemento, "desc", {"lang": "es"}
+            elemento,
+            "desc",
+            {"lang": "es"}
         ).text = "\n".join(partes)
 
     if datos["temporada"] and datos["episodio"]:
@@ -400,15 +452,15 @@ def crear_programa(tv, datos, fin):
 
 
 # =====================================================
-# ACTUALIZAR SOLO LAS FECHAS CONSULTADAS CORRECTAMENTE
+# ACTUALIZAR XML
 # =====================================================
 
 def actualizar_xml(tv, resultados):
 
     fechas_correctas = set(resultados.keys())
 
-    # Eliminar únicamente los registros de las fechas
-    # que Mi.tv entregó y que se van a actualizar.
+    # Solo borrar los registros de fechas que se
+    # pudieron consultar y extraer correctamente.
     for elemento in list(tv.findall("programme")):
 
         if elemento.get("channel") != CANAL_ID:
@@ -417,6 +469,7 @@ def actualizar_xml(tv, resultados):
         inicio_txt = elemento.get("start", "")
 
         try:
+
             inicio = datetime.strptime(
                 inicio_txt[:14],
                 "%Y%m%d%H%M%S"
@@ -432,7 +485,7 @@ def actualizar_xml(tv, resultados):
 
     insertados = 0
 
-    # Insertar los programas nuevos.
+    # Insertar la nueva programación.
     for fecha in sorted(resultados):
 
         programas = resultados[fecha]
@@ -441,8 +494,8 @@ def actualizar_xml(tv, resultados):
 
             fin = None
 
-            # Usar únicamente el siguiente programa
-            # del mismo día para calcular el final.
+            # Calcular el final con el siguiente programa
+            # del mismo día, nunca con otro día.
             if indice + 1 < len(programas):
 
                 siguiente = programas[indice + 1]["inicio"]
@@ -458,7 +511,7 @@ def actualizar_xml(tv, resultados):
 
             insertados += 1
 
-    # Ordenar cronológicamente.
+    # Ordenar todos los programas por fecha y hora.
     elementos = list(tv.findall("programme"))
 
     elementos.sort(
@@ -475,7 +528,7 @@ def actualizar_xml(tv, resultados):
 
 
 # =====================================================
-# GUARDAR XML DE FORMA SEGURA
+# GUARDAR XML
 # =====================================================
 
 def guardar_xml(tv):
@@ -492,21 +545,30 @@ def guardar_xml(tv):
 
     temporal.replace(ARCHIVO_XML)
 
+    print("XML guardado correctamente.")
+
 
 # =====================================================
-# EJECUCION
+# PROCESO PRINCIPAL
 # =====================================================
 
 def main():
 
     print("=" * 55)
-    print("DISNEY MULTICOUNTRY - PRIMERA ETAPA")
-    print("BUSQUEDA DEL 01 AL 08 DE DICIEMBRE")
+    print("DISNEY MULTICOUNTRY")
+    print("PRIMERA ETAPA: 01 AL 08 DE DICIEMBRE")
     print("=" * 55)
+
+    print("Fecha inicial:", FECHA_INICIAL)
+    print("Días de búsqueda:", DIAS_BUSQUEDA)
 
     tv = cargar_xml()
 
     resultados = {}
+
+    dias_correctos = 0
+    dias_sin_datos = 0
+    dias_con_error = 0
 
     for numero in range(DIAS_BUSQUEDA):
 
@@ -515,23 +577,41 @@ def main():
         html = consultar_mitv(fecha)
 
         if html is None:
-            print("Se conservan los datos anteriores de", fecha)
+
+            dias_sin_datos += 1
+
+            print(
+                "Se conservan los registros anteriores de",
+                fecha
+            )
+
             continue
 
-        programas = extraer_programas(html, fecha)
+        programas = extraer_programas(
+            html,
+            fecha
+        )
 
         if programas is None:
-            print("No se actualizará esta fecha:", fecha)
+
+            dias_con_error += 1
+
+            print(
+                "No se actualizará esta fecha:",
+                fecha
+            )
+
             continue
 
         resultados[fecha] = programas
+        dias_correctos += 1
 
         time.sleep(0.5)
 
     if not resultados:
 
         print("\nNo hubo fechas válidas.")
-        print("El XML anterior permanece intacto.")
+        print("El XML anterior permanece sin cambios.")
         return
 
     insertados = actualizar_xml(
@@ -542,17 +622,22 @@ def main():
     guardar_xml(tv)
 
     print("\n" + "=" * 55)
-    print("PROCESO TERMINADO")
+    print("RESUMEN FINAL")
     print("=" * 55)
 
-    print("Fechas actualizadas:", len(resultados))
+    print("Fechas consultadas:", DIAS_BUSQUEDA)
+    print("Días actualizados:", dias_correctos)
+    print("Días sin datos:", dias_sin_datos)
+    print("Días con errores:", dias_con_error)
     print("Programas insertados:", insertados)
     print("Archivo:", ARCHIVO_XML)
 
     print(
-        "Los días que no se actualizaron "
+        "\nLos días que no se actualizaron "
         "conservaron sus registros anteriores."
     )
+
+    print("Proceso finalizado.")
 
 
 if __name__ == "__main__":
