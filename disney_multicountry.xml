@@ -4,3 +4,2042 @@
         <display-name lang="es">DisneyChannel Multicountry</display-name>
         <icon src="https://commons.wikimedia.org/wiki/Special:FilePath/2025_Disney_Channel_logo.svg?width=512" />
     </channel>
+    <programme start="20261201000100 -0500" stop="20261201002300 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Star vs. Las Fuerzas del Mal</title>
+    </programme>
+    <programme start="20261201002300 -0500" stop="20261201004600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Los Vecinos Green</title>
+    </programme>
+    <programme start="20261201004600 -0500" stop="20261201010900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Miraculous: Las aventuras de Ladybug</title>
+    </programme>
+    <programme start="20261201010900 -0500" stop="20261201013200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Las aventuras enredadas de Rapunzel</title>
+    </programme>
+    <programme start="20261201013200 -0500" stop="20261201014300 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Star vs. Las Fuerzas del Mal</title>
+    </programme>
+    <programme start="20261201014300 -0500" stop="20261201015800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Star vs. Las Fuerzas del Mal</title>
+    </programme>
+    <programme start="20261201015800 -0500" stop="20261201022000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Miraculous: Las aventuras de Ladybug</title>
+    </programme>
+    <programme start="20261201022000 -0500" stop="20261201024300 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Phineas y Ferb</title>
+    </programme>
+    <programme start="20261201024300 -0500" stop="20261201030000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Los Vecinos Green</title>
+    </programme>
+    <programme start="20261201030000 -0500" stop="20261201032500 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Star vs. Las Fuerzas del Mal</title>
+    </programme>
+    <programme start="20261201032500 -0500" stop="20261201035100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Phineas y Ferb</title>
+    </programme>
+    <programme start="20261201035100 -0500" stop="20261201040300 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Phineas and Ferb</title>
+    </programme>
+    <programme start="20261201040300 -0500" stop="20261201042900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Gravity Falls: Un Verano de Misterios</title>
+    </programme>
+    <programme start="20261201042900 -0500" stop="20261201045900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Los Vecinos Green</title>
+    </programme>
+    <programme start="20261201045900 -0500" stop="20261201052900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Kiff</title>
+    </programme>
+    <programme start="20261201052900 -0500" stop="20261201060000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Miraculous: Las aventuras de Ladybug</title>
+    </programme>
+    <programme start="20261201060000 -0500" stop="20261201062800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Miraculous: Las aventuras de Ladybug</title>
+    </programme>
+    <programme start="20261201062800 -0500" stop="20261201065600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Amphibia</title>
+    </programme>
+    <programme start="20261201065600 -0500" stop="20261201073000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Hamster &amp; Gretel</title>
+    </programme>
+    <programme start="20261201073000 -0500" stop="20261201075900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Zombies la serie re-animada</title>
+    </programme>
+    <programme start="20261201075900 -0500" stop="20261201082900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Phineas y Ferb</title>
+    </programme>
+    <programme start="20261201082900 -0500" stop="20261201085900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Miraculous: Las aventuras de Ladybug</title>
+    </programme>
+    <programme start="20261201085900 -0500" stop="20261201092600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Liv y Maddie</title>
+    </programme>
+    <programme start="20261201092600 -0500" stop="20261201095200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Liv y Maddie</title>
+    </programme>
+    <programme start="20261201095200 -0500" stop="20261201101900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Acampados</title>
+    </programme>
+    <programme start="20261201101900 -0500" stop="20261201103200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Los Vecinos Green</title>
+    </programme>
+    <programme start="20261201103200 -0500" stop="20261201105900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Los Hechiceros Más Allá De Waverly Place</title>
+    </programme>
+    <programme start="20261201105900 -0500" stop="20261201112800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Moon Girl y Devil, el dinosaurio</title>
+    </programme>
+    <programme start="20261201112800 -0500" stop="20261201115800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Kiff</title>
+    </programme>
+    <programme start="20261201115800 -0500" stop="20261201122900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Zombies la serie re-animada</title>
+    </programme>
+    <programme start="20261201122900 -0500" stop="20261201130000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Gravity Falls: Un Verano de Misterios</title>
+    </programme>
+    <programme start="20261201130000 -0500" stop="20261201132800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Phineas y Ferb</title>
+    </programme>
+    <programme start="20261201132800 -0500" stop="20261201133100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Art Attack Snacks</title>
+    </programme>
+    <programme start="20261201133100 -0500" stop="20261201135900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Miraculous: Las aventuras de Ladybug</title>
+    </programme>
+    <programme start="20261201135900 -0500" stop="20261201142700 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Los Vecinos Green</title>
+    </programme>
+    <programme start="20261201142700 -0500" stop="20261201142800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Dragon Striker estrellas del gorotama</title>
+    </programme>
+    <programme start="20261201142800 -0500" stop="20261201145900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Dragon Striker</title>
+    </programme>
+    <programme start="20261201145900 -0500" stop="20261201152900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Los Hechiceros Más Allá De Waverly Place</title>
+    </programme>
+    <programme start="20261201152900 -0500" stop="20261201155700 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Mejores enemigas</title>
+    </programme>
+    <programme start="20261201155700 -0500" stop="20261201162900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Vampirina Una Vampirina adolescente</title>
+    </programme>
+    <programme start="20261201162900 -0500" stop="20261201165700 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Jessie</title>
+    </programme>
+    <programme start="20261201165700 -0500" stop="20261201171200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Academia de brujas</title>
+    </programme>
+    <programme start="20261201171200 -0500" stop="20261201173000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Academia de brujas</title>
+    </programme>
+    <programme start="20261201173000 -0500" stop="20261201175700 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Hannah Montana</title>
+    </programme>
+    <programme start="20261201175700 -0500" stop="20261201182600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">¡Buena suerte Charlie!</title>
+    </programme>
+    <programme start="20261201182600 -0500" stop="20261201185200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Electric Bloom La mejor banda del mundo</title>
+    </programme>
+    <programme start="20261201185200 -0500" stop="20261201192000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Acampados</title>
+    </programme>
+    <programme start="20261201192000 -0500" stop="20261201195000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Vampirina Una Vampirina adolescente</title>
+    </programme>
+    <programme start="20261201195000 -0500" stop="20261201201600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Amphibia</title>
+    </programme>
+    <programme start="20261201201600 -0500" stop="20261201204100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Phineas y Ferb</title>
+    </programme>
+    <programme start="20261201204100 -0500" stop="20261201210400 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">StuGo Campamento de verano</title>
+    </programme>
+    <programme start="20261201210400 -0500" stop="20261201212800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Zombies la serie re-animada</title>
+    </programme>
+    <programme start="20261201212800 -0500" stop="20261201215100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Miraculous: Las aventuras de Ladybug</title>
+    </programme>
+    <programme start="20261201215100 -0500" stop="20261201221400 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">La casa Búho</title>
+    </programme>
+    <programme start="20261201221400 -0500" stop="20261201223600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Los Vecinos Green</title>
+    </programme>
+    <programme start="20261201223600 -0500" stop="20261201230000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Los Hechiceros Más Allá De Waverly Place</title>
+    </programme>
+    <programme start="20261201230000 -0500" stop="20261201232400 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Jessie</title>
+    </programme>
+    <programme start="20261201232400 -0500" stop="20261201234800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Los hechiceros de Waverly Place</title>
+    </programme>
+    <programme start="20261201233700 -0500" stop="20261202000100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Los hechiceros de Waverly Place</title>
+    </programme>
+    <programme start="20261201234800 -0500" stop="20261202001000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Kiff</title>
+    </programme>
+    <programme start="20261202000000 -0500" stop="20261202003000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Prodigiosa: las aventuras de Ladybug Temporada 5 Episodio 12 - Perfección</title>
+        <desc lang="es">Cuando los amigos de Marinette deciden ayudarla a acercarse a Adrien, toda la pandilla descubre que siempre hay que ser claros con los amigos.</desc>
+    </programme>
+    <programme start="20261202003000 -0500" stop="20261202010000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">The Owl House - La Casa Búho Temporada 1 Episodio 12 - Aventuras mágicas</title>
+        <desc lang="es">Luz necesita aprender un nuevo hechizo, por lo que Eda la lleva al lugar más mágico de la isla para entrenar.</desc>
+    </programme>
+    <programme start="20261202010000 -0500" stop="20261202013000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Los Green en la gran ciudad Temporada 3 Episodio 7 - ResponsaBill / El Repartinéitor</title>
+        <desc lang="es">Bill conoce a Doug Perkins y se lleva bien con él, solo para enojarlo cuando destruye su techo. Por otro lado, las funciones de entrega de Cricket se ponen a prueba contra el último invento de Gwendolyn Zapp, el Delivernator.</desc>
+    </programme>
+    <programme start="20261202013000 -0500" stop="20261202020000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Los hechiceros más allá de Waverly Place Temporada 3 Episodio 34 - Billie Russo-Penwulf y el prisionero de Wizcatraz</title>
+        <desc lang="es">Billie y Justin se disponen a entrar a Wizcatraz. Tras regresar de vuelta a casa, el resto de la familia y Winter intentan comunicarse con Alex.</desc>
+    </programme>
+    <programme start="20261202020000 -0500" stop="20261202023000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Jessie Temporada 3 Episodio 15 - ¿Dónde está Zuri?</title>
+        <desc lang="es">Jessie y Zuri descubren que Stewart tiene un nuevo y despreocupado "nano" llamado Hudson. Habiendo sido criada para querer a Stewart, Zuri se ofende cuando le dicen que no lo vea, y ambos se fugan juntos.</desc>
+    </programme>
+    <programme start="20261202023000 -0500" stop="20261202030000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Los hechiceros de Waverly Place Temporada 2 Episodio 29 - Hechiceros y vampiros contra zombies</title>
+        <desc lang="es">Justin convence a Juliet de que su cita de graduación será la más memorable.</desc>
+    </programme>
+    <programme start="20261202030000 -0500" stop="20261202033000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Kiff Temporada 1 Episodio 1 - Sed por brillar / El cuarto turno</title>
+        <desc lang="es">Kiff quiere el primer sorbo de una nueva fuente de agua y nada la detendrá. / Kiff se entera de que en la casa de Barry, su familia comparte el agua del baño y Kiff es el cuarto en la fila.</desc>
+    </programme>
+    <programme start="20261202033000 -0500" stop="20261202040000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Los Green en la gran ciudad Temporada 1 Episodio 14 - No apto para grillos / Compart-amento</title>
+        <desc lang="es">En el viaje al multiplex de películas de Big City, Cricket cree que es demasiado maduro para una película para niños, por lo que se cuela en una película para adultos. / Cricket registra su casa en un sitio web de viviendas compartidas.</desc>
+    </programme>
+    <programme start="20261202040000 -0500" stop="20261202043000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Prodigiosa: las aventuras de Ladybug Temporada 3 Episodio 21 - Cat Blanc</title>
+        <desc lang="es">Marinette usa sus poderes para dejarle un regalo a Adrien y él descubre su identidad secreta como Ladybug. Por tal motivo, Marinette es contactada desde el futuro para que revierta lo sucedido y así restaurar la línea de tiempo.</desc>
+    </programme>
+    <programme start="20261202043000 -0500" stop="20261202045500 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Las aventuras enredadas de Rapunzel Temporada 3 Episodio 62 - La venganza de Casandra - Parte 1</title>
+        <desc lang="es">Cuando Rapunzel se siente lista para empezar de cero y comenzar a vivir una vida normal, Cassandra regresa a Corona con una cuenta que saldar.</desc>
+    </programme>
+    <programme start="20261202045500 -0500" stop="20261202050000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Star vs. Las fuerzas del mal Temporada 1 Episodio 2 - De paseo con un pony</title>
+        <desc lang="es">La mejor amiga de Star viene desde su dimensión a visitarla y se siente amenazada por la nueva amistad de Star con Marco.</desc>
+    </programme>
+    <programme start="20261202050000 -0500" stop="20261202053000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Star vs. Las fuerzas del mal Temporada 2 Episodio 16 - Baby / Tras las tijeras perdidas</title>
+        <desc lang="es">Cuando Marco abusa de las tijeras dimensionales, una 'guardia de las tijeras' llamada Hekapoo le da un ultimátum.</desc>
+    </programme>
+    <programme start="20261202053000 -0500" stop="20261202063000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Phineas y Ferb Temporada 2 Episodio 21 - ¡Llegó la Navidad!</title>
+        <desc lang="es">Phineas y Ferb intentan convertir a la ciudad en una reluciente tarjeta navideña para Santa Claus.</desc>
+    </programme>
+    <programme start="20261208055000 -0500" stop="20261208060300 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Phineas y Ferb</title>
+        <desc lang="es">Temporada 5 Episodio 10 — No es una pijamada / La balada de Bubba Doof
+Los niños y Candace celebran una fiesta de pijamas la misma noche. / Phineas y Ferb construyen un pueblo del oeste mientras el agente P es capturado por el primo de Doofenshmirtz, Bubba Doof.</desc>
+        <episode-num system="onscreen">Temporada 5 Episodio 10</episode-num>
+    </programme>
+    <programme start="20261208060300 -0500" stop="20261208063000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Gravity Falls: un verano de misterios</title>
+        <desc lang="es">Temporada 2 Episodio 6 — La tiendita de regalos del horror
+Cuando Dipper trata de impresionar a Wendy actuando mayor de lo que verdaderamente es, lo invitan a unirse a un grupo de adolescentes que se dirigen a una vieja y abandonada tienda de abarrotes que podría estar embrujada...</desc>
+        <episode-num system="onscreen">Temporada 2 Episodio 6</episode-num>
+    </programme>
+    <programme start="20261208063000 -0500" stop="20261208070000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Los Green en la gran ciudad</title>
+        <desc lang="es">Temporada 1 Episodio 7 — Atascados / Mamá pájaro
+Bill lleva a la familia a un viaje por carretera, solo para terminar en un atasco. / Tilly encuentra un nido de pájaro y cuida los huevos, esperando que los polluelos se impriman en ella.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 7</episode-num>
+    </programme>
+    <programme start="20261208070000 -0500" stop="20261208072900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Kiff</title>
+        <desc lang="es">Temporada 1 Episodio 21 — Andando, brincando ¿voy? / ¿Sigo a la manada?
+Kiff y Barry aceptan transportar un piano para Helen a cambio de un deseo, pero no pueden decidir qué pedir. / Kiff es guía de un alumno nuevo en la escuela, pero no puede evitar que la familia de él interfiera.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 21</episode-num>
+    </programme>
+    <programme start="20261208072900 -0500" stop="20261208075900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Prodigiosa: las aventuras de Ladybug</title>
+        <desc lang="es">Temporada 6 Episodio 10 — El castillo oscuro
+Mylene protesta contra un nuevo proyecto urbanización, pero Ladybug debe intervenir cuando un enfurecido alcalde Bourgeois se transforma en el malvado Maledictador.</desc>
+        <episode-num system="onscreen">Temporada 6 Episodio 10</episode-num>
+    </programme>
+    <programme start="20261208075900 -0500" stop="20261208082800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Prodigiosa: las aventuras de Ladybug</title>
+        <desc lang="es">Temporada 6 Episodio 12 — Conductor imprudente
+Tras un suceso traumático, una joven desarrolla una grave fobia a las mariposas y se aísla en casa. Los intentos de su amiga por ayudarla le revelan que la magia no siempre es la solución.</desc>
+        <episode-num system="onscreen">Temporada 6 Episodio 12</episode-num>
+    </programme>
+    <programme start="20261208082800 -0500" stop="20261208090100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Anfibilandia</title>
+        <desc lang="es">Temporada 3 Episodio 8 — Hop Pop en Hollywood / Si le das una galleta a una rana
+Hop Pop intenta triunfar como actor en Hollywood. Luego Anne confía en un científico cuestionable que puede haber encontrado una manera de llevarlos a Amphibia.</desc>
+        <episode-num system="onscreen">Temporada 3 Episodio 8</episode-num>
+    </programme>
+    <programme start="20261208090100 -0500" stop="20261208093000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Hamster &amp; Gretel</title>
+        <desc lang="es">Temporada 1 Episodio 20 — Quiero ver qué mar hay / La fuga de Churro
+Gretel y Bailey pondrán a prueba los poderes de Grétel en la playa. Churro tendrá el día libre mientras la familia posa para un retrato.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 20</episode-num>
+    </programme>
+    <programme start="20261208093000 -0500" stop="20261208095900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">ZOMBIES: La serie re-animada</title>
+        <desc lang="es">Temporada 1 Episodio 10 — Algo de qué hablar / El último fan de pie
+Zed ve videos divertidos en ShrimpTok y termina teniendo que salvar a la humanidad. / Dae y Bree usan magia oscura para demostrar que son los fanáticos número uno de su banda favorita.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 10</episode-num>
+    </programme>
+    <programme start="20261208095900 -0500" stop="20261208102600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Phineas y Ferb</title>
+        <desc lang="es">Temporada 4 Episodio 14 — Gracias, pero no gracias / La historia de Troya
+Candace descubre que un vecino ha sido testigo de las travesuras de Phineas y Ferb. Por otro lado, los chicos recrean la guerra de Troya, pero con el toque Phineas y Ferb.</desc>
+        <episode-num system="onscreen">Temporada 4 Episodio 14</episode-num>
+    </programme>
+    <programme start="20261208102600 -0500" stop="20261208110000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Prodigiosa: las aventuras de Ladybug</title>
+        <desc lang="es">Temporada 3 Episodio 4 — Animaestro
+Cuando el director de una nueva película inspirada en Ladybug y Chat Noir es descuidado y menospreciado en su estreno, se convierte en Animaestro, quien quiere mostrar al mundo de qué están hechos los directores.</desc>
+        <episode-num system="onscreen">Temporada 3 Episodio 4</episode-num>
+    </programme>
+    <programme start="20261208110000 -0500" stop="20261208112500 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Liv y Maddie</title>
+        <desc lang="es">Temporada 2 Episodio 22 — Rooney-estreno
+La familia se prepara para competir entre sí en la Salchi-cheddar Fest de Wisconsin. Irónicamente, la premiere de Liv en "Hombres lobo en el espacio" es la misma noche.</desc>
+        <episode-num system="onscreen">Temporada 2 Episodio 22</episode-num>
+    </programme>
+    <programme start="20261208112500 -0500" stop="20261208120000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Liv y Maddie</title>
+        <desc lang="es">Temporada 2 Episodio 2 — Rooney cerámica
+Maddie se está recuperando de su lesión en la rodilla y decide comenzar un nuevo pasatiempo. Mientras, Karen le pide consejos a Liv sobre cómo vestirse cool, lo cual conlleva a un enfrentamiento de estilos entre madre e hija.</desc>
+        <episode-num system="onscreen">Temporada 2 Episodio 2</episode-num>
+    </programme>
+    <programme start="20261208120000 -0500" stop="20261208122900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Acampados</title>
+        <desc lang="es">Temporada 1 Episodio 6 — ¿Y ahora, puedes oírme?
+Como Zuri se queda en secreto con el teléfono celular por más tiempo del que tenía asignado, Hazel y Lou llevan a cabo una búsqueda por todo el campamento.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 6</episode-num>
+    </programme>
+    <programme start="20261208122900 -0500" stop="20261209010000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Los hechiceros más allá de Waverly Place</title>
+        <desc lang="es">Temporada 1 Episodio 5 — Los hechiceros solo quieren divertirse
+Billie y Justin deben trabajar juntos para deshacer un hechizo cuando la broma de Billie sale mal. Roman gana músculos gracias a una camiseta mágica. La mascota de la clase de Milo anda suelta por la casa.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 5</episode-num>
+    </programme>
+    <programme start="20261209010000 -0500" stop="20261209012900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Moon Girl y Devil, el dinosaurio</title>
+        <desc lang="es">Temporada 1 Episodio 7 — Buenas noches, Moon Girl
+Lunella intenta superar su incomodidad de encajar en una fiesta de pijamas creando un dispositivo para leer la mente, pero accidentalmente cambia de cerebro con Devil Dinosaur.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 7</episode-num>
+    </programme>
+    <programme start="20261209012900 -0500" stop="20261209015900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Kiff</title>
+        <desc lang="es">Temporada 1 Episodio 1 — Sed por brillar / El cuarto turno
+Kiff quiere el primer sorbo de una nueva fuente de agua y nada la detendrá. / Kiff se entera de que en la casa de Barry, su familia comparte el agua del baño y Kiff es el cuarto en la fila.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 1</episode-num>
+    </programme>
+    <programme start="20261209015900 -0500" stop="20261209023000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">ZOMBIES: La serie re-animada</title>
+        <desc lang="es">Temporada 1 Episodio 7 — Juego sucio / Atrapa la carne si puedes
+El estrés de dirigir la obra escolar hace que la energía alienígena de Addison se estropee; Wyatt se asocia con Eliza para ayudarlo a guardar un secreto de la manada de lobos.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 7</episode-num>
+    </programme>
+    <programme start="20261209023000 -0500" stop="20261209030000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Gravity Falls: un verano de misterios</title>
+        <desc lang="es">Temporada 1 Episodio 8 — Tesoro irracional
+Cuando Dipper y Mabel encuentran evidencia que indica que el alegado fundador del pueblo es un fraude, ellos se disponen a revelar este histórico encubrimiento y probar que las tonteras de Mabel no son algo malo.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 8</episode-num>
+    </programme>
+    <programme start="20261209030000 -0500" stop="20261209032900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Phineas y Ferb</title>
+        <desc lang="es">Temporada 6 Episodio 2 — Doofenclaus y la maldición del Pirata Santa
+Doof roba el espíritu navideño de Santa, convierdose en una versión festiva de sí mismo. Luego, Santa pierde sus recuerdos y piensa que es un pirata. Entonces, los niños trabajan para que todo vuelva a la normalidad.</desc>
+        <episode-num system="onscreen">Temporada 6 Episodio 2</episode-num>
+    </programme>
+    <programme start="20261209032900 -0500" stop="20261209033500 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Miraculous Chibi</title>
+        <desc lang="es">Temporada 2 Episodio 22 — Dibujado en las estrellas
+Para ganarse el corazón de Ladybug, Cat Noir reúne estrellas del cielo de París para formar con ellas un retrato y una constelación en forma de corazón. Mientras intenta acomodar las estrellas en el firmamento, surgen obstáculos cómicos.</desc>
+        <episode-num system="onscreen">Temporada 2 Episodio 22</episode-num>
+    </programme>
+    <programme start="20261209033500 -0500" stop="20261209040100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Prodigiosa: las aventuras de Ladybug</title>
+        <desc lang="es">Temporada 7 Episodio 159 — Chrysalis
+Marinette y Adrien intentan encontrar el momento adecuado, para decirse algo importante el uno al otro. Aparentemente, su compañera de clase, Aglaé, corre el riesgo de ser akumatizada.</desc>
+        <episode-num system="onscreen">Temporada 7 Episodio 159</episode-num>
+    </programme>
+    <programme start="20261209040100 -0500" stop="20261209042900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Los Green en la gran ciudad</title>
+        <desc lang="es">Temporada 1 Episodio 4 — Grillo-Niñera / Voltereta Bill
+Bill lleva a la abuela a un chequeo médico y deja a Tilly a cargo de Cricket./ Cricket se entera de que Will nunca se dio cuenta de su sueño de la infancia de convertirse en gimnasta.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 4</episode-num>
+    </programme>
+    <programme start="20261209042900 -0500" stop="20261209043000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Dragon Striker: Estrellas del Gorotama</title>
+        <desc lang="es">Temporada 1 Episodio 8 — Freki Savarog
+Freki es el delantero de los Shadows y cuenta con un tama con forma de hombre lobo.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 8</episode-num>
+    </programme>
+    <programme start="20261209043000 -0500" stop="20261209045900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Dragon Striker</title>
+        <desc lang="es">Temporada 1 Episodio 9 — El dragón interior
+Key recibe un ultimátum decisivo, por lo que deberá dominar su destructivo tama, o terminará siendo expulsado de Kal Asterock.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 9</episode-num>
+    </programme>
+    <programme start="20261209045900 -0500" stop="20261209053000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Los hechiceros más allá de Waverly Place</title>
+        <desc lang="es">Temporada 1 Episodio 2 — Solo vibras mortales
+El uso de magia por parte de Billie fuera de la guarida la mete en problemas con Justin, y su miedo a que la echen de otra casa sale a la superficie.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 2</episode-num>
+    </programme>
+    <programme start="20261209053000 -0500" stop="20261209055100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Mejores enemigas</title>
+        <desc lang="es">Temporada 1 Episodio 2 — Prohibido bailar
+La tensión entre Olivia y Río crece. Río se asegura un lugar en el equipo de baile que está armando Quinto para el mítico Free Five, pero para que Olivia no los delate, tiene que hacer el proyecto escolar con Agustín.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 2</episode-num>
+    </programme>
+    <programme start="20261209055100 -0500" stop="20261209055900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Phineas y Ferb</title>
+        <desc lang="es">Temporada 5 Episodio 10 — No es una pijamada / La balada de Bubba Doof
+Los niños y Candace celebran una fiesta de pijamas la misma noche. / Phineas y Ferb construyen un pueblo del oeste mientras el agente P es capturado por el primo de Doofenshmirtz, Bubba Doof.</desc>
+        <episode-num system="onscreen">Temporada 5 Episodio 10</episode-num>
+    </programme>
+    <programme start="20261209055900 -0500" stop="20261209060300 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Vampirina: una vampirina adolescente</title>
+        <desc lang="es">Temporada 2 Episodio 20 — Segundo a cargo
+Hazel usa su magia para dirigir el musical de otoño y así aislar a Vee hasta que se vaya de la escuela. Mientras, el grupo descubre que hay un hechicero en Wilson.</desc>
+        <episode-num system="onscreen">Temporada 2 Episodio 20</episode-num>
+    </programme>
+    <programme start="20261209060300 -0500" stop="20261209062900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Gravity Falls: un verano de misterios</title>
+        <desc lang="es">Temporada 1 Episodio 4 — La mano que mece a Mabel
+Dipper y Mabel descubren que su nuevo y aparentemente angelical vecino Gideon, resulta ser el psíquico adorado por el pueblo.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 4</episode-num>
+    </programme>
+    <programme start="20261209062900 -0500" stop="20261209063000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Los Green en la gran ciudad</title>
+        <desc lang="es">Temporada 5 Episodio 9 — Por siempre Navidad / Sueños de gloria
+Cricket y Tilly venden los regalos tejidos de la abuela para vivir la Navidad una y otra vez. / Gloria intenta superar a su prima Emily y termina patinando en un embarazoso espectáculo sobre hielo.</desc>
+        <episode-num system="onscreen">Temporada 5 Episodio 9</episode-num>
+    </programme>
+    <programme start="20261209063000 -0500" stop="20261209065600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Jessie</title>
+        <desc lang="es">Temporada 3 Episodio 6 — Los Ross reales
+Jessie se entusiasma cuando ella y los niños Ross son invitados a participar en un reality show.</desc>
+        <episode-num system="onscreen">Temporada 3 Episodio 6</episode-num>
+    </programme>
+    <programme start="20261209065600 -0500" stop="20261209070000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Kiff</title>
+        <desc lang="es">Temporada 1 Episodio 22 — ¡No puedes manejar el diente! / Búsqueda de errores
+Kiff tiene mucho que hacer hoy, pero cepillarse los dientes no está en su lista de prioridades./ Kiff, Barry y el equipo se propusieron hacer una película para divertirse con un rollo de bloopers, pero les resulta difícil.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 22</episode-num>
+    </programme>
+    <programme start="20261209070000 -0500" stop="20261209071600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Coven Academy: El secreto de las brujas</title>
+        <desc lang="es">Temporada 1 Episodio 6 — Las rosas son rojas
+Briar y Jake investigan nuevas pistas fuera de la escuela.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 6</episode-num>
+    </programme>
+    <programme start="20261209071600 -0500" stop="20261209072900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Coven Academy: El secreto de las brujas</title>
+        <desc lang="es">Temporada 1 Episodio 7 — Elige tu veneno
+Briar va a su primera fiesta escolar.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 7</episode-num>
+    </programme>
+    <programme start="20261209072900 -0500" stop="20261209073400 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Prodigiosa: las aventuras de Ladybug</title>
+        <desc lang="es">Temporada 6 Episodio 13 — Yaksi Gozen
+Mientras Adrien se pregunta cómo ser tan sorprendente como Marinette, Kagami y Félix se preguntan cómo evitar sorpresas desagradables. Pero un supervillano trastocará los planes de los cuatro adolescentes.</desc>
+        <episode-num system="onscreen">Temporada 6 Episodio 13</episode-num>
+    </programme>
+    <programme start="20261209073400 -0500" stop="20261209075800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Hannah Montana</title>
+        <desc lang="es">Temporada 2 Episodio 12 — Es una maravillosa Miley
+Miley desearía ser Hannah todo el tiempo.</desc>
+        <episode-num system="onscreen">Temporada 2 Episodio 12</episode-num>
+    </programme>
+    <programme start="20261209075800 -0500" stop="20261209080100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Prodigiosa: las aventuras de Ladybug</title>
+        <desc lang="es">Temporada 6 Episodio 16 — Noe
+Marinette está feliz; la vida en París parece finalmente tranquila. Pero cuando Mylène revela una película que difama a Ladybug y Cat Noir, Marinette se da cuenta de que todo podría cambiar si los parisinos se creen las mentiras.</desc>
+        <episode-num system="onscreen">Temporada 6 Episodio 16</episode-num>
+    </programme>
+    <programme start="20261209080100 -0500" stop="20261209083000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">¡Buena suerte, Charlie!</title>
+        <desc lang="es">Temporada 2 Episodio 51 — Día de ausencias
+Teddy falta a la escuela con Ivy para demostrar que puede ser mala.</desc>
+        <episode-num system="onscreen">Temporada 2 Episodio 51</episode-num>
+    </programme>
+    <programme start="20261209083000 -0500" stop="20261209085800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Electric Bloom: La mejor banda del mundo</title>
+        <desc lang="es">Temporada 1 Episodio 16 — Cómo tuvimos nuestra primera gran oportunidad (más o menos) - Primera parte
+Las chicas tienen una audición que podría cambiarles la vida y sus carreras. Aunque al mismo tiempo les piden de actuar en una boda. ¿Qué es lo que creen más conveniente de hacer?</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 16</episode-num>
+    </programme>
+    <programme start="20261209085800 -0500" stop="20261209090100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Hamster &amp; Gretel</title>
+        <desc lang="es">Temporada 1 Episodio 21 — Tan veloz que ni la ves / Bromistas sin causa
+Hámster y Gretel se encuentran con una súper villana muy rápida en el mall. Kevin pasa el sábado castigado para descubrir al culpable.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 21</episode-num>
+    </programme>
+    <programme start="20261209090100 -0500" stop="20261209092700 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Acampados</title>
+        <desc lang="es">Temporada 4 Episodio 5 — Máquinas de hacer amigos
+Ava descubre una fuente termal en el campamento Kikiwaka y busca mantenerlo en secreto. Lou ayuda a Gwen a tomar confianza.</desc>
+        <episode-num system="onscreen">Temporada 4 Episodio 5</episode-num>
+    </programme>
+    <programme start="20261209092700 -0500" stop="20261209092900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">ZOMBIES: La serie re-animada</title>
+        <desc lang="es">Temporada 1 Episodio 11 — No cancelen en reality, por favor / El culpable es Sasquatch
+Mothership produce un reality show protagonizado por todos los amigos de A-Spen; Eliza se involucra en una disputa entre hombres lobo y sasquatches.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 11</episode-num>
+    </programme>
+    <programme start="20261209092900 -0500" stop="20261209095600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Vampirina: una vampirina adolescente</title>
+        <desc lang="es">Temporada 1 Episodio 6 — El primer club
+Vee, Sophie y Britney hacen una audición para "The Spotlights", un club exclusivo para chicas en Wilson Hall. Al mismo tiempo, Elijah y Demi piensan en la posibilidad de ser compañeras de piso y lo intentan para ver cómo les va.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 6</episode-num>
+    </programme>
+    <programme start="20261209095600 -0500" stop="20261209095800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Anfibilandia</title>
+        <desc lang="es">Temporada 1 Episodio 20 — La reunión
+Durante un banquete ofrecido por los sapos, Anne se reencuentra con una amiga de su hogar.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 20</episode-num>
+    </programme>
+    <programme start="20261209095800 -0500" stop="20261209102100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Phineas y Ferb</title>
+        <desc lang="es">Temporada 4 Episodio 12 — ¿Qué es el amor? - Un buen giro
+Cuando Mamá se abruma con la organización de una fiesta barrial, les pide ayuda a Phineas y Ferb para que el final de fiesta sea memorable. Candace planea acusar a sus hermanos, pero al estar su madre de por medio, sus planes se complican.</desc>
+        <episode-num system="onscreen">Temporada 4 Episodio 12</episode-num>
+    </programme>
+    <programme start="20261209102100 -0500" stop="20261209102800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Phineas y Ferb</title>
+        <desc lang="es">Temporada 3 Episodio 82 — La Navidad familiar de Phineas y Ferb - Invierano
+Los chicos deciden organizar un especial tradicional de navidad en el que aparecen su familia y amigos. Por otro lado, los chicos crean una maquina de nieve para crear el Invierano.</desc>
+        <episode-num system="onscreen">Temporada 3 Episodio 82</episode-num>
+    </programme>
+    <programme start="20261209102800 -0500" stop="20261209104700 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Prodigiosa: las aventuras de Ladybug</title>
+        <desc lang="es">Temporada 3 Episodio 5 — Panadero
+Es el cumpleaños de los padres de Marinette y va a buscar a su abuelo Rolland para celebrar con ellos.</desc>
+        <episode-num system="onscreen">Temporada 3 Episodio 5</episode-num>
+    </programme>
+    <programme start="20261209104700 -0500" stop="20261209105800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">StuGo</title>
+        <desc lang="es">Temporada 1 Episodio 14 — La granja de piernas / Sed insaciable
+Merian es enviado a un lugar especial para aprender a relajarse. / Plinio saca a un naturalista de un pantano y se une a él en un viaje de descubrimiento.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 14</episode-num>
+    </programme>
+    <programme start="20261209105800 -0500" stop="20261209111000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">¡Buena suerte, Charlie!</title>
+        <desc lang="es">Temporada 1 Episodio 20 — Teddy encuentra un modo viral de enmendar su corazón roto
+Después de descubrir que Spencer estaba saliendo con las dos, Teddy y Skylar deciden reparar sus corazones rotos produciendo un video musical acerca de él.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 20</episode-num>
+    </programme>
+    <programme start="20261209111000 -0500" stop="20261209112400 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">ZOMBIES: La serie re-animada</title>
+        <desc lang="es">Temporada 1 Episodio 11 — No cancelen en reality, por favor / El culpable es Sasquatch
+Mothership produce un reality show protagonizado por todos los amigos de A-Spen; Eliza se involucra en una disputa entre hombres lobo y sasquatches.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 11</episode-num>
+    </programme>
+    <programme start="20261209112400 -0500" stop="20261209113300 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">¡Buena suerte, Charlie!</title>
+        <desc lang="es">Temporada 1 Episodio 23 — Charlie a cargo
+Como Amy y Bob no están disponibles, depende de Teddy engañar a PJ para que vaya al consultorio del dentista. Esto, sin embargo, deja solo a Gabe para cuidar de Charlie, quien seguramente está preparado.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 23</episode-num>
+    </programme>
+    <programme start="20261209113300 -0500" stop="20261209115000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Prodigiosa: las aventuras de Ladybug</title>
+        <desc lang="es">Temporada 5 Episodio 19 — Pretensión
+Marinette decide tener una conversación sincera con Gabriel Agreste sobre su relación con Adrien y su coraje inspira a su amiga Kagami, ¡quien intenta abrirse a su madre!</desc>
+        <episode-num system="onscreen">Temporada 5 Episodio 19</episode-num>
+    </programme>
+    <programme start="20261209115000 -0500" stop="20261209115800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Phineas y Ferb</title>
+        <desc lang="es">Temporada 1 Episodio 52 — ¡Diva Doofania!
+Cuando el hermano de Doofenshmirtz, Roger, es elegido alcalde, toma represalias construyendo su propio país.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 52</episode-num>
+    </programme>
+    <programme start="20261209115800 -0500" stop="20261209120300 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">The Owl House - La Casa Búho</title>
+        <desc lang="es">Temporada 1 Episodio 17 — Brujas improvisadas
+Para vengarse de Boscha por atormentarlos, Luz y la pandilla la desafían a un partido de Grudgby.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 17</episode-num>
+    </programme>
+    <programme start="20261209120300 -0500" stop="20261209122000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Acampados</title>
+        <desc lang="es">Temporada 1 Episodio 7 — Amigándose con el enemigo
+Emma convence a Lou de que deben hacer un esfuerzo para hacerse amigas de Hazel. Mientras, un productor de televisión consigue que Ravi, Zuri y Tiffany lo ayuden a cazar al legendario monstruo Kikiwaka.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 7</episode-num>
+    </programme>
+    <programme start="20261209122000 -0500" stop="20261209122900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Los Green en la gran ciudad</title>
+        <desc lang="es">Temporada 3 Episodio 14 — Frilly Tilly / Montado
+Tilly hace cambios en la ceremonia de mayoría de edad de su país y la abuela no quiere nada de eso; Cricket acelera su entrenamiento para un rodeo y queda atrapado en un montaje interminable.</desc>
+        <episode-num system="onscreen">Temporada 3 Episodio 14</episode-num>
+    </programme>
+    <programme start="20261209122900 -0500" stop="20261209124300 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Los hechiceros más allá de Waverly Place</title>
+        <desc lang="es">Temporada 1 Episodio 6 — La leyenda de los seguidores espeluznantes
+Cuando Billie usa un hechizo en su perfil de BadgerBook y accidentalmente encanta a sus compañeros de clase, debe encontrar una manera de romperlo para que todos vuelvan a la normalidad.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 6</episode-num>
+    </programme>
+    <programme start="20261209124300 -0500" stop="20261209125900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Los hechiceros más allá de Waverly Place</title>
+        <desc lang="es">Temporada 1 Episodio 7 — Necesitaremos una carroza más grande
+Billie recibe ayuda de un mago para terminar su tarea y conoce a un miembro de la familia Russo. Justin se encuentra con un antiguo mentor, mientras que Billie usa magia en la carroza del desfile de bienvenida de Roman.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 7</episode-num>
+    </programme>
+    <programme start="20261209125900 -0500" stop="20261210010700 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Moon Girl y Devil, el dinosaurio</title>
+        <desc lang="es">Temporada 1 Episodio 8 — La consentida de la clase
+Cuando Devil se pone celoso de compartir a Lunella con su hámster de la clase y accidentalmente libera al animal, debe buscar en la ciudad de Nueva York para llevar a casa al amigo peludo.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 8</episode-num>
+    </programme>
+    <programme start="20261210010700 -0500" stop="20261210012900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Jessie</title>
+        <desc lang="es">Temporada 4 Episodio 2 — Una buena rasurada
+La hermanastra de Jessie, Darla, viene de visita y Jessie le pide ayuda a Tony para ocultar el hecho de que ella finalmente no siguió adelante con la boda. Luke se afeita por primera vez.</desc>
+        <episode-num system="onscreen">Temporada 4 Episodio 2</episode-num>
+    </programme>
+    <programme start="20261210012900 -0500" stop="20261210013100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Kiff</title>
+        <desc lang="es">Temporada 1 Episodio 2 — ¡Vaya fiesta! / ¡Qué viaje!
+Helen acepta lanzarle un hechizo de natación a Barry, si Kiff le presenta al padre de Candle. / Un viaje por la ruta se vuelve una pesadilla, cuando unos motociclistas de aspecto aterrador persiguen a los Chatterley y a Barry.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 2</episode-num>
+    </programme>
+    <programme start="20261210013100 -0500" stop="20261210015400 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Los hechiceros de Waverly Place</title>
+        <desc lang="es">Temporada 3 Episodio 5 — Una noche con la momia
+Justin debe rastrear una momia como parte de sus deberes de caza de monstruos.</desc>
+        <episode-num system="onscreen">Temporada 3 Episodio 5</episode-num>
+    </programme>
+    <programme start="20261210015400 -0500" stop="20261210015800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Kiff</title>
+        <desc lang="es">Temporada 1 Episodio 8 — Día de medio año / Ya no suenes arpa
+Kiff está a cargo de la importante comida navideña y nada puede salir mal. / Barry se queda atrapado en un arpa que hace que cualquiera que la escuche quede atrapado en sus recuerdos.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 8</episode-num>
+    </programme>
+    <programme start="20261210015800 -0500" stop="20261210021600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">ZOMBIES: La serie re-animada</title>
+        <desc lang="es">Temporada 1 Episodio 8 — Cuando Bucky conoció a Barky / Entre más lo entierres, menos sentirás
+Bucky adopta un perro zombie llamado Barky para aumentar sus seguidores en línea; Wyatt se une a un monstruo que promete ayudarlo a superar su pelea con Eliza.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 8</episode-num>
+    </programme>
+    <programme start="20261210021600 -0500" stop="20261210023000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Los Green en la gran ciudad</title>
+        <desc lang="es">Temporada 1 Episodio 22 — La cena de la cosecha / Ganadores
+Sparks se enfrenta a su miedo de mojarse la cara para evitar que Zsa-Zsa arruine el viaje en barco de Paddlepaws Express. Lab Rat roba un pastel de pescado para el cumpleaños de Otto y atrapa a Bitsy.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 22</episode-num>
+    </programme>
+    <programme start="20261210023000 -0500" stop="20261210023900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Gravity Falls: un verano de misterios</title>
+        <desc lang="es">Temporada 1 Episodio 7 — Doble Dipper
+Dipper Pines busca una copiadora que clona humanos, pero todo se sale de control y los dobles se vuelven contra él. Mabel Pines buscar salvar su dignidad y la de sus nuevas amigas.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 7</episode-num>
+    </programme>
+    <programme start="20261210023900 -0500" stop="20261210030000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Prodigiosa: las aventuras de Ladybug</title>
+        <desc lang="es">Temporada 4 Episodio 3 — El grupo de los secretos
+Preocupadas porque Marinette guarda secretos constantemente, Alya, Juleka, Rose, Alix y Mylène vienen a su casa para hablar. Cuando Marinette las echa, las chicas son akumatizadas como un grupo de villanas anti secretos.</desc>
+        <episode-num system="onscreen">Temporada 4 Episodio 3</episode-num>
+    </programme>
+    <programme start="20261210030000 -0500" stop="20261210030200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Phineas y Ferb</title>
+        <desc lang="es">Temporada 5 Episodio 7 — La agente T / El traje de Candace
+Candace le pone a mamá un disfraz de Candace con la esperanza de que por fin vea el invento de los chicos. / Stacy asume el papel de agente de la OWCA para rescatar a Perry de unos malvados científicos.</desc>
+        <episode-num system="onscreen">Temporada 5 Episodio 7</episode-num>
+    </programme>
+    <programme start="20261210030200 -0500" stop="20261210032500 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Las aventuras enredadas de Rapunzel</title>
+        <desc lang="es">Temporada 3 Episodio 69 — Hay más en ti - Parte II
+Rapunzel y Cassandra tienen su batalla final.</desc>
+        <episode-num system="onscreen">Temporada 3 Episodio 69</episode-num>
+    </programme>
+    <programme start="20261210032500 -0500" stop="20261210032900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Star vs. Las fuerzas del mal</title>
+        <desc lang="es">Temporada 1 Episodio 4 — Ánimo, Star
+Star se siente triste porque no la llama el chico que le gusta, Oskar, así que Marco intenta animarla pero por accidente reúne a Ludo y su ejército de nuevos monstruos.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 4</episode-num>
+    </programme>
+    <programme start="20261210032900 -0500" stop="20261210033500 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Miraculous Chibi</title>
+        <desc lang="es">Temporada 2 Episodio 23 — La guardaespaldas
+Cuando el guardaespaldas habitual de Adrien (Placide I.T.) queda temporalmente fuera de servicio, Marinette toma su lugar con gafas oscuras y traje, decidida a proteger a Adrien y aprovechar para estar cerca de él.</desc>
+        <episode-num system="onscreen">Temporada 2 Episodio 23</episode-num>
+    </programme>
+    <programme start="20261210033500 -0500" stop="20261210033600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Prodigiosa: las aventuras de Ladybug</title>
+        <desc lang="es">Temporada 1 Episodio 1 — Clima tempestuoso
+Ladybug y Cat Noir se enfrentan a Clima Tempestuoso, una feroz adversaria que sumerge a Paris en un caos climático.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 1</episode-num>
+    </programme>
+    <programme start="20261210033600 -0500" stop="20261210034800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Star vs. Las fuerzas del mal</title>
+        <desc lang="es">Temporada 4 Episodio 12 — El mundo de Kelly
+Marco visita el hogar de Kelly para hacer sus tortas ahogadas, pero terminan realizando otras actividades. En una de ellas, ambos se arriesgan a perder sus extremidades para entregar un libro a la biblioteca.</desc>
+        <episode-num system="onscreen">Temporada 4 Episodio 12</episode-num>
+    </programme>
+    <programme start="20261210034800 -0500" stop="20261210040100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Prodigiosa: las aventuras de Ladybug</title>
+        <desc lang="es">Temporada 3 Episodio 4 — Animaestro
+Cuando el director de una nueva película inspirada en Ladybug y Chat Noir es descuidado y menospreciado en su estreno, se convierte en Animaestro, quien quiere mostrar al mundo de qué están hechos los directores.</desc>
+        <episode-num system="onscreen">Temporada 3 Episodio 4</episode-num>
+    </programme>
+    <programme start="20261210040100 -0500" stop="20261210041100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Los Green en la gran ciudad</title>
+        <desc lang="es">Temporada 1 Episodio 7 — Atascados / Mamá pájaro
+Bill lleva a la familia a un viaje por carretera, solo para terminar en un atasco. / Tilly encuentra un nido de pájaro y cuida los huevos, esperando que los polluelos se impriman en ella.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 7</episode-num>
+    </programme>
+    <programme start="20261210041100 -0500" stop="20261210043000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Phineas y Ferb</title>
+        <desc lang="es">Temporada 5 Episodio 17 — Reservación para cenar / Bañera de pan
+Vanessa y Monty llevan a sus padres, Doof y Monogram, que están enfrentados, a una cena para "conocer a los padres". / Buford vive una aventura disparatada con un jacuzzi hecho con un cuenco de pan.</desc>
+        <episode-num system="onscreen">Temporada 5 Episodio 17</episode-num>
+    </programme>
+    <programme start="20261210043000 -0500" stop="20261210043100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Dragon Striker: Estrellas del Gorotama</title>
+        <desc lang="es">Temporada 1 Episodio 9 — Casper Ferreiro
+Casper es cocapitán y extremo de los Bards, y posee un control magnético del balón.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 9</episode-num>
+    </programme>
+    <programme start="20261210043100 -0500" stop="20261210043400 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Dragon Striker</title>
+        <desc lang="es">Temporada 1 Episodio 10 — La sanguijuela
+Tras el misterioso ataque hacia Falco, todas las pruebas apuntan a uno de los caballeros. Ellos deberán enfrentar un asqueroso adversario para sobrevivir.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 10</episode-num>
+    </programme>
+    <programme start="20261210043400 -0500" stop="20261210050000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Acampados</title>
+        <desc lang="es">Temporada 2 Episodio 30 — La casa del árbol del terror
+Zuri, Jorge y Tiffany encuentran una casa abandonada en un árbol y la restauran para utilizarla como un nuevo sitio donde divertirse. Emma y Lou compiten contra Ravi y Xander en un concurso de chicos contra chicas.</desc>
+        <episode-num system="onscreen">Temporada 2 Episodio 30</episode-num>
+    </programme>
+    <programme start="20261210050000 -0500" stop="20261210052500 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Star vs. Las fuerzas del mal</title>
+        <desc lang="es">Temporada 3 Episodio 1 — Regreso a Mewni / La impávida Moon
+Cuando Star regresa a la dimensión de su hogar, descubre que la magia está desapareciendo en todo el reino. Star debe profundizar y desafiar a su archienemigo Ludo en un esfuerzo por salvar a su familia y su reino.</desc>
+        <episode-num system="onscreen">Temporada 3 Episodio 1</episode-num>
+    </programme>
+    <programme start="20261210052500 -0500" stop="20261210053000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Phineas y Ferb</title>
+        <desc lang="es">Temporada 2 Episodio 27 — El encantador de lagartos / Rodeo robot
+Ferb se hace amigo de un camaleón que crece a proporciones gigantescas./ Phineas y Ferb montan un rodeo completo con un rebaño de toros robóticos.</desc>
+        <episode-num system="onscreen">Temporada 2 Episodio 27</episode-num>
+    </programme>
+    <programme start="20261210053000 -0500" stop="20261210055100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Mejores enemigas</title>
+        <desc lang="es">Temporada 1 Episodio 3 — Free Five: ¿adentro o afuera?
+Quinto encuentra al último integrante de su equipo y Río se dedica a buscarle un nombre a su nuevo grupo. Mientras tanto, Olivia hace un hallazgo inesperado y, sin saberlo, ayuda a Río a bautizar al equipo de baile.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 3</episode-num>
+    </programme>
+    <programme start="20261210055100 -0500" stop="20261210060000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Phineas y Ferb</title>
+        <desc lang="es">Temporada 5 Episodio 10 — No es una pijamada / La balada de Bubba Doof
+Los niños y Candace celebran una fiesta de pijamas la misma noche. / Phineas y Ferb construyen un pueblo del oeste mientras el agente P es capturado por el primo de Doofenshmirtz, Bubba Doof.</desc>
+        <episode-num system="onscreen">Temporada 5 Episodio 10</episode-num>
+    </programme>
+    <programme start="20261210060000 -0500" stop="20261210060300 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Vampirina: una vampirina adolescente</title>
+        <desc lang="es">Temporada 2 Episodio 5 — Pensándolo dos veces
+Llega Halloween y la transmisión en vivo, pero Vee empieza a dudar de sí misma. La Reina Hechicera secuestra a Vee y a Elijah y Vee se debate si debe renunciar a su naturaleza de vampira</desc>
+        <episode-num system="onscreen">Temporada 2 Episodio 5</episode-num>
+    </programme>
+    <programme start="20261210060300 -0500" stop="20261210062800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Gravity Falls: un verano de misterios</title>
+        <desc lang="es">Temporada 1 Episodio 1 — Turista atrapado
+Los jóvenes mellizos Dipper y Mabel Pines llegan al remoto pueblo de Gravity Falls para pasar sus vacaciones de verano con su tío abuelo Stan.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 1</episode-num>
+    </programme>
+    <programme start="20261210062800 -0500" stop="20261210063000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Los Green en la gran ciudad</title>
+        <desc lang="es">Temporada 1 Episodio 6 — Operación fotografía / Al rescate de Remy
+Bill promete a su familia un viaje al patio de comidas del centro comercial, pero los engaña para que vayan a un estudio de retratos familiares. / Remy se salta su lección de violín para pasar el rato con Cricket.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 6</episode-num>
+    </programme>
+    <programme start="20261210063000 -0500" stop="20261210070000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Jessie</title>
+        <desc lang="es">Temporada 3 Episodio 62 — El concurso musical
+Cuando una nueva chica se muda al edificio, Jessie le pide a Emma que la invite a su fiesta como un gesto de bienvenida.</desc>
+        <episode-num system="onscreen">Temporada 3 Episodio 62</episode-num>
+    </programme>
+    <programme start="20261210070000 -0500" stop="20261210070100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Kiff</title>
+        <desc lang="es">Temporada 1 Episodio 23 — Cuando cortas, cortas / La crisis de madurez de Harry
+Reggie es el primer niño de Table Town que corta su propio césped y Kiff quiere ser el segundo. / Cuando Harry huye, Barry y Kiff hacen todo lo posible para traerlo de regreso.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 23</episode-num>
+    </programme>
+    <programme start="20261210070100 -0500" stop="20261210071700 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Coven Academy: El secreto de las brujas</title>
+        <desc lang="es">Temporada 1 Episodio 8 — El espejo vidente
+Briar encuentra un dispositivo extraño. Luego, Sasha descubre un secreto dentro del mundo de las brujas.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 8</episode-num>
+    </programme>
+    <programme start="20261210071700 -0500" stop="20261210073000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Coven Academy: El secreto de las brujas</title>
+        <desc lang="es">Temporada 1 Episodio 9 — Prueba de fuego
+Las chicas tienen un examen difícil y Jake recurre al Sr. Cole. Luego, las estudiantes tienen un gran enfrentamiento.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 9</episode-num>
+    </programme>
+    <programme start="20261210073000 -0500" stop="20261210073400 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Prodigiosa: las aventuras de Ladybug</title>
+        <desc lang="es">Temporada 6 Episodio 14 — Couchorak
+Mientras Zoé evita a personas maliciosas, Ladybug y su equipo se enfrentan a extraños sucesos en París. Además de enfrentarse a un supervillano particularmente vengativo, los Miraculers tendrán cazar a un misterioso justiciero enmascarado.</desc>
+        <episode-num system="onscreen">Temporada 6 Episodio 14</episode-num>
+    </programme>
+    <programme start="20261210073400 -0500" stop="20261210075900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Hannah Montana</title>
+        <desc lang="es">Temporada 2 Episodio 5 — Me llamo Hannah, escúchame croar
+Cuando Miley se despierta habiendo perdido su voz, tendrá que pasar por el quirófano para que la operen de la garganta. Sueña con su madre antes de la operación, y ella le dice que todo va a salir bien con la ayuda de familia y amigos.</desc>
+        <episode-num system="onscreen">Temporada 2 Episodio 5</episode-num>
+    </programme>
+    <programme start="20261210075900 -0500" stop="20261210080100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Prodigiosa: las aventuras de Ladybug</title>
+        <desc lang="es">Temporada 6 Episodio 8 — Vampigami
+Un apreciado musical de terror celebra su cincuenta aniversario. A pesar de su miedo a los espectáculos de terror, Marinette asiste con Adrien, pero Nelson usa a Prem para crear tensión entre Rose y Juleka.</desc>
+        <episode-num system="onscreen">Temporada 6 Episodio 8</episode-num>
+    </programme>
+    <programme start="20261210080100 -0500" stop="20261210082900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">¡Buena suerte, Charlie!</title>
+        <desc lang="es">Temporada 2 Episodio 28 — Hora del cuento
+Amy y Teddy compiten por quién será la que venda más libros para niños.</desc>
+        <episode-num system="onscreen">Temporada 2 Episodio 28</episode-num>
+    </programme>
+    <programme start="20261210082900 -0500" stop="20261210083000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Anfibilandia</title>
+        <desc lang="es">Temporada 3 Episodio 10 — Escape a Amphibia
+Con una oportunidad de hacer que los Plantar regresen a Amphibia, Anne y sus padres deben enfrentarse al Sr. X y al FBI.</desc>
+        <episode-num system="onscreen">Temporada 3 Episodio 10</episode-num>
+    </programme>
+    <programme start="20261210083000 -0500" stop="20261210085900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Electric Bloom: La mejor banda del mundo</title>
+        <desc lang="es">Temporada 1 Episodio 17 — Cómo (más o menos) conseguimos nuestra primera gran oportunidad - Segunda parte
+Electric Bloom tiene la oportunidad de su vida: conocer a un famoso productor musical. Sin embargo, la experiencia no es para nada la que esperaban.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 17</episode-num>
+    </programme>
+    <programme start="20261210085900 -0500" stop="20261210090000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Hamster &amp; Gretel</title>
+        <desc lang="es">Temporada 1 Episodio 22 — Verónica, ¿va en caída? / Ya viene la Reina Fría
+Gretel y Bailey acompañan a Verónica Hill durante el día de orientación profesional. / Hámster y Gretel se enfrentan a la Reina Helada.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 22</episode-num>
+    </programme>
+    <programme start="20261210090000 -0500" stop="20261210092800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Acampados</title>
+        <desc lang="es">Temporada 4 Episodio 6 — Agua bajo el muelle
+Destiny organiza un baile para recaudar dinero con el que limpiar el lago Kikiwaka. Con la intención de vender más boletos, Destiny invita al baile a Austin Justin, el rival de Noah.</desc>
+        <episode-num system="onscreen">Temporada 4 Episodio 6</episode-num>
+    </programme>
+    <programme start="20261210092800 -0500" stop="20261210093000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Vampirina: una vampirina adolescente</title>
+        <desc lang="es">Temporada 1 Episodio 8 — La primera pesadilla
+Elijah quiere contarle un secreto a Vee pero una gárgola impide que esto suceda. Mientras tanto, Sophie y Demi usan un esqueleto de juguete para ayudar a Elijah con una tarea de baile.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 8</episode-num>
+    </programme>
+    <programme start="20261210093000 -0500" stop="20261210095500 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">ZOMBIES: La serie re-animada</title>
+        <desc lang="es">Temporada 1 Episodio 13 — El reegreso del Zed viviente / Que mal pintas
+Zed es perseguido por un fantasma digital de su yo más joven; Addison debe encontrar una forma de silenciar a su crítico interno antes de renunciar al arte por completo.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 13</episode-num>
+    </programme>
+    <programme start="20261210095500 -0500" stop="20261210100000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Anfibilandia</title>
+        <desc lang="es">Temporada 2 Episodio 1 — El plan de Anne / Un fuerte en el camino
+Anne y los Plantar hacen los preparativos para ir a Newtopia a buscar las respuestas de la caja de música. Los Plantars están en el camino a Newtopia. Sprig y Anne quieren vivir emocionantes aventuras, pero Hop Pop se lo prohíbe.</desc>
+        <episode-num system="onscreen">Temporada 2 Episodio 1</episode-num>
+    </programme>
+    <programme start="20261210100000 -0500" stop="20261210102100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Phineas y Ferb</title>
+        <desc lang="es">Temporada 4 Episodio 17 — Vivan los miedos / Un día de suerte
+Cuando Candace es accidentalmente alcanzada por el inador de Doofenshmirtz que dispara buena y mala suerte, ella se da cuenta de que tiene buenas chances de acusar a Phineas y Ferb.</desc>
+        <episode-num system="onscreen">Temporada 4 Episodio 17</episode-num>
+    </programme>
+    <programme start="20261210102100 -0500" stop="20261210102900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Phineas y Ferb</title>
+        <desc lang="es">Temporada 3 Episodio 32 — El cocodrilo / Cambiando canales
+Danville se entera de que Crikey el cocodrilo ha desaparecido./ Phineas y Ferb crean sus propios programas de TV y comerciales que incluyen a Baljeet y Buford.</desc>
+        <episode-num system="onscreen">Temporada 3 Episodio 32</episode-num>
+    </programme>
+    <programme start="20261210102900 -0500" stop="20261210104600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Prodigiosa: las aventuras de Ladybug</title>
+        <desc lang="es">Temporada 3 Episodio 56 — Reversora
+Ladybug y Cat Noir se enfrentan a una antigua amiga del Maestro Fu. Transformada en Backwarder, quiere recuperar el tiempo perdido robándoselo a otros para obtener una carta que cree que proviene del Maestro Fu.</desc>
+        <episode-num system="onscreen">Temporada 3 Episodio 56</episode-num>
+    </programme>
+    <programme start="20261210104600 -0500" stop="20261210105800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">StuGo</title>
+        <desc lang="es">Temporada 1 Episodio 15 — Plantcis / La gran aventura de la ensalada de huevos de Big Ol' Head
+Francis debe proteger una planta de una amenaza nefasta. / Merian lucha por abrir un puesto de ensaladas de huevo con Plinio.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 15</episode-num>
+    </programme>
+    <programme start="20261210105800 -0500" stop="20261210110900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Jessie</title>
+        <desc lang="es">Temporada 2 Episodio 23 — Jessie-nator: el día del rencor final
+La Jessie del futuro aparece de una máquina del tiempo-elevador para advertirle a la Jessie del presente que corra por su vida.</desc>
+        <episode-num system="onscreen">Temporada 2 Episodio 23</episode-num>
+    </programme>
+    <programme start="20261210110900 -0500" stop="20261210112400 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">ZOMBIES: La serie re-animada</title>
+        <desc lang="es">Temporada 1 Episodio 13 — El reegreso del Zed viviente / Que mal pintas
+Zed es perseguido por un fantasma digital de su yo más joven; Addison debe encontrar una forma de silenciar a su crítico interno antes de renunciar al arte por completo.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 13</episode-num>
+    </programme>
+    <programme start="20261210112400 -0500" stop="20261210113200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Jessie</title>
+        <desc lang="es">Temporada 2 Episodio 18 — Problemas de conejos
+Cuando Zuri pierde interés en ser niñera de la mascota conejo de su clase, Jessie intercede pero pierde el conejo. Mientras, Emma se enamora de un atleta de la escuela, y le pide ayuda a Luke para saber más sobre deportes.</desc>
+        <episode-num system="onscreen">Temporada 2 Episodio 18</episode-num>
+    </programme>
+    <programme start="20261210113200 -0500" stop="20261210115700 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Prodigiosa: las aventuras de Ladybug</title>
+        <desc lang="es">Temporada 5 Episodio 20 — Revelación
+Cuando Lila llama a elecciones para reemplazar a Marinette como representante del curso, la campaña termina mal. Cuidado, con Lila, las cosas no suelen ser lo que parecen...</desc>
+        <episode-num system="onscreen">Temporada 5 Episodio 20</episode-num>
+    </programme>
+    <programme start="20261210115700 -0500" stop="20261210115800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">The Owl House - La Casa Búho</title>
+        <desc lang="es">Temporada 1 Episodio 18 — La agonía de una bruja
+En una excursión escolar al misterioso Castillo del Emperador, Luz se aparta del grupo y se pone en peligro.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 18</episode-num>
+    </programme>
+    <programme start="20261210115800 -0500" stop="20261210121800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Acampados</title>
+        <desc lang="es">Temporada 1 Episodio 8 — ¡Waka, waka, waka!
+Ravi y Tiffany consiguen el video que prueba que El Kikiwaka existe. Mientras, Emma y Lou tratan de vender más que Hazel en un festival que celebra el día de El Kikiwaka.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 8</episode-num>
+    </programme>
+    <programme start="20261210121800 -0500" stop="20261210122700 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Los Green en la gran ciudad</title>
+        <desc lang="es">Temporada 3 Episodio 75 — Pizza Deliverance / Chica Caballo
+Una repartidora de pizzas de la gran ciudad debe huir de una familia campesina enloquecida; Cuando Bill consigue un caballo por un día, Tilly debe ocultar cuánto odia en secreto a los caballos.</desc>
+        <episode-num system="onscreen">Temporada 3 Episodio 75</episode-num>
+    </programme>
+    <programme start="20261210122700 -0500" stop="20261210124100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Los hechiceros más allá de Waverly Place</title>
+        <desc lang="es">Temporada 1 Episodio 7 — Necesitaremos una carroza más grande
+Billie recibe ayuda de un mago para terminar su tarea y conoce a un miembro de la familia Russo. Justin se encuentra con un antiguo mentor, mientras que Billie usa magia en la carroza del desfile de bienvenida de Roman.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 7</episode-num>
+    </programme>
+    <programme start="20261210124100 -0500" stop="20261210125800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Los hechiceros más allá de Waverly Place</title>
+        <desc lang="es">Temporada 1 Episodio 8 — No puedes controlar al diente
+Cuando su hechizo para quitarle las muelas del juicio a Justin también le quita toda su sabiduría por error, Billie se queda vigilando a un Justin imprudente.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 8</episode-num>
+    </programme>
+    <programme start="20261210125800 -0500" stop="20261211010600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Moon Girl y Devil, el dinosaurio</title>
+        <desc lang="es">Temporada 1 Episodio 9 — Adiós a los comerciales
+Lunella crea un dispositivo que le permite avanzar rápidamente a través de tareas y tareas mundanas, pero le cuesta manejar los efectos secundarios inesperados.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 9</episode-num>
+    </programme>
+    <programme start="20261211010600 -0500" stop="20261211012800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Jessie</title>
+        <desc lang="es">Temporada 4 Episodio 83 — De safari con mi ex
+Los chicos Ross están convencidos de que Jessie está camino a África para reavivar su relación con su exprometido, Brooks. En un esfuerzo por detenerla, los chicos realizan el viaje a África y se ven envueltos en una alocada aventura.</desc>
+        <episode-num system="onscreen">Temporada 4 Episodio 83</episode-num>
+    </programme>
+    <programme start="20261211012800 -0500" stop="20261211012900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Kiff</title>
+        <desc lang="es">Temporada 1 Episodio 3 — El DJ del almuerzo / Feria laboral
+Kiff y Barry investigan dónde va el hermano de Barry cuando falta a clases. / Kiff y Barry consiguen trabajos de verano en el ayuntamiento para ayudar a los ciudadanos de Table Town en todo lo que puedan.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 3</episode-num>
+    </programme>
+    <programme start="20261211012900 -0500" stop="20261211015200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Los hechiceros de Waverly Place</title>
+        <desc lang="es">Temporada 3 Episodio 7 — Harper, la maratonista
+Harper descubre que Alex la ayudó a ganar muchas competiciones.</desc>
+        <episode-num system="onscreen">Temporada 3 Episodio 7</episode-num>
+    </programme>
+    <programme start="20261211015200 -0500" stop="20261211015700 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Kiff</title>
+        <desc lang="es">Temporada 1 Episodio 9 — Amigoversario / Totalmente Table Town
+Kiff y Barry son idénticos en todo. Sin embargo, un regalo extra puede inclinar la balanza. / Kiff y la pandilla se pierden en el bosque durante un encuentro aterrador.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 9</episode-num>
+    </programme>
+    <programme start="20261211015700 -0500" stop="20261211021500 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">ZOMBIES: La serie re-animada</title>
+        <desc lang="es">Temporada 1 Episodio 9 — Que nadie menosprecie a dos mejores amigas / Cuidadores de mascotas fastidiosas
+Preocupados por estar distanciándose, Addison y Bree deciden reavivar su conexión de mejores amigos; Addison y Zed abren un negocio de cuidado de mascotas sobrenatural.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 9</episode-num>
+    </programme>
+    <programme start="20261211021500 -0500" stop="20261211022400 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Los Green en la gran ciudad</title>
+        <desc lang="es">Temporada 1 Episodio 24 — Hola, Henry / El juego de las personas
+Tilly intenta ventriloquia para el micrófono abierto de Big Coffee, pero su muñeco aterroriza a Cricket./ La familia juega al juego de ver a la gente, inventando historias sobre la personas que pasan.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 24</episode-num>
+    </programme>
+    <programme start="20261211022400 -0500" stop="20261211023700 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Gravity Falls: un verano de misterios</title>
+        <desc lang="es">Temporada 1 Episodio 10 — Los busca-pleitos
+Luego de que Robbie, el novio de Wendy, desafía a Dipper a una batalla de videojuegos, éste entra en shock cuando su luchador favorito, RumbleMcSkirmish, cobra vida para defenderlo.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 10</episode-num>
+    </programme>
+    <programme start="20261211023700 -0500" stop="20261211025900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Prodigiosa: las aventuras de Ladybug</title>
+        <desc lang="es">Temporada 4 Episodio 4 — Señor Pichón 72
+El Sr. Ramier es akumatizado en el Sr. Paloma por vez número 72, pero esta vez puede convertir a las personas en palomas malvadas.</desc>
+        <episode-num system="onscreen">Temporada 4 Episodio 4</episode-num>
+    </programme>
+    <programme start="20261211025900 -0500" stop="20261211030000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Phineas y Ferb</title>
+        <desc lang="es">Temporada 5 Episodio 8 — El sastre / Fuera de tu personaje
+Después de que Doof se convierta en un hombre polilla y se coma el sombrero de Perry, hacen una visita al Zapatero OWCA. / Los chicos construyen un plató de aventuras espaciales para que Baljeet aprenda a actuar.</desc>
+        <episode-num system="onscreen">Temporada 5 Episodio 8</episode-num>
+    </programme>
+    <programme start="20261211030000 -0500" stop="20261211032300 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Las aventuras enredadas de Rapunzel</title>
+        <desc lang="es">Temporada 3 Episodio 70 — Hay más en ti - Parte III
+En esta épica prueba final, Zhan Tiri usa el poder de la piedra lunar y la gota solar. Rapunzel tiene una última oportunidad de salvar el reino, pero no puede hacerlo sola.</desc>
+        <episode-num system="onscreen">Temporada 3 Episodio 70</episode-num>
+    </programme>
+    <programme start="20261211032300 -0500" stop="20261211032900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Star vs. Las fuerzas del mal</title>
+        <desc lang="es">Temporada 1 Episodio 8 — Misión compras
+Star y Marco deben navegar por una tienda con forma de laberinto, Misión Compras, para obtener un nuevo cargador para la varita mágica antes de que la de Star deje de funcionar para siempre.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 8</episode-num>
+    </programme>
+    <programme start="20261211032900 -0500" stop="20261211033400 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Miraculous Chibi</title>
+        <desc lang="es">Temporada 2 Episodio 24 — El yoyó
+Mientras se encuentran en una feria, Cat Noir pierde el yo-yo mágico de Ladybug. Para evitar que Ladybug note la pérdida y se enfade, Cat Noir lo sustituye por un yo-yo falso de juguete mientras busca desesperadamente el original.</desc>
+        <episode-num system="onscreen">Temporada 2 Episodio 24</episode-num>
+    </programme>
+    <programme start="20261211033400 -0500" stop="20261211033500 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Star vs. Las fuerzas del mal</title>
+        <desc lang="es">Temporada 4 Episodio 65 — La Princesa Quásar Caterpillar y la campana mágica
+Ludo quiere olvidar su pasado y seguir adelante con su vida.</desc>
+        <episode-num system="onscreen">Temporada 4 Episodio 65</episode-num>
+    </programme>
+    <programme start="20261211033500 -0500" stop="20261211034600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Prodigiosa: las aventuras de Ladybug</title>
+        <desc lang="es">Temporada 1 Episodio 2 — Burbujeo
+Ladybug y Cat Noir luchan contra su amigo Nino que fue akumatizado y transformado en Burbujeo.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 2</episode-num>
+    </programme>
+    <programme start="20261211034600 -0500" stop="20261211040100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Prodigiosa: las aventuras de Ladybug</title>
+        <desc lang="es">Temporada 3 Episodio 5 — Panadero
+Es el cumpleaños de los padres de Marinette y va a buscar a su abuelo Rolland para celebrar con ellos.</desc>
+        <episode-num system="onscreen">Temporada 3 Episodio 5</episode-num>
+    </programme>
+    <programme start="20261211040100 -0500" stop="20261211040800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Los Green en la gran ciudad</title>
+        <desc lang="es">Temporada 1 Episodio 4 — Grillo-Niñera / Voltereta Bill
+Bill lleva a la abuela a un chequeo médico y deja a Tilly a cargo de Cricket./ Cricket se entera de que Will nunca se dio cuenta de su sueño de la infancia de convertirse en gimnasta.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 4</episode-num>
+    </programme>
+    <programme start="20261211040800 -0500" stop="20261211042800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Phineas y Ferb</title>
+        <desc lang="es">Temporada 5 Episodio 154 — Examen de accesos / Calabozos y citas
+Monogram y Carl inspeccionan las múltiples entradas a la guarida del Agente P. A su vez, Candace intenta hablar con la Fuerza Misteriosa. / Como si fuera un juego, los chicos se aventuran en una mazmorra.</desc>
+        <episode-num system="onscreen">Temporada 5 Episodio 154</episode-num>
+    </programme>
+    <programme start="20261211042800 -0500" stop="20261211042900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Dragon Striker: Estrellas del Gorotama</title>
+        <desc lang="es">Temporada 1 Episodio 3 — Callista Ferreiro
+Callista es cocapitana de los Bards y juega como extremo; utiliza un tama de control magnético.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 3</episode-num>
+    </programme>
+    <programme start="20261211042900 -0500" stop="20261211043200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Dragon Striker</title>
+        <desc lang="es">Temporada 1 Episodio 11 — Revelaciones
+Key no puede esperar para estrenar su movimiento insignia, dentro de un reñido duelo contra The Bards.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 11</episode-num>
+    </programme>
+    <programme start="20261211043200 -0500" stop="20261211050000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Acampados</title>
+        <desc lang="es">Temporada 2 Episodio 13 — ¿Me pemites, mamá?
+Lou alucina cuando su heroína, la legendaria Christina Ross, visita el Campamento Kikiwaka. Los chicos de la Cabaña Oso Pardo hacen una excursión con acampada nocturna.</desc>
+        <episode-num system="onscreen">Temporada 2 Episodio 13</episode-num>
+    </programme>
+    <programme start="20261211050000 -0500" stop="20261211050200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Star vs. Las fuerzas del mal</title>
+        <desc lang="es">Temporada 3 Episodio 3 — El defensor del charco / El rey Ludo
+Star y la reina Moon escapan del peligro de Toffee, mientras que en Mewni queda a cargo River. Éste hace fiestas todo el tiempo para no pensar en su hija y esposa.</desc>
+        <episode-num system="onscreen">Temporada 3 Episodio 3</episode-num>
+    </programme>
+    <programme start="20261211050200 -0500" stop="20261211052500 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Los hechiceros más allá de Waverly Place</title>
+        <desc lang="es">Temporada 1 Episodio 5 — Los hechiceros solo quieren divertirse
+Billie y Justin deben trabajar juntos para deshacer un hechizo cuando la broma de Billie sale mal. Roman gana músculos gracias a una camiseta mágica. La mascota de la clase de Milo anda suelta por la casa.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 5</episode-num>
+    </programme>
+    <programme start="20261211052500 -0500" stop="20261211053000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Phineas y Ferb</title>
+        <desc lang="es">Temporada 2 Episodio 35 — El secreto del éxito / El lado oscuro de la Luna
+Phineas y Ferb construyen un vehículo todoterreno para atravesar terrenos extremos e incluso edificios. Por otro lado, Phineas y Ferb planean poner a Danville en el mapa construyendo el edificio más alto del mundo.</desc>
+        <episode-num system="onscreen">Temporada 2 Episodio 35</episode-num>
+    </programme>
+    <programme start="20261211053000 -0500" stop="20261211055100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Mejores enemigas</title>
+        <desc lang="es">Temporada 1 Episodio 4 — Second Chance
+Río y Agustín chocan cabezas por el proyecto escolar, pero Río no pierde el sueño: un equipo de Free Five es descalificado y Los B-sides tienen otra chance.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 4</episode-num>
+    </programme>
+    <programme start="20261211055100 -0500" stop="20261211055800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Phineas y Ferb</title>
+        <desc lang="es">Temporada 5 Episodio 11 — El ataque del traje de Candace / El club de lectura
+El traje de Candace de Buford cobra vida e intenta apoderarse de la vida de la verdadera Candace. / Candace ignora a sus hermanos por un día para ayudar a su madre con su propio arresto.</desc>
+        <episode-num system="onscreen">Temporada 5 Episodio 11</episode-num>
+    </programme>
+    <programme start="20261211055800 -0500" stop="20261211060000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Vampirina: una vampirina adolescente</title>
+        <desc lang="es">Temporada 2 Episodio 22 — El último segundo
+Vee y sus amigos tiene una cuenta regresiva decisiva, porque un importante evento escolar se empalma con un compromiso vampírico crucial. La joven deberá correr contra el reloj, para cumplir con todo sin descuidar a los suyos.</desc>
+        <episode-num system="onscreen">Temporada 2 Episodio 22</episode-num>
+    </programme>
+    <programme start="20261211060000 -0500" stop="20261211062800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Gravity Falls: un verano de misterios</title>
+        <desc lang="es">Temporada 1 Episodio 6 — Dipper vs. Hombría
+En una búsqueda por adquirir masculinidad, Dipper se aventura en el bosque para luchar contra el infame Multi-oso. Mientras, Mabel intenta enseñarle al Tío Stan cómo ser atractivo para las mujeres.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 6</episode-num>
+    </programme>
+    <programme start="20261211062800 -0500" stop="20261211063000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Jessie</title>
+        <desc lang="es">Temporada 3 Episodio 63 — Bailarines y amores
+Jessie inscribe a Luke en una clase de baile, pero él decide reemplazar sus deberes escolares por prácticas de danza.</desc>
+        <episode-num system="onscreen">Temporada 3 Episodio 63</episode-num>
+    </programme>
+    <programme start="20261211063000 -0500" stop="20261211065800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Los Green en la gran ciudad</title>
+        <desc lang="es">Temporada 1 Episodio 9 — Rellenen a Bill / Granja-balones perdidos
+Cuando los Greens cenan en un restaurante de mariscos, Cricket y Tilly deciden rescatar un pulpo vivo. Luego Cricket pierde todas sus bolas de bichos y Gloria se niega a devolverlas.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 9</episode-num>
+    </programme>
+    <programme start="20261211065800 -0500" stop="20261211070000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Coven Academy: El secreto de las brujas</title>
+        <desc lang="es">Temporada 1 Episodio 10 — Hechizo del tiempo
+Tegan las ayuda a las chicas, a descubrir la clave que se encuentra en el pasado, tras una reunion en el bar.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 10</episode-num>
+    </programme>
+    <programme start="20261211070000 -0500" stop="20261211071600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Kiff</title>
+        <desc lang="es">Temporada 1 Episodio 24 — Estados de ánimo tontos / Chatterley contra Chatterley
+Un viaje al Museo de Table Town se ve amenazado cuando Kiff y Barry se ponen de mal humor. Por otro lado, cuando una porción sobrante de pizza desaparece en la casa de Chatterley, deben resolver el asunto en un tribunal de familia.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 24</episode-num>
+    </programme>
+    <programme start="20261211071600 -0500" stop="20261211072500 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Coven Academy: El secreto de las brujas</title>
+        <desc lang="es">Temporada 1 Episodio 11 — La noche en que ocurrió
+Briar busca respuestas sobre Mary, pero el tiempo se agota y las amigas harán lo posible por interrogar a quien sea, con tal de cumplir su proposito.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 11</episode-num>
+    </programme>
+    <programme start="20261211072500 -0500" stop="20261211072800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Phineas y Ferb</title>
+        <desc lang="es">Temporada 5 Episodio 147 — El club de lectura
+Candace ignora a sus hermanos por un día para ayudar a su mamá con su propio plan.</desc>
+        <episode-num system="onscreen">Temporada 5 Episodio 147</episode-num>
+    </programme>
+    <programme start="20261211072800 -0500" stop="20261211073000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Hannah Montana</title>
+        <desc lang="es">Temporada 2 Episodio 6 — Dos hermanos y un baño
+Jackson y Miley son castigados por pelearse y discutir por compartir el baño de Miley debido a un incidente que ocurrió esa mañana. Esto los lleva a perderse sus eventos sociales.</desc>
+        <episode-num system="onscreen">Temporada 2 Episodio 6</episode-num>
+    </programme>
+    <programme start="20261211073000 -0500" stop="20261211075600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Prodigiosa: las aventuras de Ladybug</title>
+        <desc lang="es">Temporada 6 Episodio 17 — El hada de buenos sueños
+Alya promete mantener en secreto su nueva identidad de superheroína. Aunque por su parte, Nino sospecha que ella esconde algo y se desahoga con Adrien, pero las consecuencias son desastrosas.</desc>
+        <episode-num system="onscreen">Temporada 6 Episodio 17</episode-num>
+    </programme>
+    <programme start="20261211075600 -0500" stop="20261211080000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">¡Buena suerte, Charlie!</title>
+        <desc lang="es">Temporada 2 Episodio 26 — Regreso a súper aventuras
+Un viaje al parque de diversions local trae más de una sorpresa.</desc>
+        <episode-num system="onscreen">Temporada 2 Episodio 26</episode-num>
+    </programme>
+    <programme start="20261211080000 -0500" stop="20261211082200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Prodigiosa: las aventuras de Ladybug</title>
+        <desc lang="es">Temporada 6 Episodio 22 — Lady Chaos
+Marinette y Adrien nunca habían sido tan cercanos, pero aún mantienen en secreto sus identidades de superhéroes. ¡Marinette también oculta la verdad de que el padre de Adrien era en realidad un ex supervillano! Mientras tanto, Ladybug y Cat</desc>
+        <episode-num system="onscreen">Temporada 6 Episodio 22</episode-num>
+    </programme>
+    <programme start="20261211082200 -0500" stop="20261211083000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Electric Bloom: La mejor banda del mundo</title>
+        <desc lang="es">Temporada 1 Episodio 1 — Cómo comenzó
+Tras verse obligados a actuar juntos en la Batalla de las Bandas, Posey, Jade y Tulip se unen a pesar de sus diferencias y consiguen una actuación realmente eléctrica.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 1</episode-num>
+    </programme>
+    <programme start="20261211083000 -0500" stop="20261211085300 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Anfibilandia</title>
+        <desc lang="es">Temporada 3 Episodio 11 — La Comandante Anne / Sprigsol
+Anne es nombrada líder de la Resistencia Wartwood, a pesar de que no es muy buena en el trabajo./ Sprig e Ivy idean un plan para estar juntas.</desc>
+        <episode-num system="onscreen">Temporada 3 Episodio 11</episode-num>
+    </programme>
+    <programme start="20261211085300 -0500" stop="20261211090000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Acampados</title>
+        <desc lang="es">Temporada 4 Episodio 9 — Lago Rancio
+Cuando una revista contacta a Destiny, Matteo, Gwen y Finn ayudan a limpiar un área de la playa y esconden el resto de la basura.</desc>
+        <episode-num system="onscreen">Temporada 4 Episodio 9</episode-num>
+    </programme>
+    <programme start="20261211090000 -0500" stop="20261211092000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Hamster &amp; Gretel</title>
+        <desc lang="es">Temporada 1 Episodio 23 — La Sombrerona / Dos niñas, un chico y el consejo de la perdición
+Cuando una mujer misteriosa roba la felicidad de la gente en un parque de diversiones, Hamster y Gretel intentan detenerla; Nordle invita a Gretel y Bailey a almorzar.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 23</episode-num>
+    </programme>
+    <programme start="20261211092000 -0500" stop="20261211093000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Vampirina: una vampirina adolescente</title>
+        <desc lang="es">Temporada 1 Episodio 9 — Primer final
+Cuando Vee le pide ayuda a Demi para una presentación, su secreto fantasmal corre peligro. Mientras tanto, invitan a Elijah a una fiesta de rap clandestina.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 9</episode-num>
+    </programme>
+    <programme start="20261211093000 -0500" stop="20261211094700 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">ZOMBIES: La serie re-animada</title>
+        <desc lang="es">Temporada 1 Episodio 14 — El lado oscuro de las Lunis / Una mente misteriosa y magnífica
+Bucky experimenta lo que es ser un hombre lobo. / Decidida a ganar el concurso de preguntas y respuestas de Seabrook, Eliza construye una banda W para ayudar a su compañero Wynter a concentrarse.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 14</episode-num>
+    </programme>
+    <programme start="20261211094700 -0500" stop="20261211100000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Anfibilandia</title>
+        <desc lang="es">Temporada 2 Episodio 2 — La balada de Hopediah Plantar / Anne, la cazadora
+La familia llega a Bittyburg, un pequeño pueblo literal donde sus pequeños ciudadanos se ven obligados a pagarle a un forajido. Luego la familia hace una parada en un bosque y mientras buscan alimentos, son capturados.</desc>
+        <episode-num system="onscreen">Temporada 2 Episodio 2</episode-num>
+    </programme>
+    <programme start="20261211100000 -0500" stop="20261211101300 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Phineas y Ferb</title>
+        <desc lang="es">Temporada 6 Episodio 2 — Doofenclaus y la maldición del Pirata Santa
+Doof roba el espíritu navideño de Santa, convierdose en una versión festiva de sí mismo. Luego, Santa pierde sus recuerdos y piensa que es un pirata. Entonces, los niños trabajan para que todo vuelva a la normalidad.</desc>
+        <episode-num system="onscreen">Temporada 6 Episodio 2</episode-num>
+    </programme>
+    <programme start="20261211101300 -0500" stop="20261211103000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Phineas y Ferb</title>
+        <desc lang="es">Temporada 3 Episodio 26 — Mamá está en casa / El menor monograma
+Phineas y Ferb, dos medio hermanos de 10 años, decidirán que cada día se vuelva más emocionante que el anterior a través de fabulosas aventuras, como construir una montaña rusa que desafíe todos los limites en su propio patio trasero.</desc>
+        <episode-num system="onscreen">Temporada 3 Episodio 26</episode-num>
+    </programme>
+    <programme start="20261211103000 -0500" stop="20261211103900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Prodigiosa: las aventuras de Ladybug</title>
+        <desc lang="es">Temporada 3 Episodio 9 — Muñekta
+Ladybug y Cat Noir no solo enfrentarán a Hawk Moth, sino también a la villana Mayura.</desc>
+        <episode-num system="onscreen">Temporada 3 Episodio 9</episode-num>
+    </programme>
+    <programme start="20261211103900 -0500" stop="20261211110000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">StuGo</title>
+        <desc lang="es">Temporada 1 Episodio 16 — PANTelevisión / Trenza infinita
+Los niños quedan atrapados en una candente telenovela de mutantes. / Sara intenta conseguir el peinado perfecto para poder ser la estrella del cuadro de Francis.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 16</episode-num>
+    </programme>
+    <programme start="20261211110000 -0500" stop="20261211110100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Hannah Montana</title>
+        <desc lang="es">Temporada 2 Episodio 20 — Sopa de abuelos
+Mamaw y tía Dolly vienen a celebrar la obtención de un Premio Internacional de Música. El único problema es que no se soportan. Han estado peleando durante años por Elvis.</desc>
+        <episode-num system="onscreen">Temporada 2 Episodio 20</episode-num>
+    </programme>
+    <programme start="20261211110100 -0500" stop="20261211112500 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">ZOMBIES: La serie re-animada</title>
+        <desc lang="es">Temporada 1 Episodio 14 — El lado oscuro de las Lunis / Una mente misteriosa y magnífica
+Bucky experimenta lo que es ser un hombre lobo. / Decidida a ganar el concurso de preguntas y respuestas de Seabrook, Eliza construye una banda W para ayudar a su compañero Wynter a concentrarse.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 14</episode-num>
+    </programme>
+    <programme start="20261211112500 -0500" stop="20261211113000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Prodigiosa: las aventuras de Ladybug</title>
+        <desc lang="es">Temporada 5 Episodio 21 — Confrontación
+Las vacaciones están a la vuelta de la esquina, ¡pronto acabará secundaria! Los alumnos deben elegir las mejores opciones académicas antes de la reunión entre profesores y</desc>
+        <episode-num system="onscreen">Temporada 5 Episodio 21</episode-num>
+    </programme>
+    <programme start="20261211113000 -0500" stop="20261211114900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Hannah Montana</title>
+        <desc lang="es">Temporada 2 Episodio 23 — Volver, volver, volver... al futuro
+Miley está de gira, pero quiere correr a casa para ver Maroon Five. El papá la convence de parar en el restaurante donde conoció a su madre, y un rayo hace que ella sueñe con el encuentro.</desc>
+        <episode-num system="onscreen">Temporada 2 Episodio 23</episode-num>
+    </programme>
+    <programme start="20261211114900 -0500" stop="20261211120000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">The Owl House - La Casa Búho</title>
+        <desc lang="es">Temporada 1 Episodio 19 — Sangre joven, almas viejas
+Las habilidades de Luz como bruja se ponen a prueba cuando intenta lo imposible.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 19</episode-num>
+    </programme>
+    <programme start="20261211120000 -0500" stop="20261211121100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Acampados</title>
+        <desc lang="es">Temporada 1 Episodio 16 — Pupas y cumpleaños
+Emma y Zuri discuten al tratar de planear una fiesta de cumpleaños sorpresa para Tiffany. Mientras, para evitar competir en el torneo de vóleibol, Ravi y Jorge fingen estar lesionados.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 16</episode-num>
+    </programme>
+    <programme start="20261211121100 -0500" stop="20261211123000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Los Green en la gran ciudad</title>
+        <desc lang="es">Temporada 3 Episodio 17 — Amigos por correspondencia / Estudiar en el extranjero
+Tilly y Andrómeda intercambian cartas que revelan sus puntos de vista únicos sobre el mundo; Remy recluta a los Verdes para que lo ayuden a mentirles a sus padres sobre su semana en el campo.</desc>
+        <episode-num system="onscreen">Temporada 3 Episodio 17</episode-num>
+    </programme>
+    <programme start="20261211123000 -0500" stop="20261211123300 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Los hechiceros más allá de Waverly Place</title>
+        <desc lang="es">Temporada 1 Episodio 8 — No puedes controlar al diente
+Cuando su hechizo para quitarle las muelas del juicio a Justin también le quita toda su sabiduría por error, Billie se queda vigilando a un Justin imprudente.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 8</episode-num>
+    </programme>
+    <programme start="20261211123300 -0500" stop="20261211125800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Los hechiceros más allá de Waverly Place</title>
+        <desc lang="es">Temporada 1 Episodio 9 — No hay fiesta de duendes como la de los hechiceros
+Cuando la amiga problemática de Billie del mundo mágico la visita, Billie se excede para impresionarla y accidentalmente pone a Winter en peligro.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 9</episode-num>
+    </programme>
+    <programme start="20261211125800 -0500" stop="20261212010000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Jessie</title>
+        <desc lang="es">Temporada 4 Episodio 5 — Karate Kid-tástrofe
+Jessie se encuentra en territorio desconocido cuando el comportamiento inesperado de Emma le trae problemas en la escuela. Mientras, Luke asume el rol de Sensei para entrenar a Zuri para su inminente examen de karate.</desc>
+        <episode-num system="onscreen">Temporada 4 Episodio 5</episode-num>
+    </programme>
+    <programme start="20261212010000 -0500" stop="20261212012200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Moon Girl y Devil, el dinosaurio</title>
+        <desc lang="es">Temporada 1 Episodio 10 — Moon Girl se toma un día
+Cuando Lunella aparentemente se lastima y debe quedarse en cama, Casey debe intervenir como Moon Girl por el día.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 10</episode-num>
+    </programme>
+    <programme start="20261212012200 -0500" stop="20261212013000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Los hechiceros de Waverly Place</title>
+        <desc lang="es">Temporada 3 Episodio 10 — Alex, positiva
+Alex decide que quiere intentar ser positiva, pero cuando no puede hacerlo por sí misma, usa un marcador mágico para asegurarse de ser positiva sin esfuerzo.</desc>
+        <episode-num system="onscreen">Temporada 3 Episodio 10</episode-num>
+    </programme>
+    <programme start="20261212013000 -0500" stop="20261212014500 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Kiff</title>
+        <desc lang="es">Temporada 1 Episodio 4 — Las cinco palomas del Acapellapocalipsis / Deja un poco de jugo
+Kiff desata cinco fuerzas del caos y Helen es la única que puede ayudar. / Kiff necesita tener una discusión difícil con Barry sobre cómo terminar el zumo de naranja de Martin.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 4</episode-num>
+    </programme>
+    <programme start="20261212014500 -0500" stop="20261212020000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Kiff</title>
+        <desc lang="es">Temporada 1 Episodio 11 — Calcetines bailarines
+Helen teje un par de calcetines mágicos para el secretario principal, los cuales le ayudan a vencer al director de escuela rival, en una batalla de baile. Pero lamentablemente este nuevo talento rápidamente se le sube a la cabeza.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 11</episode-num>
+    </programme>
+    <programme start="20261212020000 -0500" stop="20261212020800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">ZOMBIES: La serie re-animada</title>
+        <desc lang="es">Temporada 1 Episodio 10 — Algo de qué hablar / El último fan de pie
+Zed ve videos divertidos en ShrimpTok y termina teniendo que salvar a la humanidad. / Dae y Bree usan magia oscura para demostrar que son los fanáticos número uno de su banda favorita.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 10</episode-num>
+    </programme>
+    <programme start="20261212020800 -0500" stop="20261212023000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Los Green en la gran ciudad</title>
+        <desc lang="es">Temporada 1 Episodio 26 — Diente doloroso / Hermanas de pijamada
+Grillo intenta evitar al dentista mientras Bill lucha contra un juego para niños en la sala de espera. / Tilly y Andrómeda hacen una pijamada e intentan pasar despiertas toda la noche.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 26</episode-num>
+    </programme>
+    <programme start="20261212023000 -0500" stop="20261212025300 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Prodigiosa: las aventuras de Ladybug</title>
+        <desc lang="es">Temporada 4 Episodio 5 — Psicomediante
+Un comediante famoso es akumatizado y convertido en psicomediano. Capaz de imponer cualquier emoción a cualquiera, quiere borrar las sonrisas de los rostros de todos, empezando por Ladybug y Cat Noir.</desc>
+        <episode-num system="onscreen">Temporada 4 Episodio 5</episode-num>
+    </programme>
+    <programme start="20261212025300 -0500" stop="20261212030000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Enredados otra vez: la serie</title>
+        <desc lang="es">Temporada 1 Episodio 1 — ¿Qué pasa con el cabello?
+Rapunzel y Cassandra buscan a un alquimista en su primer intento de resolver el misterio de cómo volvió a crecer el cabello dorado de Rapunzel. Eugene los sigue, pero las cosas no salen según lo planeado debido a algo bajo tierra.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 1</episode-num>
+    </programme>
+    <programme start="20261212030000 -0500" stop="20261212031600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Phineas y Ferb</title>
+        <desc lang="es">Temporada 5 Episodio 9 — Meap Me in St. Louis
+Meap recluta a Candace y a los niños para ayudar a atrapar a su némesis Mitch, antes de que pueda robar un tesoro perdido hace mucho tiempo y escondido en algún lugar de la Tierra.</desc>
+        <episode-num system="onscreen">Temporada 5 Episodio 9</episode-num>
+    </programme>
+    <programme start="20261212031600 -0500" stop="20261212032800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Star vs. Las fuerzas del mal</title>
+        <desc lang="es">Temporada 1 Episodio 5 — Las vacaciones de la familia Díaz
+Luego de invitar a los Díaz a un viaje a Mewni como un regalo de aniversario de último momento, Star y Marco deben salvarlos de una serpiente de muchas cabezas.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 5</episode-num>
+    </programme>
+    <programme start="20261212032800 -0500" stop="20261212033000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Star vs. Las fuerzas del mal</title>
+        <desc lang="es">Temporada 4 Episodio 15 — El fantasma del castillo Butterfly
+Moon va a visitar las ruinas del castillo Butterfly para buscar un objeto que dejó, pero se encuentra con una vieja amiga.</desc>
+        <episode-num system="onscreen">Temporada 4 Episodio 15</episode-num>
+    </programme>
+    <programme start="20261212033000 -0500" stop="20261212033500 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Miraculous Chibi</title>
+        <desc lang="es">Temporada 2 Episodio 26 — Día de los helados
+Marinette se cruza con Adrien mientras disfrutan de un helado en París, pero cuando él se ríe al verla, Marinette descubre que tiene la cara manchada de chocolate por lo que utiliza un reloj de arena mágico para retroceder en el tiempo.</desc>
+        <episode-num system="onscreen">Temporada 2 Episodio 26</episode-num>
+    </programme>
+    <programme start="20261212033500 -0500" stop="20261212034000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Prodigiosa: las aventuras de Ladybug</title>
+        <desc lang="es">Temporada 1 Episodio 9 — Copi-Gato
+Un joven escultor enamorado de Ladybug y celoso de Cat Noir es akumatizado por Hawk Moth.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 9</episode-num>
+    </programme>
+    <programme start="20261212034000 -0500" stop="20261212040000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Prodigiosa: las aventuras de Ladybug</title>
+        <desc lang="es">Temporada 3 Episodio 56 — Reversora
+Ladybug y Cat Noir se enfrentan a una antigua amiga del Maestro Fu. Transformada en Backwarder, quiere recuperar el tiempo perdido robándoselo a otros para obtener una carta que cree que proviene del Maestro Fu.</desc>
+        <episode-num system="onscreen">Temporada 3 Episodio 56</episode-num>
+    </programme>
+    <programme start="20261212040000 -0500" stop="20261212041000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Los Green en la gran ciudad</title>
+        <desc lang="es">Temporada 5 Episodio 9 — Por siempre Navidad / Sueños de gloria
+Cricket y Tilly venden los regalos tejidos de la abuela para vivir la Navidad una y otra vez. / Gloria intenta superar a su prima Emily y termina patinando en un embarazoso espectáculo sobre hielo.</desc>
+        <episode-num system="onscreen">Temporada 5 Episodio 9</episode-num>
+    </programme>
+    <programme start="20261212041000 -0500" stop="20261212043000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Phineas y Ferb</title>
+        <desc lang="es">Temporada 5 Episodio 19 — Irritante del ascensor / Amo del destino
+Phineas y Ferb piensan dentro de la caja mientras Candace intenta conseguir su cita. / Un viajero cósmico advierte de una ruptura espacio-temporal.</desc>
+        <episode-num system="onscreen">Temporada 5 Episodio 19</episode-num>
+    </programme>
+    <programme start="20261212043000 -0500" stop="20261212043300 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Dragon Striker: Estrellas del Gorotama</title>
+        <desc lang="es">Temporada 1 Episodio 22 — Conan Villani
+Conan es un centrocampista de los Shadows, que posee un tama de precognición. Lo que lo anticipa a casi cualquier balón o movimiento.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 22</episode-num>
+    </programme>
+    <programme start="20261212043300 -0500" stop="20261212043500 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Acampados</title>
+        <desc lang="es">Temporada 2 Episodio 10 — Atrapados en la niebla
+Una extraña niebla tóxica invade el Campamento Kikiwaka.</desc>
+        <episode-num system="onscreen">Temporada 2 Episodio 10</episode-num>
+    </programme>
+    <programme start="20261212043500 -0500" stop="20261212050000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Dragon Striker</title>
+        <desc lang="es">Temporada 1 Episodio 1 — El despertar
+Key espera ver un partido de Gorotama mientras entrega calabazas en Mestras con su padre.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 1</episode-num>
+    </programme>
+    <programme start="20261212050000 -0500" stop="20261212053000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Star vs. Las fuerzas del mal</title>
+        <desc lang="es">Temporada 3 Episodio 4 — Toffee
+Star debe reunir todas sus fuerzas para luchar contra el Rey Ludo, salvar a su familia y al reino.</desc>
+        <episode-num system="onscreen">Temporada 3 Episodio 4</episode-num>
+    </programme>
+    <programme start="20261212053000 -0500" stop="20261212060000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Phineas y Ferb</title>
+        <desc lang="es">Temporada 2 Episodio 29 — La alcaldesa / El puesto de limonada
+Phineas y Ferb construyen el mejor puesto de limonada y empiezan a ofrecer oportunidades de franquicia. Mientras, la relación de Candace y Stacy se pone a prueba cuando Candace siente que debe elegir entre su amistad y acusar...</desc>
+        <episode-num system="onscreen">Temporada 2 Episodio 29</episode-num>
+    </programme>
+    <programme start="20261212060000 -0500" stop="20261212063000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">The Owl House - La Casa Búho</title>
+        <desc lang="es">Temporada 1 Episodio 15 — Comprendiendo a Willow
+En la clase de fotografía, Luz y Willow extraen algunos de los recuerdos de Willow como fotos, pero la imagen de ella y Amity en clase termina asustando a Amity quien sin querer quema todos los recuerdo y eso afecta la mente de Willow.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 15</episode-num>
+    </programme>
+    <programme start="20261212063000 -0500" stop="20261212070000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Moon Girl y Devil, el dinosaurio</title>
+        <desc lang="es">Temporada 2 Episodio 13 — Asuntos de familia
+Cuando Moon Girl se asocia con el increíble superhéroe Turbo, se da cuenta del verdadero costo de mantener una identidad secreta.</desc>
+        <episode-num system="onscreen">Temporada 2 Episodio 13</episode-num>
+    </programme>
+    <programme start="20261212070000 -0500" stop="20261212073000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">La Bella y la bestia</title>
+        <desc lang="es">Un cruel príncipe es convertido en una horrorosa bestia, y para romper el hechizo, la Bestia deberá ganarse el amor de una preciosa dama amante de los libros, Bella, antes de que caiga el último pétalo de una rosa encantada.</desc>
+    </programme>
+    <programme start="20261212073000 -0500" stop="20261212080000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Los Green en la gran ciudad</title>
+        <desc lang="es">Temporada 1 Episodio 2 — Grillo Versus / La papa azul
+Cricket debe luchar contra un animal salvaje para demostrar que es digno del apellido Green./ Cricket encuentra una papa azul y cree que la familia está maldecida con mala suerte.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 2</episode-num>
+    </programme>
+    <programme start="20261212080000 -0500" stop="20261212080500 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Miraculous Chibi</title>
+        <desc lang="es">Temporada 2 Episodio 15 — Ronroneo maldito
+Para conquistar a Ladybug, Cat Noir le regala un brazalete egipcio. Apenas Ladybug acepta la joya, aparece un gato momificado y, poco después, decenas de gatos de París comienzan a rodearlos y perseguirlos con los ojos hipnotizados.</desc>
+        <episode-num system="onscreen">Temporada 2 Episodio 15</episode-num>
+    </programme>
+    <programme start="20261212080500 -0500" stop="20261212083000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Prodigiosa: las aventuras de Ladybug</title>
+        <desc lang="es">Temporada 7 Episodio 162 — Marinette Dupain-Cheng
+Marinette conoce al guardián de los Miraculous, y descubre la existencia de otros accesorios de poder y superhéroes que le pueden ser de ayuda en misiones particularmente difíciles.</desc>
+        <episode-num system="onscreen">Temporada 7 Episodio 162</episode-num>
+    </programme>
+    <programme start="20261212083000 -0500" stop="20261212090000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Phineas y Ferb</title>
+        <desc lang="es">Temporada 2 Episodio 31 — El verano tuyo es
+Phineas y Ferb planean viajar alrededor del mundo en un solo día.</desc>
+        <episode-num system="onscreen">Temporada 2 Episodio 31</episode-num>
+    </programme>
+    <programme start="20261212090000 -0500" stop="20261212093000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Acampados</title>
+        <desc lang="es">Temporada 4 Episodio 8 — Problemas de visitas
+Hazel visita el campamento Kikiwaka y dice que ha cambiado, así que Lou acepta dejarla estar con ellos unos días. Los chicos intentan ganarse el más alto honor del campamento.</desc>
+        <episode-num system="onscreen">Temporada 4 Episodio 8</episode-num>
+    </programme>
+    <programme start="20261212093000 -0500" stop="20261212100000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Vampirina: una vampirina adolescente</title>
+        <desc lang="es">Temporada 1 Episodio 10 — Primeras vacaciones
+Cuando Vee no sabe qué regalarle a su amigo invisible, pide ayuda a Transilvania. Mientras tanto, Elijah y Demi luchan por encontrar el regalo perfecto para Sophie.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 10</episode-num>
+    </programme>
+    <programme start="20261212100000 -0500" stop="20261212103000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Anfibilandia</title>
+        <desc lang="es">Temporada 2 Episodio 3 — Rescatando a Polly / Un tráiler llamado deseo
+Polly comienza a portarse mal y convertirse en una molestia para la familia. Por otro lado, Anne y los Plantar conocen a un grupo de actores dirigido por la famosa actriz y dramaturga Renee Frodgers.</desc>
+        <episode-num system="onscreen">Temporada 2 Episodio 3</episode-num>
+    </programme>
+    <programme start="20261212103000 -0500" stop="20261212110000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Phineas y Ferb</title>
+        <desc lang="es">Temporada 3 Episodio 16 — ¡Excaliferb!
+Durante la época medieval, Phineas y Ferb (o Ferbalot) emprendieron una búsqueda épica para encontrar la legendaria espada, Excaliferb, para así poder derrotar al malvado hechicero Malefishmirtz.</desc>
+        <episode-num system="onscreen">Temporada 3 Episodio 16</episode-num>
+    </programme>
+    <programme start="20261212110000 -0500" stop="20261212113000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">StuGo</title>
+        <desc lang="es">Temporada 1 Episodio 17 — Miedo primate / La última gota de Francis
+Merian se hace cargo del caso de un chimpancé espacial destructivo. / Plinio quiere jugar a "Geoplomacia" cuando los niños descubren seis bancos de arena.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 17</episode-num>
+    </programme>
+    <programme start="20261212113000 -0500" stop="20261212120000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">ZOMBIES: La serie re-animada</title>
+        <desc lang="es">Temporada 1 Episodio 15 — Mini bruja / Los juegos de la cacería
+La falta de confianza en sí misma de Dae hace que se encoja. / El cazador de monstruos Harley regresa a Seabrook e intenta destruir la piedra lunar de los hombres lobo.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 15</episode-num>
+    </programme>
+    <programme start="20261212120000 -0500" stop="20261212123000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Prodigiosa: las aventuras de Ladybug</title>
+        <desc lang="es">Temporada 5 Episodio 22 — Confabulación
+Se acerca el fin del año escolar, y la rebelión comienza a gestarse. Monarch decide implementar un plan que es peligroso tanto para su identidad secreta como para Ladybug y Cat Noir.</desc>
+        <episode-num system="onscreen">Temporada 5 Episodio 22</episode-num>
+    </programme>
+    <programme start="20261212123000 -0500" stop="20261213010000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">The Owl House - La Casa Búho</title>
+        <desc lang="es">Temporada 2 Episodio 1 — Mareas separadas
+Luz se siente culpable de que Eda pierda sus poderes, por lo que zarpa en busca de una recompensa lucrativa para ayudar a la Casa del Búho.</desc>
+        <episode-num system="onscreen">Temporada 2 Episodio 1</episode-num>
+    </programme>
+    <programme start="20261213010000 -0500" stop="20261213013000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Los Green en la gran ciudad</title>
+        <desc lang="es">Temporada 3 Episodio 18 — Atraco de miel / Perro alcalde
+Los niños planean un atraco para robar miel de la colmena de Bill; Cricket y Remy llevan a cabo una campaña para que el perro Phoenix sea elegido alcalde.</desc>
+        <episode-num system="onscreen">Temporada 3 Episodio 18</episode-num>
+    </programme>
+    <programme start="20261213013000 -0500" stop="20261213020000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Los hechiceros más allá de Waverly Place</title>
+        <desc lang="es">Temporada 1 Episodio 10 — Tienda de pociones
+Cuando Billie usa una poción para entrar en la mente de Justin, descubre lo que realmente sucedió durante el infame "Incidente del Unicornio" que lo llevó a ser despedido de WizTech.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 10</episode-num>
+    </programme>
+    <programme start="20261213020000 -0500" stop="20261213023000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Jessie</title>
+        <desc lang="es">Temporada 4 Episodio 4 — Moby y SCOBY
+Jessie regresa a la universidad y termina en la misma clase que Ravi. Mientras, Zuri lleva a la casa una jirafa bebé de África.</desc>
+        <episode-num system="onscreen">Temporada 4 Episodio 4</episode-num>
+    </programme>
+    <programme start="20261213023000 -0500" stop="20261213030000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Los hechiceros de Waverly Place</title>
+        <desc lang="es">Temporada 3 Episodio 11 — Elección de castigo
+Justin postulado a presidente estudiantil de Tribeca, pero sus campaña lo meten en problemas.</desc>
+        <episode-num system="onscreen">Temporada 3 Episodio 11</episode-num>
+    </programme>
+    <programme start="20261213030000 -0500" stop="20261213033000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Kiff</title>
+        <desc lang="es">Temporada 1 Episodio 10 — Sombrero / Perdida y encontrada
+Kiff pierde un sombrero que le da a Barry un impulso de confianza e intenta recuperarlo. / Kiff y Barry intentan devolver un diario perdido sin exponer sus anotaciones profundamente personales.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 10</episode-num>
+    </programme>
+    <programme start="20261213033000 -0500" stop="20261213033500 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Los Green en la gran ciudad</title>
+        <desc lang="es">Temporada 1 Episodio 28 — Pandemonio en el parque / Los bizcochos de Grillo
+Gramma rechaza a Tilly en el parque de la ciudad, por lo que Tilly intenta ponerla celosa./ Gramma hace galletas especiales para los niños cuando están lastimados, pero no hará más cuando estén mejor.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 28</episode-num>
+    </programme>
+    <programme start="20261213033500 -0500" stop="20261213040000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Prodigiosa: las aventuras de Ladybug</title>
+        <desc lang="es">Temporada 1 Episodio 16 — Animan
+Nino está interesado en Marinette pero no sabe como decírselo, así que Adrien organiza una salida al zoo con Marinette, Alya y Nino.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 16</episode-num>
+    </programme>
+    <programme start="20261213040000 -0500" stop="20261213043000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Prodigiosa: las aventuras de Ladybug</title>
+        <desc lang="es">Temporada 4 Episodio 6 — El furioso Fu
+Ladybug y Cat Noir se enfrentan a alguien a quien conocen bien, y de quien nunca pensaron que algún día tendrían que luchar contra él.</desc>
+        <episode-num system="onscreen">Temporada 4 Episodio 6</episode-num>
+    </programme>
+    <programme start="20261213043000 -0500" stop="20261213045500 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Enredados otra vez: la serie</title>
+        <desc lang="es">Temporada 1 Episodio 2 — El enemigo de Rapunzel
+Cuando Rapunzel es abucheada, se decide a ganarse a su detractor, un anciano que es amado por todos en el reino.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 2</episode-num>
+    </programme>
+    <programme start="20261213045500 -0500" stop="20261213050000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Star vs. Las fuerzas del mal</title>
+        <desc lang="es">Temporada 1 Episodio 10 — La fiesta de Brittney
+Star debe luchar contra Ludo y su ejército de monstruos cuando éstos aparecen en la fiesta de cumpleaños de Brittney Wong.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 10</episode-num>
+    </programme>
+    <programme start="20261213050000 -0500" stop="20261213053000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Star vs. Las fuerzas del mal</title>
+        <desc lang="es">Temporada 3 Episodio 5 — El aroma de un abrigo / Descansa en pudín
+Durante el funeral de Lekmet, Star comienza a ver muchos rostros de Glossaryck por doquier y se empieza a alterar, pero nadie le cree y hasta piensan que está loca. Entonces, Star le pide ayuda a Janna para saber si no se volvió loca.</desc>
+        <episode-num system="onscreen">Temporada 3 Episodio 5</episode-num>
+    </programme>
+    <programme start="20261213053000 -0500" stop="20261213060000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Phineas y Ferb</title>
+        <desc lang="es">Temporada 2 Episodio 34 — El laberinto / Damas y caballeros, ¡él es Max Módem!
+Phineas y Ferb crean un laberinto de tamaño humano lleno de obstáculos. / Papá solicita la ayuda de los niños para convertirlo en una estrella del pop.</desc>
+        <episode-num system="onscreen">Temporada 2 Episodio 34</episode-num>
+    </programme>
+    <programme start="20261213060000 -0500" stop="20261213063000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">La era de hielo 2</title>
+        <desc lang="es">Manny, Sid y Diego tienen que informar a los demás animales que una inundación podría acabar con todo el Valle. Su única oportunidad de supervivencia es llegar al otro extremo.</desc>
+    </programme>
+    <programme start="20261213063000 -0500" stop="20261213070000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Moon Girl y Devil, el dinosaurio</title>
+        <desc lang="es">Temporada 2 Episodio 14 — El nivel molecular
+Los Lafayette se enteran de la verdad de Lunella.</desc>
+        <episode-num system="onscreen">Temporada 2 Episodio 14</episode-num>
+    </programme>
+    <programme start="20261213070000 -0500" stop="20261213073000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Gravity Falls: un verano de misterios</title>
+        <desc lang="es">Temporada 1 Episodio 7 — Doble Dipper
+Dipper Pines busca una copiadora que clona humanos, pero todo se sale de control y los dobles se vuelven contra él. Mabel Pines buscar salvar su dignidad y la de sus nuevas amigas.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 7</episode-num>
+    </programme>
+    <programme start="20261213073000 -0500" stop="20261213080000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Los Green en la gran ciudad</title>
+        <desc lang="es">Temporada 1 Episodio 3 — Problemas en el agua / La cabra de Tilly
+Cuando los Green visitan una piscina cubierta, Cricket se enfrenta al desafío de hacer un salto de altura./ Tilly afirma que su cabra tiene el espíritu de un perro y la ingresa en una exposición canina.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 3</episode-num>
+    </programme>
+    <programme start="20261213080000 -0500" stop="20261213080500 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Dragon Striker</title>
+        <desc lang="es">Temporada 1 Episodio 6 — Fuera de su liga
+Jugar en el torneo será mucho más difícil de lo que los caballeros imaginaban. Comienza el torneo y los contrincantes despliegan sus estrategias sobre la cancha.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 6</episode-num>
+    </programme>
+    <programme start="20261213080500 -0500" stop="20261213083000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Prodigiosa: las aventuras de Ladybug</title>
+        <desc lang="es">Temporada 4 Episodio 1 — La verdad
+Un amigo de Marinette es akumatizado y se convierte en Verdad. Utilizando su poder para obligar a la gente a decir la verdad, quiere conocer el secreto de Marinette... ¡y también el de Ladybug y Cat Noir!</desc>
+        <episode-num system="onscreen">Temporada 4 Episodio 1</episode-num>
+    </programme>
+    <programme start="20261213083000 -0500" stop="20261213090000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Los hechiceros más allá de Waverly Place</title>
+        <desc lang="es">Temporada 1 Episodio 3 — Salvados por un hechizo
+En su primer día de escuela, Billie usa magia para impresionar al mejor amigo de Roman. Pero cuando Roman, celoso, le roba la varita a Billie, cae en las garras de un fantasma cazador de magos.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 3</episode-num>
+    </programme>
+    <programme start="20261213090000 -0500" stop="20261213093000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Jessie</title>
+        <desc lang="es">Temporada 1 Episodio 3 — El talentoso Sr. Kipling
+Jessie viene al rescate cuando el dueño del condominio quiere que el lagarto mascota de Ravi, el Sr. Kipling, salga del edificio.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 3</episode-num>
+    </programme>
+    <programme start="20261213093000 -0500" stop="20261213100000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Secretos en Sulphur Springs</title>
+        <desc lang="es">Temporada 3 Episodio 26 — Hora de gritar
+El equipo reúne todas las habilidades y conocimientos que ha adquirido para finalmente deshacerse del fantasma.</desc>
+        <episode-num system="onscreen">Temporada 3 Episodio 26</episode-num>
+    </programme>
+    <programme start="20261213100000 -0500" stop="20261213103000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Anfibilandia</title>
+        <desc lang="es">Temporada 2 Episodio 4 — El paso de los peleadores / El batracio más buscado
+Hop Pop deja a Sprig y Polly en un sendero diseñado para ayudarlas a llevarse bien. Sasha y Grime deben reconciliar sus diferencias para escapar del guerrero más hábil de Newtopia.</desc>
+        <episode-num system="onscreen">Temporada 2 Episodio 4</episode-num>
+    </programme>
+    <programme start="20261213103000 -0500" stop="20261213110000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Phineas y Ferb</title>
+        <desc lang="es">Temporada 3 Episodio 17 — El subconsciente de Candace / Enorm-igas
+Phineas y Ferb crean y se infiltran en Antius Maximus, una enorme granja de hormigas llena de hormigas gigantes. Por otro lado, después de perder un regalo que Jeremy le hizo, Candace está decidida a recrearlo.</desc>
+        <episode-num system="onscreen">Temporada 3 Episodio 17</episode-num>
+    </programme>
+    <programme start="20261213110000 -0500" stop="20261213113000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">StuGo</title>
+        <desc lang="es">Temporada 1 Episodio 18 — Chip en busca de peces / ¡Conmoción en el caparazón!
+Chip se convierte en espía para demostrar que no es un idiota. / Tras un susto, el temerario Larry adopta una vida de extrema precaución.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 18</episode-num>
+    </programme>
+    <programme start="20261213113000 -0500" stop="20261213120000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">ZOMBIES: La serie re-animada</title>
+        <desc lang="es">Temporada 1 Episodio 16 — Un mini bar demasiado lejos/ El Ter-men-nator
+Zed y sus amigos encuentran un mini refrigerador, pero es demasiado pequeño para compartirlo. / Bree quiere ingresar al Salón de la Fama de las Porristas, pero un comentario negativo destruye su confianza.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 16</episode-num>
+    </programme>
+    <programme start="20261213120000 -0500" stop="20261213123000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Prodigiosa: las aventuras de Ladybug</title>
+        <desc lang="es">Temporada 5 Episodio 23 — Revolución
+Chloe ahora es más poderosa que nunca y, gracias a ella, también lo es Monarch. Ladybug y Cat Noir se preguntan acerca de sus superpoderes, sin saber que acaban de caer en una trampa malvada.</desc>
+        <episode-num system="onscreen">Temporada 5 Episodio 23</episode-num>
+    </programme>
+    <programme start="20261213123000 -0500" stop="20261214010000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">The Owl House - La Casa Búho</title>
+        <desc lang="es">Temporada 2 Episodio 2 — Salvarse de la expulsión
+Cuando los padres de Amity consiguen que Luz, Willow y Gus sean expulsados de Hexside, Luz hace un trato peligroso con ellos para volver a la escuela.</desc>
+        <episode-num system="onscreen">Temporada 2 Episodio 2</episode-num>
+    </programme>
+    <programme start="20261214010000 -0500" stop="20261214013000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Los Green en la gran ciudad</title>
+        <desc lang="es">Temporada 3 Episodio 19 — Bill relajado / Granja de conejos
+Cricket descubre que la vida en el lago saca a relucir el lado divertido de Bill; Cuando los conejos amenazan con destruir las cosechas de Bill, Nancy recluta a sus amigos del campo para salvar la cosecha.</desc>
+        <episode-num system="onscreen">Temporada 3 Episodio 19</episode-num>
+    </programme>
+    <programme start="20261214013000 -0500" stop="20261214020000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Los hechiceros más allá de Waverly Place</title>
+        <desc lang="es">Temporada 1 Episodio 8 — No puedes controlar al diente
+Cuando su hechizo para quitarle las muelas del juicio a Justin también le quita toda su sabiduría por error, Billie se queda vigilando a un Justin imprudente.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 8</episode-num>
+    </programme>
+    <programme start="20261214020000 -0500" stop="20261214022500 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Jessie</title>
+        <desc lang="es">Temporada 4 Episodio 86 — Casos perdidos
+Jessie regresa a la universidad y termina en la misma clase que Ravi. Mientras, Zuri lleva a la casa una jirafa bebé de África.</desc>
+        <episode-num system="onscreen">Temporada 4 Episodio 86</episode-num>
+    </programme>
+    <programme start="20261214022500 -0500" stop="20261214023000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Art Attack Snacks</title>
+        <desc lang="es">Temporada 1 Episodio 12 — Ventana a la imaginación
+Cauê nos muestra cómo podemos transformar una pared aburrida en una ventana increíble con vista al espacio.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 12</episode-num>
+    </programme>
+    <programme start="20261214023000 -0500" stop="20261214030000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Los hechiceros de Waverly Place</title>
+        <desc lang="es">Temporada 3 Episodio 61 — Come con ritmo
+Como las impresiones de Shakespeare son un fracaso total, Alex y Stevie le sugieren a Justin su banda toque mientras los estudiantes comen. Pero Alex piensa que el jazz es aburrido y por eso intenta reemplazar a la banda con una de rock.</desc>
+        <episode-num system="onscreen">Temporada 3 Episodio 61</episode-num>
+    </programme>
+    <programme start="20261214030000 -0500" stop="20261214033000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Kiff</title>
+        <desc lang="es">Temporada 1 Episodio 12 — Dos verdades y un Barry / Apodos
+El plan de Kiff de infiltrarse en una fiesta de pijamas grupal y conocer sus secretos depende de la capacidad de Barry para mentir. / Kiff y Barry intentan que un vendedor de entradas de cine local les ponga un apodo.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 12</episode-num>
+    </programme>
+    <programme start="20261214033000 -0500" stop="20261214033500 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Los Green en la gran ciudad</title>
+        <desc lang="es">Temporada 1 Episodio 29 — Los zorrillos de Grillo / Limpiando a Saxon
+Cricket presenta una crisis al dejar que los zorrillos entren al café, pero se sale de control. Nancy destruye accidentalmente a Saxon, pero Tilly dirige erróneamente su ira hacia Gramma.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 29</episode-num>
+    </programme>
+    <programme start="20261214033500 -0500" stop="20261214040000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Prodigiosa: las aventuras de Ladybug</title>
+        <desc lang="es">Temporada 1 Episodio 21 — Pixelador
+Vincent Asa quiere una foto con su ídolo, la estrella del rock Jagged Stone, y la quiere como sea, aunque por su obsesión ponga en peligro a mucha gente.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 21</episode-num>
+    </programme>
+    <programme start="20261214040000 -0500" stop="20261214043000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Prodigiosa: las aventuras de Ladybug</title>
+        <desc lang="es">Temporada 4 Episodio 7 — Reina aplastante
+Marinette conoce a Zoé, una nueva estudiante en su escuela. Pero ella no tiene idea de que Zoé es la media hermana de alguien muy poderoso en la escuela y que esa persona hará cualquier cosa para que esta amistad se rompa.</desc>
+        <episode-num system="onscreen">Temporada 4 Episodio 7</episode-num>
+    </programme>
+    <programme start="20261214043000 -0500" stop="20261214050000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Enredados otra vez: la serie</title>
+        <desc lang="es">Temporada 1 Episodio 3 — El guardia real Fitzherbert
+Eugene se propone encontrar un papel para sí mismo en el castillo y decide ser una guardia real, pero para pasar el examen debe superar las ideas del Capitán.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 3</episode-num>
+    </programme>
+    <programme start="20261214050000 -0500" stop="20261214053000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Star vs. Las fuerzas del mal</title>
+        <desc lang="es">Temporada 3 Episodio 6 — Desairada / Peligro extraño
+Tom desaira a Star en el Silver Bell Ball. / Star conoce a la antigua reina Eclipsa.</desc>
+        <episode-num system="onscreen">Temporada 3 Episodio 6</episode-num>
+    </programme>
+    <programme start="20261214053000 -0500" stop="20261214060000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Phineas y Ferb</title>
+        <desc lang="es">Temporada 6 Episodio 2 — Doofenclaus y la maldición del Pirata Santa
+Doof roba el espíritu navideño de Santa, convierdose en una versión festiva de sí mismo. Luego, Santa pierde sus recuerdos y piensa que es un pirata. Entonces, los niños trabajan para que todo vuelva a la normalidad.</desc>
+        <episode-num system="onscreen">Temporada 6 Episodio 2</episode-num>
+    </programme>
+    <programme start="20261214060000 -0500" stop="20261214063000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Encantada</title>
+        <desc lang="es">Giselle es expulsada de su mundo mágico y musical por una malvada reina. Ahora se enfrentará a la cruda realidad de las calles de la actual Manhattan. Ella se enamora de un abogado encantador, pero nada perfecto, que decide ayudarla.</desc>
+    </programme>
+    <programme start="20261214063000 -0500" stop="20261214070000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Los Green en la gran ciudad</title>
+        <desc lang="es">Temporada 1 Episodio 10 — El día del desfile / Hágalo usted mismo
+Cricket deja a Gloria para que trabaje sola en la cafetería mientras él disfruta del desfile en su descanso./ Bill usa un viaje a la ferretería para enseñarle a Remy una lección de autosuficiencia.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 10</episode-num>
+    </programme>
+    <programme start="20261214070000 -0500" stop="20261214072500 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Kiff</title>
+        <desc lang="es">Temporada 1 Episodio 25 — Ardi-hambre / ¡Los Paraporsiempres!
+Una foto bastate mala de Kiff se vuelve viral y ella está decidida a detenerla. / Una maldición pone a prueba la más fuerte de las amistades: la de Kiff y Barry.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 25</episode-num>
+    </programme>
+    <programme start="20261214072500 -0500" stop="20261214073000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Phineas y Ferb</title>
+        <desc lang="es">Temporada 5 Episodio 12 — ¡Dato de mantis!
+Los niños construyen una mansión para aves destinada a un guacamayo poco común, mientras Doof se enfrenta a mantis religiosas gigantes.</desc>
+        <episode-num system="onscreen">Temporada 5 Episodio 12</episode-num>
+    </programme>
+    <programme start="20261214073000 -0500" stop="20261214080000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Prodigiosa: las aventuras de Ladybug</title>
+        <desc lang="es">Temporada 6 Episodio 18 — The Dirtifiers
+Tras una fiesta de pijamas llena de sorpresas, Marinette y sus amigos se preocupan cuando Kagami desaparece repentinamente.</desc>
+        <episode-num system="onscreen">Temporada 6 Episodio 18</episode-num>
+    </programme>
+    <programme start="20261214080000 -0500" stop="20261214083000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Dragon Striker</title>
+        <desc lang="es">Temporada 1 Episodio 7 — La suma de todas las partes
+La unidad del equipo peligra justo antes de su primer partido oficial contra Los Sombras.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 7</episode-num>
+    </programme>
+    <programme start="20261214083000 -0500" stop="20261214090000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Los hechiceros más allá de Waverly Place</title>
+        <desc lang="es">Temporada 1 Episodio 5 — Los hechiceros solo quieren divertirse
+Billie y Justin deben trabajar juntos para deshacer un hechizo cuando la broma de Billie sale mal. Roman gana músculos gracias a una camiseta mágica. La mascota de la clase de Milo anda suelta por la casa.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 5</episode-num>
+    </programme>
+    <programme start="20261214090000 -0500" stop="20261214093000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Jessie</title>
+        <desc lang="es">Temporada 1 Episodio 4 — Té con zombies para todos
+Luke necesita un nuevo miembro de su equipo de paintball rápido y recluta a un Ravi aterrorizado. Y cuando el equipo de Luke lleva las de perder, le toca a Jessie salvar el día.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 4</episode-num>
+    </programme>
+    <programme start="20261214093000 -0500" stop="20261214100000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Secretos en Sulphur Springs</title>
+        <desc lang="es">Temporada 3 Episodio 8 — Justo a tiempo
+El fantasma puede irse, pero ¿se salvará su futuro?</desc>
+        <episode-num system="onscreen">Temporada 3 Episodio 8</episode-num>
+    </programme>
+    <programme start="20261214100000 -0500" stop="20261214103000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Anfibilandia</title>
+        <desc lang="es">Temporada 2 Episodio 5 — Sapos y sentimientos / El museo de cera
+Cuando Anne descubre a un viejo amigo que ha estado viviendo una doble vida, se obsesiona con ayudarlo a ser él mismo. La familia visita un misterioso museo de rarezas en la carretera donde cada tesoro tiene un precio.</desc>
+        <episode-num system="onscreen">Temporada 2 Episodio 5</episode-num>
+    </programme>
+    <programme start="20261214103000 -0500" stop="20261214110000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Phineas y Ferb</title>
+        <desc lang="es">Temporada 3 Episodio 25 — El agente Doof / Phineas y Ferb en el templo de Kestanacien
+Después de localizar y recuperar el amuleto de Kestanacien, los aventureros Phineas y Ferb viajan a Centroamérica para encontrar a la madre de la damisela Isabella.</desc>
+        <episode-num system="onscreen">Temporada 3 Episodio 25</episode-num>
+    </programme>
+    <programme start="20261214110000 -0500" stop="20261214113000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">StuGo</title>
+        <desc lang="es">Temporada 1 Episodio 20 — Bodas mutantes de cristal con cerebro de mosquito / S.T.U.G.O.
+Un trío de mutantes se propone descubrir el propósito de unas bayas de formas extrañas. / Un nuevo visitante ofrece a los niños el verano de sus sueños.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 20</episode-num>
+    </programme>
+    <programme start="20261214113000 -0500" stop="20261214120000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">ZOMBIES: La serie re-animada</title>
+        <desc lang="es">Temporada 1 Episodio 20 — Susto Claus llegó a la ciudad
+Zed se propone organizar su mejor fiesta navideña de zombies hasta el momento; Wynter quiere demostrar que el monstruo navideño, Santler Claws, es real; Wyatt busca el regalo perfecto para Eliza.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 20</episode-num>
+    </programme>
+    <programme start="20261214120000 -0500" stop="20261214123000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Prodigiosa: las aventuras de Ladybug</title>
+        <desc lang="es">Temporada 5 Episodio 24 — Representación
+Cuando Adrien desobedece a su padre para ir a buscar a Marinette, Gabriel se akumatiza para encontrar a su hijo. Mientras tanto, Marinette está segura de que Adrien la está buscando.</desc>
+        <episode-num system="onscreen">Temporada 5 Episodio 24</episode-num>
+    </programme>
+    <programme start="20261214123000 -0500" stop="20261215010000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">The Owl House - La Casa Búho</title>
+        <desc lang="es">Temporada 2 Episodio 3 — Ecos del pasado
+Los delirios de grandeza de King llevan a Luz, Lilith y Hooty a una nueva isla peligrosa.</desc>
+        <episode-num system="onscreen">Temporada 2 Episodio 3</episode-num>
+    </programme>
+    <programme start="20261215010000 -0500" stop="20261215013000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Los Green en la gran ciudad</title>
+        <desc lang="es">Temporada 3 Episodio 20 — Larga despedida
+Cuando los Green llevan a la Yaya y a Remy de vuelta a Big City, se empeñan en retrasar su despedida el máximo tiempo posible.</desc>
+        <episode-num system="onscreen">Temporada 3 Episodio 20</episode-num>
+    </programme>
+    <programme start="20261215013000 -0500" stop="20261215020000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Los hechiceros más allá de Waverly Place</title>
+        <desc lang="es">Temporada 1 Episodio 12 — Duelo de varitas
+Billie, Roman y Winter se infiltran en el Mundo Mágico para que Billie pueda competir en una batalla mágica subterránea: la Batalla de las Varitas. Mientras tanto, Milo se hace cargo de los niños en casa.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 12</episode-num>
+    </programme>
+    <programme start="20261215020000 -0500" stop="20261215023000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Jessie</title>
+        <desc lang="es">Temporada 4 Episodio 87 — El misterio de la peluca
+Se pierde el nuevo peluquín que Bertram había comprado para la gran presentación con la banda, así que Jessie interroga a cada uno de los niños con la esperanza de encontrarlo.</desc>
+        <episode-num system="onscreen">Temporada 4 Episodio 87</episode-num>
+    </programme>
+    <programme start="20261215023000 -0500" stop="20261215030000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Los hechiceros de Waverly Place</title>
+        <desc lang="es">Temporada 3 Episodio 62 — La tercera rueda
+Harper está tratando desesperadamente de recordar algo, pero no puede. Alex se ofrece a ayudarla, así que le lanza un hechizo. Harper entonces recuerda que Stevie es una maga y luego siente celos cuando Alex pasa más tiempo con Stevie.</desc>
+        <episode-num system="onscreen">Temporada 3 Episodio 62</episode-num>
+    </programme>
+    <programme start="20261215030000 -0500" stop="20261215033000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Kiff</title>
+        <desc lang="es">Temporada 1 Episodio 13 — El sonido de Helen / La compra semanal
+La escuela Table Town está presentando su primer musical, lástima que se trata de Helen. / Los Chatterley encuentran cada uno un obstáculo durante su viaje semanal de compras.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 13</episode-num>
+    </programme>
+    <programme start="20261215033000 -0500" stop="20261215033500 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Los Green en la gran ciudad</title>
+        <desc lang="es">Temporada 1 Episodio 30 — El departamento de Grillo / Tilly, voluntaria
+Remy y Cricket obtienen su propio apartamento, pero descubren que la diversión sin parar conduce al caos./ Tilly es voluntaria en el refugio de animales, pero no quiere separarse de ninguno de los animales.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 30</episode-num>
+    </programme>
+    <programme start="20261215033500 -0500" stop="20261215040000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Prodigiosa: las aventuras de Ladybug</title>
+        <desc lang="es">Temporada 1 Episodio 5 — Faraón
+Jalil, un joven egiptólogo, es akumatizado y transformado en El Faraón. Si Ladybug y Cat Noir quieren detenerlo, ¡deberán luchar contra un ejército de momias!</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 5</episode-num>
+    </programme>
+    <programme start="20261215040000 -0500" stop="20261215043000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Prodigiosa: las aventuras de Ladybug</title>
+        <desc lang="es">Temporada 4 Episodio 8 — Reina Banana
+Cuando Chloé es akumatizada en Queen Banana, Ladybug decide confiarle un Miraculous a un nuevo y prometedor aliado. Debería ayudarla a detener al supervillano y su gorila gigante.</desc>
+        <episode-num system="onscreen">Temporada 4 Episodio 8</episode-num>
+    </programme>
+    <programme start="20261215043000 -0500" stop="20261215043500 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Enredados otra vez: la serie</title>
+        <desc lang="es">Temporada 1 Episodio 4 — El reto del valiente
+Cuando Cassandra entra en el Desafío de los valientes, ¡Rapunzel decide participar en el desafío y hace que salga la naturaleza competitiva de ambas chicas!</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 4</episode-num>
+    </programme>
+    <programme start="20261215043500 -0500" stop="20261215050000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Dragon Striker</title>
+        <desc lang="es">Temporada 1 Episodio 2 — Bienvenidos a Kal Asterock - Parte I
+Key llega a Kal Asterock para seguir los pasos de su madre y convertirse en el Dragon Striker.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 2</episode-num>
+    </programme>
+    <programme start="20261215050000 -0500" stop="20261215053000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Star vs. Las fuerzas del mal</title>
+        <desc lang="es">Temporada 3 Episodio 7 — Demonismo / Intercambio escolar
+¡La relación de Star y Tom se pone a prueba cuando Tom decide deshacerse de sus demonios! Marco decide esforzarse al máximo para vivir la vida en el presente en la Tierra.</desc>
+        <episode-num system="onscreen">Temporada 3 Episodio 7</episode-num>
+    </programme>
+    <programme start="20261215053000 -0500" stop="20261215060000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Phineas y Ferb</title>
+        <desc lang="es">Temporada 2 Episodio 59 — Convención de nerds
+En la Convención Anual de Tiras Cómicas, Phineas y Ferb son atrapados en medio de un duelo entre los fans de fantasía y los fans de ciencia ficción, y los chicos deben conseguir que dejen de lado sus diferencias para divertirse.</desc>
+        <episode-num system="onscreen">Temporada 2 Episodio 59</episode-num>
+    </programme>
+    <programme start="20261215060000 -0500" stop="20261215063000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Vampirina: una vampirina adolescente</title>
+        <desc lang="es">Temporada 1 Episodio 1 — El primer año
+Al llegar a Wilson Hall, Vee descubre que un internado de artes escénicas podría presentar más desafíos de los que imaginaba. Demi jura proteger a Vee de los Van Helsing.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 1</episode-num>
+    </programme>
+    <programme start="20261215063000 -0500" stop="20261215070000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Jessie</title>
+        <desc lang="es">Temporada 3 Episodio 64 — Bocadillos al ataque
+Al ver a un famoso director de casting en el parque, Jessie trata de impresionarlo ofreciéndose como voluntaria para ayudar a que su hija se haga amiga de los niños Ross.</desc>
+        <episode-num system="onscreen">Temporada 3 Episodio 64</episode-num>
+    </programme>
+    <programme start="20261215070000 -0500" stop="20261215071500 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Coven Academy: El secreto de las brujas</title>
+        <desc lang="es">Temporada 1 Episodio 12 — Entre mundos
+El trio de estudiantes intenta lo imposible, tratando de curar a su amiga, entre dos mundos. Entonces, Briar arriesga su vida. Después, Jake sube de nivel.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 12</episode-num>
+    </programme>
+    <programme start="20261215071500 -0500" stop="20261215073000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Coven Academy: El secreto de las brujas</title>
+        <desc lang="es">Temporada 1 Episodio 13 — Lo que ella vio
+Surge un nuevo enemigo. Después de una charla poco grata, Jake tiene conflictos con Briar y no tiene el visto bueno del grupo.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 13</episode-num>
+    </programme>
+    <programme start="20261215073000 -0500" stop="20261215080000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Hannah Montana</title>
+        <desc lang="es">Temporada 2 Episodio 13 — Quiero que quieras que vaya a Florida
+Robby, el padre de Miley, se lastima la espalda antes de su presentación en Florida y opta por cancelarla. Para poder cantar contra su desagradable rival estrella del pop, Miley intenta todo para llegar allí.</desc>
+        <episode-num system="onscreen">Temporada 2 Episodio 13</episode-num>
+    </programme>
+    <programme start="20261215080000 -0500" stop="20261215083000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">¡Buena suerte, Charlie!</title>
+        <desc lang="es">Temporada 2 Episodio 29 — El día de Acción de Gracias de Charlie
+Amy finalmente se queda en casa y cocina la cena de Acción de Gracias este año, pero PJ tiene otros planes. Mientras tanto, el padre de Bob comienza a salir con la Sra. Dabney, para horror de Bob y Gabe.</desc>
+        <episode-num system="onscreen">Temporada 2 Episodio 29</episode-num>
+    </programme>
+    <programme start="20261215083000 -0500" stop="20261215090000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Electric Bloom: La mejor banda del mundo</title>
+        <desc lang="es">Temporada 1 Episodio 2 — Cómo casi terminó
+Preocupada por la posibilidad de que la banda se desintegrara debido a sus diferencias, Tulip contrata a Electric Bloom para su primer concierto. Las chicas finalmente descubren que sus diferencias las fortalecen.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 2</episode-num>
+    </programme>
+    <programme start="20261215090000 -0500" stop="20261215093000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Acampados</title>
+        <desc lang="es">Temporada 4 Episodio 10 — Entre un mapache y un lugar difícil
+Gwen se hace amiga del Extreme Team, un grupo de campistas conocido por sus atrevidas actividades al aire libre. Luego, Gwen acepta una invitación para caminar hasta Dead Horse Drop.</desc>
+        <episode-num system="onscreen">Temporada 4 Episodio 10</episode-num>
+    </programme>
+    <programme start="20261215093000 -0500" stop="20261215100000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Vampirina: una vampirina adolescente</title>
+        <desc lang="es">Temporada 1 Episodio 11 — Primer amigo vampiro
+Cuando el fritzing de Vee le hace perder un colmillo, una cadena inesperada de eventos la acerca a ella y a Britney, justo cuando Elijah y Sophie se apresuran a arreglar la situación.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 11</episode-num>
+    </programme>
+    <programme start="20261215100000 -0500" stop="20261215103000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Anfibilandia</title>
+        <desc lang="es">Temporada 2 Episodio 6 — El reencuentro con Marcy
+La familia debe derrotar a todo un ejército de hormigas antes de entrar en Newtopia.</desc>
+        <episode-num system="onscreen">Temporada 2 Episodio 6</episode-num>
+    </programme>
+    <programme start="20261215103000 -0500" stop="20261215110000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Phineas y Ferb</title>
+        <desc lang="es">Temporada 3 Episodio 88 — La entrega del destino / ¡A rebotar!
+Paul, el chico del reparto a domicilio, descubre que su trabajo tiene un propósito más noble para salvar a Danville al detenerse en la casa de Phineas y Ferb, Doofenshmirtz Malvados y Asociados y la OSBA...</desc>
+        <episode-num system="onscreen">Temporada 3 Episodio 88</episode-num>
+    </programme>
+    <programme start="20261215110000 -0500" stop="20261215113000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">StuGo</title>
+        <desc lang="es">Temporada 1 Episodio 19 — Triunvirato elefantástico, Libro 6: Trompvirato Trefante / Z.O.R.B.Z. (Zorbular Orb Rorb Borb Zorbs)
+Sara miente para unirse al club de lectura infantil "El Triunvirato de Elefantes". / Larry le pide al Sr. Okay que lo ayude a descubrir el verdadero poder de su Zorb defectuoso.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 19</episode-num>
+    </programme>
+    <programme start="20261215113000 -0500" stop="20261215120000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">ZOMBIES: La serie re-animada</title>
+        <desc lang="es">Temporada 1 Episodio 17 — Agitado y confundido / Abandonen a Zip
+Zed recibe tutoría de un robot de debate. Addison y Willa debaten sobre la importancia de saludar con la mano. / Cuando se forma un peligroso sumidero en el pasillo, Zed y Addison construyen una tirolina para saltar sobre él.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 17</episode-num>
+    </programme>
+    <programme start="20261215120000 -0500" stop="20261215123000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Prodigiosa: las aventuras de Ladybug</title>
+        <desc lang="es">Temporada 5 Episodio 25 — Conformación: El día final - Parte 1
+Monarch coloca las últimas piezas de su malvado plan en su tablero de ajedrez del mal.</desc>
+        <episode-num system="onscreen">Temporada 5 Episodio 25</episode-num>
+    </programme>
+    <programme start="20261215123000 -0500" stop="20261216010000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">The Owl House - La Casa Búho</title>
+        <desc lang="es">Temporada 2 Episodio 4 — Manteniendo los miedos
+Eda recibe una visita no deseada de un miembro de la familia que ejerce presión sobre todos en la Casa del Búho.</desc>
+        <episode-num system="onscreen">Temporada 2 Episodio 4</episode-num>
+    </programme>
+    <programme start="20261216010000 -0500" stop="20261216013000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Los Green en la gran ciudad</title>
+        <desc lang="es">Temporada 3 Episodio 16 — Virtualmente navidad
+Cuando Cricket se queda atrapado, por culpa de la nieve, en casa de los Remington el día de Nochebuena, intenta recrear las tradiciones familiares de esa noche dentro de un videojuego de realidad virtual.</desc>
+        <episode-num system="onscreen">Temporada 3 Episodio 16</episode-num>
+    </programme>
+    <programme start="20261216013000 -0500" stop="20261216020000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Los hechiceros más allá de Waverly Place</title>
+        <desc lang="es">Temporada 1 Episodio 13 — Los Russo tienen algo
+Cuando la vecina de Billie, Bella Bianchi, la ve usando magia, Billie y Milo intentan convencerla de que es falsa, hasta que sus esfuerzos hacen que Bella quede atrapada en la guarida.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 13</episode-num>
+    </programme>
+    <programme start="20261216020000 -0500" stop="20261216023000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Jessie</title>
+        <desc lang="es">Temporada 4 Episodio 88 — Adiós, Bertram
+Bertram ha tenido suficiente, así que decide renunciar e ir a trabajar para la señora Chesterfield. Mientras, la familia Ross contrata a un nuevo portero, Roger, quien se toma su trabajo muy en serio.</desc>
+        <episode-num system="onscreen">Temporada 4 Episodio 88</episode-num>
+    </programme>
+    <programme start="20261216023000 -0500" stop="20261216030000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Los hechiceros de Waverly Place</title>
+        <desc lang="es">Temporada 3 Episodio 63 — El bueno, el malo y el Alex
+Alex descubre que su amiga Stevie está liderando una revolución de magos. Para consternación de Justin y Harper, ella decide ayudar a Stevie en su búsqueda para asegurarse de que ningún mago tenga que renunciar a sus poderes de nuevo.</desc>
+        <episode-num system="onscreen">Temporada 3 Episodio 63</episode-num>
+    </programme>
+    <programme start="20261216030000 -0500" stop="20261216033000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Kiff</title>
+        <desc lang="es">Temporada 1 Episodio 14 — La amistad en la época de las cuevas de queso / Telenovela
+Kiff intenta ayudar a Candle y Trevor con su nueva amistad. / Miss Deer Teacher acude a Kiff en busca de consejos sobre citas, sin saber que Kiff ha estado obteniendo sus consejos de una telenovela.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 14</episode-num>
+    </programme>
+    <programme start="20261216033000 -0500" stop="20261216040000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Los Green en la gran ciudad</title>
+        <desc lang="es">Temporada 2 Episodio 1 — El Kapowi de Grillo / Problemas de auto
+Cricket está emocionado cuando llega a estar en un comercial de Big Coffee, pero un mal día le hace perder la confianza./ Bill cambia el Kludge por un automóvil futurista de vanguardia, pero obtiene más de lo que esperaba.</desc>
+        <episode-num system="onscreen">Temporada 2 Episodio 1</episode-num>
+    </programme>
+    <programme start="20261216040000 -0500" stop="20261216043000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Prodigiosa: las aventuras de Ladybug</title>
+        <desc lang="es">Temporada 4 Episodio 9 — Gabriel Agreste
+Durante una lujosa fiesta, Gabriel intenta robarle un importante anillo a su sobrino. Marinette se infiltra en el evento para proteger su relación con Adrien.</desc>
+        <episode-num system="onscreen">Temporada 4 Episodio 9</episode-num>
+    </programme>
+    <programme start="20261216043000 -0500" stop="20261216045500 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Enredados otra vez: la serie</title>
+        <desc lang="es">Temporada 1 Episodio 5 — Cassandra vs. Eugene
+Rapunzel encierra a Cassandra y Eugene en la mazmorra obligándolos a trabajar juntos para resolver sus enigmas para escapar. La experiencia de unión no va como ella planeó.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 5</episode-num>
+    </programme>
+    <programme start="20261216045500 -0500" stop="20261216050000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Star vs. Las fuerzas del mal</title>
+        <desc lang="es">Temporada 1 Episodio 11 — Mewbertad
+Cuando comienzan a brotar corazones por todo el cuerpo de Star, una característica típica de la Mewbertad, Marco busca una manera de evitar que pierda el control.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 11</episode-num>
+    </programme>
+    <programme start="20261216050000 -0500" stop="20261216053000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Star vs. Las fuerzas del mal</title>
+        <desc lang="es">Temporada 3 Episodio 8 — Una pelusa peligrosa / Escuderos primero
+River le ha dicho que podría ser un verdadero caballero. Pero Star lo hace ver que le han jugado una broma.</desc>
+        <episode-num system="onscreen">Temporada 3 Episodio 8</episode-num>
+    </programme>
+    <programme start="20261216053000 -0500" stop="20261216060000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Phineas y Ferb</title>
+        <desc lang="es">Temporada 2 Episodio 30 — Vacaciones en Háwai con Phineas y Ferb - Partes 1 y 2
+Candace debe deshacerse de un colgante que trae mala suerte y trata de arrojarlo en la cima de un volcán. Sus hermanos la acompañan y aprovechan para montar algunas olas con el surfista profesional Laird Hamilton.</desc>
+        <episode-num system="onscreen">Temporada 2 Episodio 30</episode-num>
+    </programme>
+</tv>
