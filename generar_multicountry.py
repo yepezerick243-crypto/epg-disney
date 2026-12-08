@@ -233,22 +233,17 @@ def obtener_fecha_encabezado(html, fecha_solicitada):
 # CONVERSIÓN AM / PM
 # =====================================================
 
+
 def convertir_hora(texto):
     texto = normalizar(texto)
-    texto = texto.replace(".", "").replace(" ", "")
+    texto = texto.replace(".", "")
+    texto = re.sub(r"\s+", "", texto)
 
     coincidencia = re.search(
-        r"\b?(\d{1,2}):(\d{2})(am|pm)\b",
+        r"(\d{1,2}):(\d{2})(am|pm)",
         texto,
         flags=re.IGNORECASE
     )
-
-    if not coincidencia:
-        coincidencia = re.search(
-            r"(\d{1,2}):(\d{2})(am|pm)",
-            texto,
-            flags=re.IGNORECASE
-        )
 
     if not coincidencia:
         return None
@@ -257,7 +252,10 @@ def convertir_hora(texto):
     minuto = int(coincidencia.group(2))
     periodo = coincidencia.group(3).lower()
 
-    if not 1 <= hora <= 12 or not 0 <= minuto <= 59:
+    if not 1 <= hora <= 12:
+        return None
+
+    if not 0 <= minuto <= 59:
         return None
 
     if periodo == "am":
@@ -268,6 +266,7 @@ def convertir_hora(texto):
             hora += 12
 
     return hora, minuto
+
 
 
 # =====================================================
