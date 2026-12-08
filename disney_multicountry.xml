@@ -4,1169 +4,1166 @@
         <display-name>DisneyChannel Multicountry</display-name>
         <icon src="https://commons.wikimedia.org/wiki/Special:FilePath/2025_Disney_Channel_logo.svg?width=512" />
     </channel>
-    <programme start="20261125000400 -0500" stop="20261125002800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
-        <title lang="es">Jessie</title>
-    </programme>
-    <programme start="20261125002800 -0500" stop="20261125005100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
-        <title lang="es">Los hechiceros de Waverly Place</title>
-    </programme>
-    <programme start="20261125005100 -0500" stop="20261125011400 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
-        <title lang="es">Star vs. Las Fuerzas del Mal</title>
-    </programme>
-    <programme start="20261125011400 -0500" stop="20261125013600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261125001400 -0500" stop="20261125003600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Los Vecinos Green</title>
     </programme>
-    <programme start="20261125013600 -0500" stop="20261125015900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261125003600 -0500" stop="20261125005900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Miraculous: Las aventuras de Ladybug</title>
     </programme>
-    <programme start="20261125015900 -0500" stop="20261125022200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261125005900 -0500" stop="20261125012200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Las aventuras enredadas de Rapunzel</title>
     </programme>
-    <programme start="20261125022200 -0500" stop="20261125023400 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261125012200 -0500" stop="20261125013400 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Star vs. Las Fuerzas del Mal</title>
     </programme>
-    <programme start="20261125023400 -0500" stop="20261125024600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261125013400 -0500" stop="20261125014600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Star vs. Las Fuerzas del Mal</title>
     </programme>
-    <programme start="20261125024600 -0500" stop="20261125031000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261125014600 -0500" stop="20261125021000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Miraculous: Las aventuras de Ladybug</title>
     </programme>
-    <programme start="20261125031000 -0500" stop="20261125033300 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261125021000 -0500" stop="20261125023300 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Phineas y Ferb</title>
     </programme>
-    <programme start="20261125033300 -0500" stop="20261125040000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261125023300 -0500" stop="20261125030000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Acampados</title>
     </programme>
-    <programme start="20261125040000 -0500" stop="20261125041100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261125030000 -0500" stop="20261125031100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Las Aventuras de Pilar</title>
     </programme>
-    <programme start="20261125041100 -0500" stop="20261125042200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261125031100 -0500" stop="20261125032200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Mickey Mouse</title>
     </programme>
-    <programme start="20261125042200 -0500" stop="20261125044800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261125032200 -0500" stop="20261125034800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Phineas y Ferb</title>
     </programme>
-    <programme start="20261125044800 -0500" stop="20261125045900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261125034800 -0500" stop="20261125035900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Phineas and Ferb</title>
     </programme>
-    <programme start="20261125045900 -0500" stop="20261125053200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261125035900 -0500" stop="20261125043200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Gravity Falls: Un Verano de Misterios</title>
     </programme>
-    <programme start="20261125053200 -0500" stop="20261125060000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261125043200 -0500" stop="20261125050000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Los Vecinos Green</title>
     </programme>
-    <programme start="20261125060000 -0500" stop="20261125062800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261125050000 -0500" stop="20261125052800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Kiff</title>
     </programme>
-    <programme start="20261125062800 -0500" stop="20261125065600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261125052800 -0500" stop="20261125055600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Amphibia</title>
     </programme>
-    <programme start="20261125065600 -0500" stop="20261125073000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261125055600 -0500" stop="20261125063000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Hamster &amp; Gretel</title>
     </programme>
-    <programme start="20261125073000 -0500" stop="20261125075800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261125063000 -0500" stop="20261125065800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">El fantasma y Molly McGee</title>
     </programme>
-    <programme start="20261125075800 -0500" stop="20261125082800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261125065800 -0500" stop="20261125072800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">StuGo Campamento de verano</title>
     </programme>
-    <programme start="20261125082800 -0500" stop="20261125085900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261125072800 -0500" stop="20261125075900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Zombies la serie re-animada</title>
     </programme>
-    <programme start="20261125085900 -0500" stop="20261125093200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261125075900 -0500" stop="20261125083200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Phineas y Ferb</title>
     </programme>
-    <programme start="20261125093200 -0500" stop="20261125095800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261125083200 -0500" stop="20261125085800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Miraculous: Las aventuras de Ladybug</title>
     </programme>
-    <programme start="20261125095800 -0500" stop="20261125102300 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261125085800 -0500" stop="20261125092300 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">¡Buena suerte Charlie!</title>
     </programme>
-    <programme start="20261125102300 -0500" stop="20261125104800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261125092300 -0500" stop="20261125094800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">¡Buena suerte Charlie!</title>
     </programme>
-    <programme start="20261125104800 -0500" stop="20261125111700 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261125094800 -0500" stop="20261125101700 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">¡Buena suerte Charlie!</title>
     </programme>
-    <programme start="20261125111700 -0500" stop="20261125112900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261125101700 -0500" stop="20261125102900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Los Vecinos Green</title>
     </programme>
-    <programme start="20261125112900 -0500" stop="20261125120100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261125102900 -0500" stop="20261125110100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Los Hechiceros Más Allá De Waverly Place</title>
     </programme>
-    <programme start="20261125120100 -0500" stop="20261125123000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261125110100 -0500" stop="20261125113000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Moon Girl y Devil, el dinosaurio</title>
     </programme>
-    <programme start="20261125123000 -0500" stop="20261125125900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261125113000 -0500" stop="20261125115900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Kiff</title>
     </programme>
-    <programme start="20261125125900 -0500" stop="20261125133000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261125115900 -0500" stop="20261125123000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Zombies la serie re-animada</title>
+    </programme>
+    <programme start="20261125123000 -0500" stop="20261125130000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Star vs. Las Fuerzas del Mal</title>
+    </programme>
+    <programme start="20261125130000 -0500" stop="20261125133000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Gravity Falls: Un Verano de Misterios</title>
     </programme>
     <programme start="20261125133000 -0500" stop="20261125140000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
-        <title lang="es">Star vs. Las Fuerzas del Mal</title>
-    </programme>
-    <programme start="20261125140000 -0500" stop="20261125143000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
-        <title lang="es">Gravity Falls: Un Verano de Misterios</title>
-    </programme>
-    <programme start="20261125143000 -0500" stop="20261125150000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Miraculous: Las aventuras de Ladybug</title>
     </programme>
-    <programme start="20261125150000 -0500" stop="20261125153400 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261125140000 -0500" stop="20261125143400 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Los Vecinos Green</title>
     </programme>
-    <programme start="20261125153400 -0500" stop="20261125160200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261125143400 -0500" stop="20261125150200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Dragon Striker</title>
     </programme>
-    <programme start="20261125160200 -0500" stop="20261125163200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261125150200 -0500" stop="20261125153200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Phineas y Ferb</title>
     </programme>
-    <programme start="20261125163200 -0500" stop="20261125170200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261125153200 -0500" stop="20261125160200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Los Hechiceros Más Allá De Waverly Place</title>
     </programme>
-    <programme start="20261125170200 -0500" stop="20261125172900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261125160200 -0500" stop="20261125162900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Vampirina Una Vampirina adolescente</title>
     </programme>
-    <programme start="20261125172900 -0500" stop="20261125175900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261125162900 -0500" stop="20261125165900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Jessie</title>
     </programme>
-    <programme start="20261125175900 -0500" stop="20261125181200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261125165900 -0500" stop="20261125171200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Academia de brujas</title>
     </programme>
-    <programme start="20261125181200 -0500" stop="20261125183400 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261125171200 -0500" stop="20261125173400 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Academia de brujas</title>
     </programme>
-    <programme start="20261125183400 -0500" stop="20261125190000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261125173400 -0500" stop="20261125180000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Hannah Montana</title>
     </programme>
-    <programme start="20261125190000 -0500" stop="20261125192800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261125180000 -0500" stop="20261125182800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">¡Buena suerte Charlie!</title>
     </programme>
-    <programme start="20261125192800 -0500" stop="20261125195700 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261125182800 -0500" stop="20261125185700 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Electric Bloom La mejor banda del mundo</title>
     </programme>
-    <programme start="20261125195700 -0500" stop="20261125202600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261125185700 -0500" stop="20261125192600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Acampados</title>
     </programme>
-    <programme start="20261125202600 -0500" stop="20261125205200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261125192600 -0500" stop="20261125195200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Vampirina Una Vampirina adolescente</title>
     </programme>
-    <programme start="20261125205200 -0500" stop="20261125211900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261125195200 -0500" stop="20261125201900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Amphibia</title>
     </programme>
-    <programme start="20261125211900 -0500" stop="20261125214400 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261125201900 -0500" stop="20261125204400 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Phineas y Ferb</title>
     </programme>
-    <programme start="20261125214400 -0500" stop="20261125220700 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261125204400 -0500" stop="20261125210700 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">StuGo Campamento de verano</title>
     </programme>
-    <programme start="20261125220700 -0500" stop="20261125221800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261125210700 -0500" stop="20261125211800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Zombies la serie re-animada</title>
     </programme>
-    <programme start="20261125221800 -0500" stop="20261125223100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261125211800 -0500" stop="20261125213100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Tara Duncan</title>
     </programme>
-    <programme start="20261125223100 -0500" stop="20261125225500 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261125213100 -0500" stop="20261125215500 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Miraculous: Las aventuras de Ladybug</title>
     </programme>
-    <programme start="20261125225500 -0500" stop="20261125231700 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261125215500 -0500" stop="20261125221700 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">La casa Búho</title>
     </programme>
-    <programme start="20261125231700 -0500" stop="20261125234000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261125221700 -0500" stop="20261125224000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Los Vecinos Green</title>
     </programme>
-    <programme start="20261125233900 -0500" stop="20261126000400 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261125224000 -0500" stop="20261125230600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Los Hechiceros Más Allá De Waverly Place</title>
     </programme>
-    <programme start="20261125234000 -0500" stop="20261126000600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
-        <title lang="es">Los Hechiceros Más Allá De Waverly Place</title>
-    </programme>
-    <programme start="20261126000600 -0500" stop="20261126002900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261125230600 -0500" stop="20261125232900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Jessie</title>
     </programme>
-    <programme start="20261126002900 -0500" stop="20261126005200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261125232900 -0500" stop="20261125235200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Los hechiceros de Waverly Place</title>
     </programme>
-    <programme start="20261126005200 -0500" stop="20261126011500 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261125235100 -0500" stop="20261126001400 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Star vs. Las Fuerzas del Mal</title>
     </programme>
-    <programme start="20261126011500 -0500" stop="20261126013700 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261125235200 -0500" stop="20261126001500 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Star vs. Las Fuerzas del Mal</title>
+    </programme>
+    <programme start="20261126001500 -0500" stop="20261126003700 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Los Vecinos Green</title>
     </programme>
-    <programme start="20261126013700 -0500" stop="20261126020000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261126003700 -0500" stop="20261126010000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Miraculous: Las aventuras de Ladybug</title>
     </programme>
-    <programme start="20261126020000 -0500" stop="20261126022300 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261126010000 -0500" stop="20261126012300 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Las aventuras enredadas de Rapunzel</title>
     </programme>
-    <programme start="20261126022300 -0500" stop="20261126023500 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261126012300 -0500" stop="20261126013500 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Star vs. Las Fuerzas del Mal</title>
     </programme>
-    <programme start="20261126023500 -0500" stop="20261126024700 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261126013500 -0500" stop="20261126014700 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Star vs. Las Fuerzas del Mal</title>
     </programme>
-    <programme start="20261126024700 -0500" stop="20261126031000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261126014700 -0500" stop="20261126021000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Miraculous: Las aventuras de Ladybug</title>
     </programme>
-    <programme start="20261126031000 -0500" stop="20261126033300 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261126021000 -0500" stop="20261126023300 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Phineas y Ferb</title>
     </programme>
-    <programme start="20261126033300 -0500" stop="20261126040000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261126023300 -0500" stop="20261126030000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Los hechiceros de Waverly Place</title>
     </programme>
-    <programme start="20261126040000 -0500" stop="20261126041100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261126030000 -0500" stop="20261126031100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Las Aventuras de Pilar</title>
     </programme>
-    <programme start="20261126041100 -0500" stop="20261126042200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261126031100 -0500" stop="20261126032200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Mickey Mouse</title>
     </programme>
-    <programme start="20261126042200 -0500" stop="20261126044800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261126032200 -0500" stop="20261126034800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Phineas y Ferb</title>
     </programme>
-    <programme start="20261126044800 -0500" stop="20261126050100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261126034800 -0500" stop="20261126040100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Phineas and Ferb</title>
     </programme>
-    <programme start="20261126050100 -0500" stop="20261126052900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261126040100 -0500" stop="20261126042900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Gravity Falls: Un Verano de Misterios</title>
     </programme>
-    <programme start="20261126052900 -0500" stop="20261126055900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261126042900 -0500" stop="20261126045900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Los Vecinos Green</title>
     </programme>
-    <programme start="20261126055900 -0500" stop="20261126062900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261126045900 -0500" stop="20261126052900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Kiff</title>
     </programme>
-    <programme start="20261126062900 -0500" stop="20261126070000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261126052900 -0500" stop="20261126060000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Amphibia</title>
     </programme>
-    <programme start="20261126070000 -0500" stop="20261126072800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261126060000 -0500" stop="20261126062800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Hamster &amp; Gretel</title>
     </programme>
-    <programme start="20261126072800 -0500" stop="20261126075900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261126062800 -0500" stop="20261126065900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">El fantasma y Molly McGee</title>
     </programme>
-    <programme start="20261126075900 -0500" stop="20261126082900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261126065900 -0500" stop="20261126072900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">StuGo Campamento de verano</title>
     </programme>
-    <programme start="20261126082900 -0500" stop="20261126085700 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261126072900 -0500" stop="20261126075700 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Zombies la serie re-animada</title>
     </programme>
-    <programme start="20261126085700 -0500" stop="20261126093100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261126075700 -0500" stop="20261126083100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Phineas y Ferb</title>
     </programme>
-    <programme start="20261126093100 -0500" stop="20261126100000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261126083100 -0500" stop="20261126090000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Miraculous: Las aventuras de Ladybug</title>
     </programme>
-    <programme start="20261126100000 -0500" stop="20261126102700 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261126090000 -0500" stop="20261126092700 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Jessie</title>
     </programme>
-    <programme start="20261126102700 -0500" stop="20261126105200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261126092700 -0500" stop="20261126095200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Jessie</title>
     </programme>
-    <programme start="20261126105200 -0500" stop="20261126111800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261126095200 -0500" stop="20261126101800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Jessie</title>
     </programme>
-    <programme start="20261126111800 -0500" stop="20261126113000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261126101800 -0500" stop="20261126103000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Phineas y Ferb</title>
     </programme>
-    <programme start="20261126113000 -0500" stop="20261126115900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261126103000 -0500" stop="20261126105900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Los Hechiceros Más Allá De Waverly Place</title>
     </programme>
-    <programme start="20261126115900 -0500" stop="20261126122800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261126105900 -0500" stop="20261126112800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Moon Girl y Devil, el dinosaurio</title>
     </programme>
-    <programme start="20261126122800 -0500" stop="20261126125800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261126112800 -0500" stop="20261126115800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Kiff</title>
     </programme>
-    <programme start="20261126125800 -0500" stop="20261126132900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261126115800 -0500" stop="20261126122900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Zombies la serie re-animada</title>
     </programme>
-    <programme start="20261126132900 -0500" stop="20261126135800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261126122900 -0500" stop="20261126125800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Star vs. Las Fuerzas del Mal</title>
     </programme>
-    <programme start="20261126135800 -0500" stop="20261126143000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261126125800 -0500" stop="20261126133000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Gravity Falls: Un Verano de Misterios</title>
     </programme>
-    <programme start="20261126143000 -0500" stop="20261126150000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261126133000 -0500" stop="20261126140000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Miraculous: Las aventuras de Ladybug</title>
     </programme>
-    <programme start="20261126150000 -0500" stop="20261126153400 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261126140000 -0500" stop="20261126143400 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Los Vecinos Green</title>
     </programme>
-    <programme start="20261126153400 -0500" stop="20261126153500 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261126143400 -0500" stop="20261126143500 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Dragon Striker estrellas del gorotama</title>
     </programme>
-    <programme start="20261126153500 -0500" stop="20261126160100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261126143500 -0500" stop="20261126150100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Dragon Striker</title>
     </programme>
-    <programme start="20261126160100 -0500" stop="20261126163000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261126150100 -0500" stop="20261126153000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Phineas y Ferb</title>
     </programme>
-    <programme start="20261126163000 -0500" stop="20261126170000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261126153000 -0500" stop="20261126160000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Los Hechiceros Más Allá De Waverly Place</title>
     </programme>
-    <programme start="20261126170000 -0500" stop="20261126173000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261126160000 -0500" stop="20261126163000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Vampirina Una Vampirina adolescente</title>
     </programme>
-    <programme start="20261126173000 -0500" stop="20261126180100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261126163000 -0500" stop="20261126170100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Jessie</title>
     </programme>
-    <programme start="20261126180100 -0500" stop="20261126181400 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261126170100 -0500" stop="20261126171400 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Academia de brujas</title>
     </programme>
-    <programme start="20261126181400 -0500" stop="20261126183000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261126171400 -0500" stop="20261126173000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Coven Academy El secreto de las brujas</title>
     </programme>
-    <programme start="20261126183000 -0500" stop="20261126185700 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261126173000 -0500" stop="20261126175700 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Hannah Montana</title>
     </programme>
-    <programme start="20261126185700 -0500" stop="20261126192600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261126175700 -0500" stop="20261126182600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">¡Buena suerte Charlie!</title>
     </programme>
-    <programme start="20261126192600 -0500" stop="20261126195300 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261126182600 -0500" stop="20261126185300 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Electric Bloom La mejor banda del mundo</title>
     </programme>
-    <programme start="20261126195300 -0500" stop="20261126201900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261126185300 -0500" stop="20261126191900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Acampados</title>
     </programme>
-    <programme start="20261126201900 -0500" stop="20261126204800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261126191900 -0500" stop="20261126194800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Vampirina Una Vampirina adolescente</title>
     </programme>
-    <programme start="20261126204800 -0500" stop="20261126211500 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261126194800 -0500" stop="20261126201500 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Amphibia</title>
     </programme>
-    <programme start="20261126211500 -0500" stop="20261126214100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261126201500 -0500" stop="20261126204100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Phineas y Ferb</title>
     </programme>
-    <programme start="20261126214100 -0500" stop="20261126220500 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261126204100 -0500" stop="20261126210500 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">StuGo Campamento de verano</title>
     </programme>
-    <programme start="20261126220500 -0500" stop="20261126221600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261126210500 -0500" stop="20261126211600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Zombies la serie re-animada</title>
     </programme>
-    <programme start="20261126221600 -0500" stop="20261126222900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261126211600 -0500" stop="20261126212900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Tara Duncan</title>
     </programme>
-    <programme start="20261126222900 -0500" stop="20261126225300 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261126212900 -0500" stop="20261126215300 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Miraculous: Las aventuras de Ladybug</title>
     </programme>
-    <programme start="20261126225300 -0500" stop="20261126231600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261126215300 -0500" stop="20261126221600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">La casa Búho</title>
     </programme>
-    <programme start="20261126231600 -0500" stop="20261126233800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261126221600 -0500" stop="20261126223800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Los Vecinos Green</title>
     </programme>
-    <programme start="20261126233800 -0500" stop="20261127000300 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261126223800 -0500" stop="20261126230300 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Los Hechiceros Más Allá De Waverly Place</title>
     </programme>
-    <programme start="20261126234000 -0500" stop="20261127000600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
-        <title lang="es">Los Hechiceros Más Allá De Waverly Place</title>
-    </programme>
-    <programme start="20261127000300 -0500" stop="20261127002600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261126230300 -0500" stop="20261126232600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Jessie</title>
     </programme>
-    <programme start="20261127002600 -0500" stop="20261127004900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261126232600 -0500" stop="20261126234900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Los hechiceros de Waverly Place</title>
     </programme>
-    <programme start="20261127004900 -0500" stop="20261127011200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261126234900 -0500" stop="20261127001200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Star vs. Las Fuerzas del Mal</title>
     </programme>
-    <programme start="20261127011200 -0500" stop="20261127013400 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261126235200 -0500" stop="20261127001500 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Star vs. Las Fuerzas del Mal</title>
+    </programme>
+    <programme start="20261127001200 -0500" stop="20261127003400 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Los Vecinos Green</title>
     </programme>
-    <programme start="20261127013400 -0500" stop="20261127015700 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261127003400 -0500" stop="20261127005700 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Miraculous: Las aventuras de Ladybug</title>
     </programme>
-    <programme start="20261127015700 -0500" stop="20261127022000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261127005700 -0500" stop="20261127012000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Las aventuras enredadas de Rapunzel</title>
     </programme>
-    <programme start="20261127022000 -0500" stop="20261127023200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261127012000 -0500" stop="20261127013200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Star vs. Las Fuerzas del Mal</title>
     </programme>
-    <programme start="20261127023200 -0500" stop="20261127024400 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261127013200 -0500" stop="20261127014400 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Star vs. Las Fuerzas del Mal</title>
     </programme>
-    <programme start="20261127024400 -0500" stop="20261127031100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261127014400 -0500" stop="20261127021100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Miraculous: Las aventuras de Ladybug</title>
     </programme>
-    <programme start="20261127031100 -0500" stop="20261127033400 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261127021100 -0500" stop="20261127023400 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Phineas y Ferb</title>
     </programme>
-    <programme start="20261127033400 -0500" stop="20261127040000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261127023400 -0500" stop="20261127030000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Star vs. Las Fuerzas del Mal</title>
     </programme>
-    <programme start="20261127040000 -0500" stop="20261127041500 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261127030000 -0500" stop="20261127031500 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Las Aventuras de Pilar</title>
     </programme>
-    <programme start="20261127041500 -0500" stop="20261127043000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261127031500 -0500" stop="20261127033000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Mickey Mouse</title>
     </programme>
-    <programme start="20261127043000 -0500" stop="20261127050100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261127033000 -0500" stop="20261127040100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Phineas y Ferb</title>
     </programme>
-    <programme start="20261127050100 -0500" stop="20261127052900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261127040100 -0500" stop="20261127042900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Gravity Falls: Un Verano de Misterios</title>
     </programme>
-    <programme start="20261127052900 -0500" stop="20261127060000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261127042900 -0500" stop="20261127050000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Los Vecinos Green</title>
     </programme>
-    <programme start="20261127060000 -0500" stop="20261127062800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261127050000 -0500" stop="20261127052800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Kiff</title>
     </programme>
-    <programme start="20261127062800 -0500" stop="20261127065600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261127052800 -0500" stop="20261127055600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Amphibia</title>
     </programme>
-    <programme start="20261127065600 -0500" stop="20261127072900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261127055600 -0500" stop="20261127062900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Hamster &amp; Gretel</title>
     </programme>
-    <programme start="20261127072900 -0500" stop="20261127075800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261127062900 -0500" stop="20261127065800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">El fantasma y Molly McGee</title>
     </programme>
-    <programme start="20261127075800 -0500" stop="20261127082800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261127065800 -0500" stop="20261127072800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">StuGo Campamento de verano</title>
     </programme>
-    <programme start="20261127082800 -0500" stop="20261127085900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261127072800 -0500" stop="20261127075900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Zombies la serie re-animada</title>
     </programme>
-    <programme start="20261127085900 -0500" stop="20261127093300 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261127075900 -0500" stop="20261127083300 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Phineas y Ferb</title>
     </programme>
-    <programme start="20261127093300 -0500" stop="20261127100100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261127083300 -0500" stop="20261127090100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Miraculous: Las aventuras de Ladybug</title>
     </programme>
-    <programme start="20261127100100 -0500" stop="20261127102600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261127090100 -0500" stop="20261127092600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Hannah Montana</title>
     </programme>
-    <programme start="20261127102600 -0500" stop="20261127105200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261127092600 -0500" stop="20261127095200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Hannah Montana</title>
     </programme>
-    <programme start="20261127105200 -0500" stop="20261127111800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261127095200 -0500" stop="20261127101800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Hannah Montana</title>
     </programme>
-    <programme start="20261127111800 -0500" stop="20261127113000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261127101800 -0500" stop="20261127103000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Los Vecinos Green</title>
     </programme>
-    <programme start="20261127113000 -0500" stop="20261127120000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261127103000 -0500" stop="20261127110000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Los Hechiceros Más Allá De Waverly Place</title>
     </programme>
-    <programme start="20261127120000 -0500" stop="20261127122800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261127110000 -0500" stop="20261127112800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Moon Girl y Devil, el dinosaurio</title>
     </programme>
-    <programme start="20261127122800 -0500" stop="20261127125900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261127112800 -0500" stop="20261127115900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Kiff</title>
     </programme>
-    <programme start="20261127125900 -0500" stop="20261127132800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261127115900 -0500" stop="20261127122800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Zombies la serie re-animada</title>
     </programme>
-    <programme start="20261127132800 -0500" stop="20261127135700 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261127122800 -0500" stop="20261127125700 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Star vs. Las Fuerzas del Mal</title>
     </programme>
-    <programme start="20261127135700 -0500" stop="20261127143000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261127125700 -0500" stop="20261127133000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Gravity Falls: Un Verano de Misterios</title>
     </programme>
-    <programme start="20261127143000 -0500" stop="20261127150000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261127133000 -0500" stop="20261127140000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Miraculous: Las aventuras de Ladybug</title>
     </programme>
-    <programme start="20261127150000 -0500" stop="20261127153400 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261127140000 -0500" stop="20261127143400 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Los Vecinos Green</title>
     </programme>
-    <programme start="20261127153400 -0500" stop="20261127153500 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261127143400 -0500" stop="20261127143500 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Dragon Striker estrellas del gorotama</title>
     </programme>
-    <programme start="20261127153500 -0500" stop="20261127160200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261127143500 -0500" stop="20261127150200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Dragon Striker</title>
     </programme>
-    <programme start="20261127160200 -0500" stop="20261127174300 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261127150200 -0500" stop="20261127164300 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">La Era de Hielo 3</title>
     </programme>
-    <programme start="20261127174300 -0500" stop="20261127192300 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261127164300 -0500" stop="20261127182300 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Bichos Una aventura en miniatura</title>
     </programme>
-    <programme start="20261127192300 -0500" stop="20261127194600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261127182300 -0500" stop="20261127184600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Star vs. Las Fuerzas del Mal</title>
     </programme>
-    <programme start="20261127194600 -0500" stop="20261127195800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261127184600 -0500" stop="20261127185800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Phineas y Ferb</title>
     </programme>
-    <programme start="20261127195800 -0500" stop="20261127202600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261127185800 -0500" stop="20261127192600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Acampados</title>
     </programme>
-    <programme start="20261127202600 -0500" stop="20261127205500 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261127192600 -0500" stop="20261127195500 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Vampirina Una Vampirina adolescente</title>
     </programme>
-    <programme start="20261127205500 -0500" stop="20261127212500 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261127195500 -0500" stop="20261127202500 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Amphibia</title>
     </programme>
-    <programme start="20261127212500 -0500" stop="20261127215400 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261127202500 -0500" stop="20261127205400 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Phineas y Ferb</title>
     </programme>
-    <programme start="20261127215400 -0500" stop="20261127221900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261127205400 -0500" stop="20261127211900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">StuGo Campamento de verano</title>
     </programme>
-    <programme start="20261127221900 -0500" stop="20261127223400 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261127211900 -0500" stop="20261127213400 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Zombies la serie re-animada</title>
     </programme>
-    <programme start="20261127223400 -0500" stop="20261127224800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261127213400 -0500" stop="20261127214800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Tara Duncan</title>
     </programme>
-    <programme start="20261127224800 -0500" stop="20261127231200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261127214800 -0500" stop="20261127221200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Miraculous: Las aventuras de Ladybug</title>
     </programme>
-    <programme start="20261127231200 -0500" stop="20261127233500 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261127221200 -0500" stop="20261127223500 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">La casa Búho</title>
     </programme>
-    <programme start="20261127233500 -0500" stop="20261127235700 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261127223500 -0500" stop="20261127225700 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Los Vecinos Green</title>
     </programme>
-    <programme start="20261127233800 -0500" stop="20261128000300 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261127225700 -0500" stop="20261127232400 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Los Hechiceros Más Allá De Waverly Place</title>
     </programme>
-    <programme start="20261127235700 -0500" stop="20261128002400 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
-        <title lang="es">Los Hechiceros Más Allá De Waverly Place</title>
-    </programme>
-    <programme start="20261128002400 -0500" stop="20261128004800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261127232400 -0500" stop="20261127234800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Jessie</title>
     </programme>
-    <programme start="20261128004800 -0500" stop="20261128011100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261127234800 -0500" stop="20261128001100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Los hechiceros de Waverly Place</title>
     </programme>
-    <programme start="20261128011100 -0500" stop="20261128013300 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261127234900 -0500" stop="20261128001200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Star vs. Las Fuerzas del Mal</title>
     </programme>
-    <programme start="20261128013300 -0500" stop="20261128015600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261128001100 -0500" stop="20261128003300 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Star vs. Las Fuerzas del Mal</title>
+    </programme>
+    <programme start="20261128003300 -0500" stop="20261128005600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Los Vecinos Green</title>
     </programme>
-    <programme start="20261128015600 -0500" stop="20261128021900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261128005600 -0500" stop="20261128011900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Miraculous: Las aventuras de Ladybug</title>
     </programme>
-    <programme start="20261128021900 -0500" stop="20261128024200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261128011900 -0500" stop="20261128014200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Las aventuras enredadas de Rapunzel</title>
     </programme>
-    <programme start="20261128024200 -0500" stop="20261128025400 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261128014200 -0500" stop="20261128015400 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Star vs. Las Fuerzas del Mal</title>
     </programme>
-    <programme start="20261128025400 -0500" stop="20261128030600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261128015400 -0500" stop="20261128020600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Star vs. Las Fuerzas del Mal</title>
     </programme>
-    <programme start="20261128030600 -0500" stop="20261128033200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261128020600 -0500" stop="20261128023200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Miraculous: Las aventuras de Ladybug</title>
     </programme>
-    <programme start="20261128033200 -0500" stop="20261128040000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261128023200 -0500" stop="20261128030000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Phineas y Ferb</title>
     </programme>
-    <programme start="20261128040000 -0500" stop="20261128042900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261128030000 -0500" stop="20261128032900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Patoaventuras</title>
     </programme>
-    <programme start="20261128042900 -0500" stop="20261128045800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261128032900 -0500" stop="20261128035800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Star vs. Las Fuerzas del Mal</title>
     </programme>
-    <programme start="20261128045800 -0500" stop="20261128053100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261128035800 -0500" stop="20261128043100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">La casa Búho</title>
     </programme>
-    <programme start="20261128053100 -0500" stop="20261128060000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261128043100 -0500" stop="20261128050000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Moon Girl y Devil, el dinosaurio</title>
     </programme>
-    <programme start="20261128060000 -0500" stop="20261128062900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261128050000 -0500" stop="20261128052900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Gravity Falls: Un Verano de Misterios</title>
     </programme>
-    <programme start="20261128062900 -0500" stop="20261128070200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261128052900 -0500" stop="20261128060200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Los Vecinos Green</title>
     </programme>
-    <programme start="20261128070200 -0500" stop="20261128073100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261128060200 -0500" stop="20261128063100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Miraculous: Las aventuras de Ladybug</title>
     </programme>
-    <programme start="20261128073100 -0500" stop="20261128080100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261128063100 -0500" stop="20261128070100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Phineas y Ferb</title>
     </programme>
-    <programme start="20261128080100 -0500" stop="20261128094300 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261128070100 -0500" stop="20261128084300 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Chica vs. Monstruo</title>
     </programme>
-    <programme start="20261128094300 -0500" stop="20261128100900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261128084300 -0500" stop="20261128090900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Los Hechiceros Más Allá De Waverly Place</title>
     </programme>
-    <programme start="20261128100900 -0500" stop="20261128103700 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261128090900 -0500" stop="20261128093700 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Vampirina Una Vampirina adolescente</title>
     </programme>
-    <programme start="20261128103700 -0500" stop="20261128105900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261128093700 -0500" stop="20261128095900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Star vs. Las Fuerzas del Mal</title>
     </programme>
-    <programme start="20261128105900 -0500" stop="20261128112400 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261128095900 -0500" stop="20261128102400 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Phineas y Ferb</title>
     </programme>
-    <programme start="20261128112400 -0500" stop="20261128115100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261128102400 -0500" stop="20261128105100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Phineas y Ferb</title>
     </programme>
-    <programme start="20261128115100 -0500" stop="20261128121700 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261128105100 -0500" stop="20261128111700 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Phineas y Ferb</title>
     </programme>
-    <programme start="20261128121700 -0500" stop="20261128124400 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261128111700 -0500" stop="20261128114400 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Phineas y Ferb</title>
     </programme>
-    <programme start="20261128124400 -0500" stop="20261128131100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261128114400 -0500" stop="20261128121100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Phineas y Ferb</title>
     </programme>
-    <programme start="20261128131100 -0500" stop="20261128133700 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261128121100 -0500" stop="20261128123700 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Phineas y Ferb</title>
     </programme>
-    <programme start="20261128133700 -0500" stop="20261128135700 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261128123700 -0500" stop="20261128125700 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Star vs. Las Fuerzas del Mal</title>
     </programme>
-    <programme start="20261128135700 -0500" stop="20261128142600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261128125700 -0500" stop="20261128132600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Los Vecinos Green</title>
     </programme>
-    <programme start="20261128142600 -0500" stop="20261128145300 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261128132600 -0500" stop="20261128135300 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Miraculous: Las aventuras de Ladybug</title>
     </programme>
-    <programme start="20261128145300 -0500" stop="20261128151600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261128135300 -0500" stop="20261128141600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Los hechiceros de Waverly Place</title>
     </programme>
-    <programme start="20261128151600 -0500" stop="20261128165900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261128141600 -0500" stop="20261128155900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Camp Rock 2 The Final Jam</title>
     </programme>
-    <programme start="20261128165900 -0500" stop="20261128183800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261128155900 -0500" stop="20261128173800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Camp Rock 3</title>
     </programme>
-    <programme start="20261128183800 -0500" stop="20261128190100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261128173800 -0500" stop="20261128180100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Los hechiceros de Waverly Place</title>
     </programme>
-    <programme start="20261128190100 -0500" stop="20261128193100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261128180100 -0500" stop="20261128183100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Dragon Striker</title>
     </programme>
-    <programme start="20261128193100 -0500" stop="20261128194500 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261128183100 -0500" stop="20261128184500 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Phineas y Ferb</title>
     </programme>
-    <programme start="20261128194500 -0500" stop="20261128202900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261128184500 -0500" stop="20261128192900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Selenkay</title>
     </programme>
-    <programme start="20261128202900 -0500" stop="20261128205800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261128192900 -0500" stop="20261128195800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Secretos en Sulphur Springs</title>
     </programme>
-    <programme start="20261128205800 -0500" stop="20261128212700 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261128195800 -0500" stop="20261128202700 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Phineas y Ferb</title>
     </programme>
-    <programme start="20261128212700 -0500" stop="20261128215500 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261128202700 -0500" stop="20261128205500 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Phineas y Ferb</title>
     </programme>
-    <programme start="20261128215500 -0500" stop="20261128221900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261128205500 -0500" stop="20261128211900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Phineas y Ferb</title>
     </programme>
-    <programme start="20261128221900 -0500" stop="20261128224500 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261128211900 -0500" stop="20261128214500 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Phineas y Ferb</title>
     </programme>
-    <programme start="20261128224500 -0500" stop="20261128231100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261128214500 -0500" stop="20261128221100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Phineas y Ferb</title>
     </programme>
-    <programme start="20261128231100 -0500" stop="20261128233800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261128221100 -0500" stop="20261128223800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Phineas y Ferb</title>
     </programme>
-    <programme start="20261128233800 -0500" stop="20261129000200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261128223800 -0500" stop="20261128230200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Acampados</title>
     </programme>
-    <programme start="20261128235700 -0500" stop="20261129002400 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
-        <title lang="es">Los Hechiceros Más Allá De Waverly Place</title>
-    </programme>
-    <programme start="20261129000200 -0500" stop="20261129002600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261128230200 -0500" stop="20261128232600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Jessie</title>
     </programme>
-    <programme start="20261129002600 -0500" stop="20261129004800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261128232600 -0500" stop="20261128234800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Miraculous: Las aventuras de Ladybug</title>
     </programme>
-    <programme start="20261129004800 -0500" stop="20261129011100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
-        <title lang="es">Star vs. Las Fuerzas del Mal</title>
+    <programme start="20261128234800 -0500" stop="20261129001100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Los hechiceros de Waverly Place</title>
     </programme>
-    <programme start="20261129011100 -0500" stop="20261129013400 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261129001100 -0500" stop="20261129003400 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Amphibia</title>
     </programme>
-    <programme start="20261129013400 -0500" stop="20261129015800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261129003400 -0500" stop="20261129005800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Phineas y Ferb</title>
     </programme>
-    <programme start="20261129015800 -0500" stop="20261129022000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261129005800 -0500" stop="20261129012000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Los Vecinos Green</title>
     </programme>
-    <programme start="20261129022000 -0500" stop="20261129024200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261129012000 -0500" stop="20261129014200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Gravity Falls: Un Verano de Misterios</title>
     </programme>
-    <programme start="20261129024200 -0500" stop="20261129025400 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261129014200 -0500" stop="20261129015400 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Star vs. Las Fuerzas del Mal</title>
     </programme>
-    <programme start="20261129025400 -0500" stop="20261129031900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261129015400 -0500" stop="20261129021900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Miraculous: Las aventuras de Ladybug</title>
     </programme>
-    <programme start="20261129031900 -0500" stop="20261129034300 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261129021900 -0500" stop="20261129024300 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Phineas y Ferb</title>
     </programme>
-    <programme start="20261129034300 -0500" stop="20261129040000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261129024300 -0500" stop="20261129030000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Phineas y Ferb</title>
     </programme>
-    <programme start="20261129040000 -0500" stop="20261129042900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261129030000 -0500" stop="20261129032900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Patoaventuras</title>
     </programme>
-    <programme start="20261129042900 -0500" stop="20261129045900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261129032900 -0500" stop="20261129035900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Star vs. Las Fuerzas del Mal</title>
     </programme>
-    <programme start="20261129045900 -0500" stop="20261129052600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261129035900 -0500" stop="20261129042600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">La casa Búho</title>
     </programme>
-    <programme start="20261129052600 -0500" stop="20261129055900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261129042600 -0500" stop="20261129045900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Moon Girl y Devil, el dinosaurio</title>
     </programme>
-    <programme start="20261129055900 -0500" stop="20261129062800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261129045900 -0500" stop="20261129052800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Gravity Falls: Un Verano de Misterios</title>
     </programme>
-    <programme start="20261129062800 -0500" stop="20261129070100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261129052800 -0500" stop="20261129060100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Los Vecinos Green</title>
     </programme>
-    <programme start="20261129070100 -0500" stop="20261129073200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261129060100 -0500" stop="20261129063200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Miraculous: Las aventuras de Ladybug</title>
     </programme>
-    <programme start="20261129073200 -0500" stop="20261129075900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261129063200 -0500" stop="20261129065900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Phineas y Ferb</title>
     </programme>
-    <programme start="20261129075900 -0500" stop="20261129092300 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261129065900 -0500" stop="20261129082300 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Mi hermana invisible</title>
     </programme>
-    <programme start="20261129092300 -0500" stop="20261129094600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261129082300 -0500" stop="20261129084600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Star vs. Las Fuerzas del Mal</title>
     </programme>
-    <programme start="20261129094600 -0500" stop="20261129101400 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261129084600 -0500" stop="20261129091400 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Los Hechiceros Más Allá De Waverly Place</title>
     </programme>
-    <programme start="20261129101400 -0500" stop="20261129104100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261129091400 -0500" stop="20261129094100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Vampirina Una Vampirina adolescente</title>
     </programme>
-    <programme start="20261129104100 -0500" stop="20261129110400 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261129094100 -0500" stop="20261129100400 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Star vs. Las Fuerzas del Mal</title>
     </programme>
-    <programme start="20261129110400 -0500" stop="20261129113100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261129100400 -0500" stop="20261129103100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Hannah Montana Sing Along</title>
     </programme>
-    <programme start="20261129113100 -0500" stop="20261129115600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261129103100 -0500" stop="20261129105600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Jonas L.A.</title>
     </programme>
-    <programme start="20261129115600 -0500" stop="20261129122100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261129105600 -0500" stop="20261129112100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Austin &amp; Ally</title>
     </programme>
-    <programme start="20261129122100 -0500" stop="20261129125400 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261129112100 -0500" stop="20261129115400 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Electric Bloom La mejor banda del mundo</title>
     </programme>
-    <programme start="20261129125400 -0500" stop="20261129132600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261129115400 -0500" stop="20261129122600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Art Attack modo desafío</title>
     </programme>
-    <programme start="20261129132600 -0500" stop="20261129132900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261129122600 -0500" stop="20261129122900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Art Attack Snacks</title>
     </programme>
-    <programme start="20261129132900 -0500" stop="20261129135900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261129122900 -0500" stop="20261129125900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Zombies la serie re-animada</title>
     </programme>
-    <programme start="20261129135900 -0500" stop="20261129142900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261129125900 -0500" stop="20261129132900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Los Vecinos Green</title>
     </programme>
-    <programme start="20261129142900 -0500" stop="20261129145800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261129132900 -0500" stop="20261129135800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Miraculous: Las aventuras de Ladybug</title>
     </programme>
-    <programme start="20261129145800 -0500" stop="20261129152100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261129135800 -0500" stop="20261129142100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Acampados</title>
     </programme>
-    <programme start="20261129152100 -0500" stop="20261129165900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261129142100 -0500" stop="20261129155900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Camp Rock 3</title>
     </programme>
-    <programme start="20261129165900 -0500" stop="20261129183300 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261129155900 -0500" stop="20261129173300 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">ZOMBIES 4 El origen de los vampiros</title>
     </programme>
-    <programme start="20261129183300 -0500" stop="20261129185700 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261129173300 -0500" stop="20261129175700 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Acampados</title>
     </programme>
-    <programme start="20261129185700 -0500" stop="20261129192700 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261129175700 -0500" stop="20261129182700 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Dragon Striker</title>
     </programme>
-    <programme start="20261129192700 -0500" stop="20261129194300 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261129182700 -0500" stop="20261129184300 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Phineas y Ferb</title>
     </programme>
-    <programme start="20261129194300 -0500" stop="20261129202700 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261129184300 -0500" stop="20261129192700 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Selenkay</title>
     </programme>
-    <programme start="20261129202700 -0500" stop="20261129205800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261129192700 -0500" stop="20261129195800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Secretos en Sulphur Springs</title>
     </programme>
-    <programme start="20261129205800 -0500" stop="20261129212900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261129195800 -0500" stop="20261129202900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Hannah Montana Sing Along</title>
     </programme>
-    <programme start="20261129212900 -0500" stop="20261129215400 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261129202900 -0500" stop="20261129205400 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Jonas L.A.</title>
     </programme>
-    <programme start="20261129215400 -0500" stop="20261129221900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261129205400 -0500" stop="20261129211900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Austin &amp; Ally</title>
     </programme>
-    <programme start="20261129221900 -0500" stop="20261129224300 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261129211900 -0500" stop="20261129214300 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Electric Bloom La mejor banda del mundo</title>
     </programme>
-    <programme start="20261129224300 -0500" stop="20261129230700 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261129214300 -0500" stop="20261129220700 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Art Attack modo desafío</title>
     </programme>
-    <programme start="20261129230700 -0500" stop="20261129233000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261129220700 -0500" stop="20261129223000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Zombies la serie re-animada</title>
     </programme>
-    <programme start="20261129233000 -0500" stop="20261129235400 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261129223000 -0500" stop="20261129225400 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Acampados</title>
     </programme>
-    <programme start="20261129233800 -0500" stop="20261130000200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
-        <title lang="es">Acampados</title>
-    </programme>
-    <programme start="20261129235400 -0500" stop="20261130001700 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261129225400 -0500" stop="20261129231700 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Jessie</title>
     </programme>
-    <programme start="20261130001700 -0500" stop="20261130004000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261129231700 -0500" stop="20261129234000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Miraculous: Las aventuras de Ladybug</title>
     </programme>
-    <programme start="20261130004000 -0500" stop="20261130010300 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261129234000 -0500" stop="20261130000300 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Star vs. Las Fuerzas del Mal</title>
     </programme>
-    <programme start="20261130010300 -0500" stop="20261130012600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261129234800 -0500" stop="20261130001100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Star vs. Las Fuerzas del Mal</title>
+    </programme>
+    <programme start="20261130000300 -0500" stop="20261130002600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Amphibia</title>
     </programme>
-    <programme start="20261130012600 -0500" stop="20261130014800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261130002600 -0500" stop="20261130004800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Phineas y Ferb</title>
     </programme>
-    <programme start="20261130014800 -0500" stop="20261130021100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261130004800 -0500" stop="20261130011100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Los Vecinos Green</title>
     </programme>
-    <programme start="20261130021100 -0500" stop="20261130023300 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261130011100 -0500" stop="20261130013300 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Gravity Falls: Un Verano de Misterios</title>
     </programme>
-    <programme start="20261130023300 -0500" stop="20261130024500 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261130013300 -0500" stop="20261130014500 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Star vs. Las Fuerzas del Mal</title>
     </programme>
-    <programme start="20261130024500 -0500" stop="20261130030800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261130014500 -0500" stop="20261130020800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Miraculous: Las aventuras de Ladybug</title>
     </programme>
-    <programme start="20261130030800 -0500" stop="20261130033200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261130020800 -0500" stop="20261130023200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Phineas y Ferb</title>
     </programme>
-    <programme start="20261130033200 -0500" stop="20261130040000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261130023200 -0500" stop="20261130030000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Acampados</title>
     </programme>
-    <programme start="20261130040000 -0500" stop="20261130041100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261130030000 -0500" stop="20261130031100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Las Aventuras de Pilar</title>
     </programme>
-    <programme start="20261130041100 -0500" stop="20261130042200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261130031100 -0500" stop="20261130032200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Mickey Mouse</title>
     </programme>
-    <programme start="20261130042200 -0500" stop="20261130044800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261130032200 -0500" stop="20261130034800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Phineas y Ferb</title>
     </programme>
-    <programme start="20261130044800 -0500" stop="20261130050000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261130034800 -0500" stop="20261130040000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Phineas y Ferb</title>
     </programme>
-    <programme start="20261130050000 -0500" stop="20261130052800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261130040000 -0500" stop="20261130042800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Gravity Falls: Un Verano de Misterios</title>
     </programme>
-    <programme start="20261130052800 -0500" stop="20261130055500 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261130042800 -0500" stop="20261130045500 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Los Vecinos Green</title>
     </programme>
-    <programme start="20261130055500 -0500" stop="20261130062800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261130045500 -0500" stop="20261130052800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Kiff</title>
     </programme>
-    <programme start="20261130062800 -0500" stop="20261130065700 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261130052800 -0500" stop="20261130055700 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Amphibia</title>
     </programme>
-    <programme start="20261130065700 -0500" stop="20261130072800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261130055700 -0500" stop="20261130062800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Hamster &amp; Gretel</title>
     </programme>
-    <programme start="20261130072800 -0500" stop="20261130080100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261130062800 -0500" stop="20261130070100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">El fantasma y Molly McGee</title>
     </programme>
-    <programme start="20261130080100 -0500" stop="20261130083100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261130070100 -0500" stop="20261130073100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">StuGo Campamento de verano</title>
     </programme>
-    <programme start="20261130083100 -0500" stop="20261130085900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261130073100 -0500" stop="20261130075900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Zombies la serie re-animada</title>
     </programme>
-    <programme start="20261130085900 -0500" stop="20261130093300 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261130075900 -0500" stop="20261130083300 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Phineas y Ferb</title>
     </programme>
-    <programme start="20261130093300 -0500" stop="20261130095900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261130083300 -0500" stop="20261130085900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Miraculous: Las aventuras de Ladybug</title>
     </programme>
-    <programme start="20261130095900 -0500" stop="20261130102500 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261130085900 -0500" stop="20261130092500 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Los hechiceros de Waverly Place</title>
     </programme>
-    <programme start="20261130102500 -0500" stop="20261130105200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261130092500 -0500" stop="20261130095200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Los hechiceros de Waverly Place</title>
     </programme>
-    <programme start="20261130105200 -0500" stop="20261130111800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261130095200 -0500" stop="20261130101800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Los hechiceros de Waverly Place</title>
     </programme>
-    <programme start="20261130111800 -0500" stop="20261130113000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261130101800 -0500" stop="20261130103000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Los Vecinos Green</title>
     </programme>
-    <programme start="20261130113000 -0500" stop="20261130120000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261130103000 -0500" stop="20261130110000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Los Hechiceros Más Allá De Waverly Place</title>
     </programme>
-    <programme start="20261130120000 -0500" stop="20261130122700 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261130110000 -0500" stop="20261130112700 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Moon Girl y Devil, el dinosaurio</title>
     </programme>
-    <programme start="20261130122700 -0500" stop="20261130125800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261130112700 -0500" stop="20261130115800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Kiff</title>
     </programme>
-    <programme start="20261130125800 -0500" stop="20261130132800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261130115800 -0500" stop="20261130122800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Zombies la serie re-animada</title>
     </programme>
-    <programme start="20261130132800 -0500" stop="20261130135800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261130122800 -0500" stop="20261130125800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Star vs. Las Fuerzas del Mal</title>
     </programme>
-    <programme start="20261130135800 -0500" stop="20261130142400 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261130125800 -0500" stop="20261130132400 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Gravity Falls: Un Verano de Misterios</title>
     </programme>
-    <programme start="20261130142400 -0500" stop="20261130143600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261130132400 -0500" stop="20261130133600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Los Vecinos Green</title>
     </programme>
-    <programme start="20261130143600 -0500" stop="20261130150100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261130133600 -0500" stop="20261130140100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Miraculous: Las aventuras de Ladybug</title>
     </programme>
-    <programme start="20261130150100 -0500" stop="20261130153400 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261130140100 -0500" stop="20261130143400 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Los Vecinos Green</title>
     </programme>
-    <programme start="20261130153400 -0500" stop="20261130153500 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261130143400 -0500" stop="20261130143500 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Dragon Striker estrellas del gorotama</title>
     </programme>
-    <programme start="20261130153500 -0500" stop="20261130160200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261130143500 -0500" stop="20261130150200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Dragon Striker</title>
     </programme>
-    <programme start="20261130160200 -0500" stop="20261130162800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261130150200 -0500" stop="20261130152800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Phineas y Ferb</title>
     </programme>
-    <programme start="20261130162800 -0500" stop="20261130165900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261130152800 -0500" stop="20261130155900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Los Hechiceros Más Allá De Waverly Place</title>
     </programme>
-    <programme start="20261130165900 -0500" stop="20261130172900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261130155900 -0500" stop="20261130162900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Vampirina Una Vampirina adolescente</title>
     </programme>
-    <programme start="20261130172900 -0500" stop="20261130180000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261130162900 -0500" stop="20261130170000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Jessie</title>
     </programme>
-    <programme start="20261130180000 -0500" stop="20261130181200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261130170000 -0500" stop="20261130171200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Academia de brujas</title>
     </programme>
-    <programme start="20261130181200 -0500" stop="20261130182900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261130171200 -0500" stop="20261130172900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Coven Academy El secreto de las brujas</title>
     </programme>
-    <programme start="20261130182900 -0500" stop="20261130185700 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261130172900 -0500" stop="20261130175700 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Hannah Montana</title>
     </programme>
-    <programme start="20261130185700 -0500" stop="20261130192600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261130175700 -0500" stop="20261130182600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">¡Buena suerte Charlie!</title>
     </programme>
-    <programme start="20261130192600 -0500" stop="20261130195900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261130182600 -0500" stop="20261130185900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Electric Bloom La mejor banda del mundo</title>
     </programme>
-    <programme start="20261130195900 -0500" stop="20261130202800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261130185900 -0500" stop="20261130192800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Acampados</title>
     </programme>
-    <programme start="20261130202800 -0500" stop="20261130212600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261130192800 -0500" stop="20261130202600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Vampirina Una Vampirina adolescente</title>
     </programme>
-    <programme start="20261130212600 -0500" stop="20261130215200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261130202600 -0500" stop="20261130205200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Phineas y Ferb</title>
     </programme>
-    <programme start="20261130215200 -0500" stop="20261130221500 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261130205200 -0500" stop="20261130211500 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">StuGo Campamento de verano</title>
     </programme>
-    <programme start="20261130221500 -0500" stop="20261130222700 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261130211500 -0500" stop="20261130212700 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Zombies la serie re-animada</title>
     </programme>
-    <programme start="20261130222700 -0500" stop="20261130224000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261130212700 -0500" stop="20261130214000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Tara Duncan</title>
     </programme>
-    <programme start="20261130224000 -0500" stop="20261130230300 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261130214000 -0500" stop="20261130220300 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Miraculous: Las aventuras de Ladybug</title>
     </programme>
-    <programme start="20261130230300 -0500" stop="20261130232500 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261130220300 -0500" stop="20261130222500 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">La casa Búho</title>
     </programme>
-    <programme start="20261130232500 -0500" stop="20261130234800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261130222500 -0500" stop="20261130224800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Los Vecinos Green</title>
     </programme>
-    <programme start="20261130234800 -0500" stop="20261201001300 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261130224800 -0500" stop="20261130231300 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Los Hechiceros Más Allá De Waverly Place</title>
     </programme>
-    <programme start="20261130235400 -0500" stop="20261201001700 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261130231300 -0500" stop="20261130233700 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Jessie</title>
     </programme>
-    <programme start="20261201001300 -0500" stop="20261201003700 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
-        <title lang="es">Jessie</title>
-    </programme>
-    <programme start="20261201003700 -0500" stop="20261201010100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261130233700 -0500" stop="20261201000100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Los hechiceros de Waverly Place</title>
     </programme>
-    <programme start="20261201010100 -0500" stop="20261201012300 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261130234000 -0500" stop="20261201000300 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Star vs. Las Fuerzas del Mal</title>
     </programme>
-    <programme start="20261201012300 -0500" stop="20261201014600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261201000100 -0500" stop="20261201002300 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Star vs. Las Fuerzas del Mal</title>
+    </programme>
+    <programme start="20261201002300 -0500" stop="20261201004600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Los Vecinos Green</title>
     </programme>
-    <programme start="20261201014600 -0500" stop="20261201020900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261201004600 -0500" stop="20261201010900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Miraculous: Las aventuras de Ladybug</title>
     </programme>
-    <programme start="20261201020900 -0500" stop="20261201023200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261201010900 -0500" stop="20261201013200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Las aventuras enredadas de Rapunzel</title>
     </programme>
-    <programme start="20261201023200 -0500" stop="20261201024300 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261201013200 -0500" stop="20261201014300 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Star vs. Las Fuerzas del Mal</title>
     </programme>
-    <programme start="20261201024300 -0500" stop="20261201025800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261201014300 -0500" stop="20261201015800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Star vs. Las Fuerzas del Mal</title>
     </programme>
-    <programme start="20261201025800 -0500" stop="20261201032000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261201015800 -0500" stop="20261201022000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Miraculous: Las aventuras de Ladybug</title>
     </programme>
-    <programme start="20261201032000 -0500" stop="20261201034300 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261201022000 -0500" stop="20261201024300 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Phineas y Ferb</title>
     </programme>
-    <programme start="20261201034300 -0500" stop="20261201040000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261201024300 -0500" stop="20261201030000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Los Vecinos Green</title>
     </programme>
-    <programme start="20261201040000 -0500" stop="20261201042500 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261201030000 -0500" stop="20261201032500 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Star vs. Las Fuerzas del Mal</title>
     </programme>
-    <programme start="20261201042500 -0500" stop="20261201045100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261201032500 -0500" stop="20261201035100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Phineas y Ferb</title>
     </programme>
-    <programme start="20261201045100 -0500" stop="20261201050300 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261201035100 -0500" stop="20261201040300 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Phineas and Ferb</title>
     </programme>
-    <programme start="20261201050300 -0500" stop="20261201052900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261201040300 -0500" stop="20261201042900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Gravity Falls: Un Verano de Misterios</title>
     </programme>
-    <programme start="20261201052900 -0500" stop="20261201055900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261201042900 -0500" stop="20261201045900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Los Vecinos Green</title>
     </programme>
-    <programme start="20261201055900 -0500" stop="20261201062900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261201045900 -0500" stop="20261201052900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Kiff</title>
     </programme>
-    <programme start="20261201062900 -0500" stop="20261201070000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261201052900 -0500" stop="20261201060000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Miraculous: Las aventuras de Ladybug</title>
     </programme>
-    <programme start="20261201070000 -0500" stop="20261201072800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261201060000 -0500" stop="20261201062800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Miraculous: Las aventuras de Ladybug</title>
     </programme>
-    <programme start="20261201072800 -0500" stop="20261201075600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261201062800 -0500" stop="20261201065600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Amphibia</title>
     </programme>
-    <programme start="20261201075600 -0500" stop="20261201083000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261201065600 -0500" stop="20261201073000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Hamster &amp; Gretel</title>
     </programme>
-    <programme start="20261201083000 -0500" stop="20261201085900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261201073000 -0500" stop="20261201075900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Zombies la serie re-animada</title>
     </programme>
-    <programme start="20261201085900 -0500" stop="20261201092900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261201075900 -0500" stop="20261201082900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Phineas y Ferb</title>
     </programme>
-    <programme start="20261201092900 -0500" stop="20261201095900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261201082900 -0500" stop="20261201085900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Miraculous: Las aventuras de Ladybug</title>
     </programme>
-    <programme start="20261201095900 -0500" stop="20261201102600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261201085900 -0500" stop="20261201092600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Liv y Maddie</title>
     </programme>
-    <programme start="20261201102600 -0500" stop="20261201105200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261201092600 -0500" stop="20261201095200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Liv y Maddie</title>
     </programme>
-    <programme start="20261201105200 -0500" stop="20261201111900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261201095200 -0500" stop="20261201101900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Acampados</title>
     </programme>
-    <programme start="20261201111900 -0500" stop="20261201113200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261201101900 -0500" stop="20261201103200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Los Vecinos Green</title>
     </programme>
-    <programme start="20261201113200 -0500" stop="20261201115900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261201103200 -0500" stop="20261201105900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Los Hechiceros Más Allá De Waverly Place</title>
     </programme>
-    <programme start="20261201115900 -0500" stop="20261201122800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261201105900 -0500" stop="20261201112800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Moon Girl y Devil, el dinosaurio</title>
     </programme>
-    <programme start="20261201122800 -0500" stop="20261201125800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261201112800 -0500" stop="20261201115800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Kiff</title>
     </programme>
-    <programme start="20261201125800 -0500" stop="20261201132900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261201115800 -0500" stop="20261201122900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Zombies la serie re-animada</title>
     </programme>
-    <programme start="20261201132900 -0500" stop="20261201140000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261201122900 -0500" stop="20261201130000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Gravity Falls: Un Verano de Misterios</title>
     </programme>
-    <programme start="20261201140000 -0500" stop="20261201142800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261201130000 -0500" stop="20261201132800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Phineas y Ferb</title>
     </programme>
-    <programme start="20261201142800 -0500" stop="20261201143100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261201132800 -0500" stop="20261201133100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Art Attack Snacks</title>
     </programme>
-    <programme start="20261201143100 -0500" stop="20261201145900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261201133100 -0500" stop="20261201135900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Miraculous: Las aventuras de Ladybug</title>
     </programme>
-    <programme start="20261201145900 -0500" stop="20261201152700 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261201135900 -0500" stop="20261201142700 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Los Vecinos Green</title>
     </programme>
-    <programme start="20261201152700 -0500" stop="20261201152800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261201142700 -0500" stop="20261201142800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Dragon Striker estrellas del gorotama</title>
     </programme>
-    <programme start="20261201152800 -0500" stop="20261201155900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261201142800 -0500" stop="20261201145900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Dragon Striker</title>
     </programme>
-    <programme start="20261201155900 -0500" stop="20261201162900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261201145900 -0500" stop="20261201152900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Los Hechiceros Más Allá De Waverly Place</title>
     </programme>
-    <programme start="20261201162900 -0500" stop="20261201165700 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261201152900 -0500" stop="20261201155700 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Mejores enemigas</title>
     </programme>
-    <programme start="20261201165700 -0500" stop="20261201172900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261201155700 -0500" stop="20261201162900 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Vampirina Una Vampirina adolescente</title>
     </programme>
-    <programme start="20261201172900 -0500" stop="20261201175700 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261201162900 -0500" stop="20261201165700 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Jessie</title>
     </programme>
-    <programme start="20261201175700 -0500" stop="20261201181200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261201165700 -0500" stop="20261201171200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Academia de brujas</title>
     </programme>
-    <programme start="20261201181200 -0500" stop="20261201183000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261201171200 -0500" stop="20261201173000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Academia de brujas</title>
     </programme>
-    <programme start="20261201183000 -0500" stop="20261201185700 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261201173000 -0500" stop="20261201175700 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Hannah Montana</title>
     </programme>
-    <programme start="20261201185700 -0500" stop="20261201192600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261201175700 -0500" stop="20261201182600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">¡Buena suerte Charlie!</title>
     </programme>
-    <programme start="20261201192600 -0500" stop="20261201195200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261201182600 -0500" stop="20261201185200 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Electric Bloom La mejor banda del mundo</title>
     </programme>
-    <programme start="20261201195200 -0500" stop="20261201202000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261201185200 -0500" stop="20261201192000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Acampados</title>
     </programme>
-    <programme start="20261201202000 -0500" stop="20261201205000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261201192000 -0500" stop="20261201195000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Vampirina Una Vampirina adolescente</title>
     </programme>
-    <programme start="20261201205000 -0500" stop="20261201211600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261201195000 -0500" stop="20261201201600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Amphibia</title>
     </programme>
-    <programme start="20261201211600 -0500" stop="20261201214100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261201201600 -0500" stop="20261201204100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Phineas y Ferb</title>
     </programme>
-    <programme start="20261201214100 -0500" stop="20261201220400 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261201204100 -0500" stop="20261201210400 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">StuGo Campamento de verano</title>
     </programme>
-    <programme start="20261201220400 -0500" stop="20261201222800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261201210400 -0500" stop="20261201212800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Zombies la serie re-animada</title>
     </programme>
-    <programme start="20261201222800 -0500" stop="20261201225100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261201212800 -0500" stop="20261201215100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Miraculous: Las aventuras de Ladybug</title>
     </programme>
-    <programme start="20261201225100 -0500" stop="20261201231400 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261201215100 -0500" stop="20261201221400 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">La casa Búho</title>
     </programme>
-    <programme start="20261201231400 -0500" stop="20261201233600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261201221400 -0500" stop="20261201223600 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Los Vecinos Green</title>
     </programme>
-    <programme start="20261201233600 -0500" stop="20261202000000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+    <programme start="20261201223600 -0500" stop="20261201230000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Los Hechiceros Más Allá De Waverly Place</title>
     </programme>
-    <programme start="20261201234800 -0500" stop="20261202001300 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
-        <title lang="es">Los Hechiceros Más Allá De Waverly Place</title>
+    <programme start="20261201230000 -0500" stop="20261201232400 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Jessie</title>
+    </programme>
+    <programme start="20261201232400 -0500" stop="20261201234800 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Los hechiceros de Waverly Place</title>
+    </programme>
+    <programme start="20261201233700 -0500" stop="20261202000100 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Los hechiceros de Waverly Place</title>
+    </programme>
+    <programme start="20261201234800 -0500" stop="20261202001000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
+        <title lang="es">Kiff</title>
     </programme>
     <programme start="20261202000000 -0500" stop="20261202003000 -0500" channel="DisneyChannelLatinAmerica.ar@Panregional">
         <title lang="es">Prodigiosa: las aventuras de Ladybug Temporada 5 Episodio 12 - Perfección</title>
