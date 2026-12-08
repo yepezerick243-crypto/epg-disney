@@ -74,14 +74,20 @@ MESES = {
 def normalizar(texto):
     texto = unicodedata.normalize("NFD", texto.lower())
     return "".join(
-        caracter
-        for caracter in texto
-        if unicodedata.category(caracter) != "Mn"
+        c for c in texto
+        if unicodedata.category(c) != "Mn"
     )
 
 
+def limpiar(valor):
+    if not valor:
+        return ""
+
+    return re.sub(r"\s+", " ", str(valor)).strip()
+
+
 # =====================================================
-# CONSTRUCCIÓN DE DIRECCIONES
+# DIRECCIONES DE MI.TV
 # =====================================================
 
 def obtener_segmento(fecha, fecha_inicio):
@@ -96,7 +102,10 @@ def obtener_segmento(fecha, fecha_inicio):
     if 2 <= diferencia <= 6:
         return DIAS_SEMANA[fecha.weekday()]
 
-    return fecha.strftime("%Y-%m-%d")
+    raise ValueError(
+        "No se ha confirmado el enlace de Mi.tv para esta fecha: "
+        + str(fecha)
+    )
 
 
 def construir_url(fecha, fecha_inicio):
@@ -141,7 +150,7 @@ def obtener_html(fecha, fecha_inicio):
         except Exception as error:
             print(
                 f"Error de conexión ({intento + 1}/4):",
-                error,
+                error
             )
 
             if intento < 3:
@@ -151,18 +160,15 @@ def obtener_html(fecha, fecha_inicio):
 
 
 # =====================================================
-# VERIFICAR LA FECHA REAL DEL HTML
+# VALIDAR FECHA DEL ENCABEZADO
 # =====================================================
 
 def obtener_fecha_encabezado(html, fecha_solicitada):
     soup = BeautifulSoup(html, "html.parser")
-
     encabezado = soup.select_one("h1")
 
     if encabezado is None:
-        raise RuntimeError(
-            "Mi.tv no devolvió el encabezado de programación."
-        )
+        raise RuntimeError("No se encontró el encabezado h1.")
 
     texto = normalizar(
         encabezado.get_text(" ", strip=True)
@@ -170,111 +176,79 @@ def obtener_fecha_encabezado(html, fecha_solicitada):
 
     patron = re.search(
         r"\b(\d{1,2})\s+de\s+([a-z]+)",
-        texto,
+        texto
     )
 
     if not patron:
         raise RuntimeError(
-            "No se pudo identificar la fecha del encabezado: "
-            + texto
+            "No se pudo leer la fecha del encabezado: " + texto
         )
 
     dia = int(patron.group(1))
-    nombre_mes = patron.group(2)
+    mes_nombre = patron.group(2)
 
-    if nombre_mes not in MESES:
-        raise RuntimeError(
-            "Mes desconocido en el encabezado: "
-            + nombre_mes
-        )
+    if mes_nombre not in MESES:
+        raise RuntimeError("Mes desconocido: " + mes_nombre)
 
-    mes = MESES[nombre_mes]
+    mes = MESES[mes_nombre]
 
-    # El encabezado normalmente no incluye el año.
-    # Se elige el año más cercano a la fecha solicitada.
-    candidatos = []
+    try:
+        fecha_real = datetime(
+            fecha_solicitada.year,
+            mes,
+            dia
+        ).date()
+    except ValueError:
+        raise RuntimeError("Fecha inválida en el encabezado: " + texto)
 
-    for anio in (
-        fecha_solicitada.year - 1,
-        fecha_solicitada.year,
-        fecha_solicitada.year + 1,
-    ):
-        try:
-            candidatos.append(
-                datetime(anio, mes, dia).date()
-            )
-        except ValueError:
-            continue
-
-    if not candidatos:
-        raise RuntimeError(
-            "La fecha del encabezado no es válida."
-        )
-
-    fecha_real = min(
-        candidatos,
-        key=lambda f: abs(
-            (f - fecha_solicitada).days
-        ),
-    )
-
-    # Comprobar también el día de la semana si aparece.
-    dia_encontrado = None
+    # Comprobar el día de la semana cuando aparece.
+    dia_encabezado = None
 
     for nombre_dia in DIAS_SEMANA:
-        if re.search(
-            rf"\b{nombre_dia}\b",
-            texto,
-        ):
-            dia_encontrado = nombre_dia
+        if re.search(rf"\b{nombre_dia}\b", texto):
+            dia_encabezado = nombre_dia
             break
 
-    if dia_encontrado:
+    if dia_encabezado:
         dia_calculado = DIAS_SEMANA[fecha_real.weekday()]
 
-        if dia_encontrado != dia_calculado:
+        if dia_encabezado != dia_calculado:
             raise RuntimeError(
-                "El día de la semana del encabezado no coincide "
-                f"con su fecha: {texto}"
+                "El día y la fecha del encabezado no coinciden: "
+                + texto
             )
 
     if fecha_real != fecha_solicitada:
         raise RuntimeError(
-            "FECHA INCORRECTA. "
-            f"Solicitada: {fecha_solicitada}. "
+            f"Fecha incorrecta. Solicitada: {fecha_solicitada}. "
             f"Recibida: {fecha_real}."
         )
 
-    print("Fecha confirmada por Mi.tv:", fecha_real)
+    print("Fecha confirmada:", fecha_real)
 
     return fecha_real
 
 
 # =====================================================
-# LIMPIEZA
+# CONVERSIÓN AM / PM
 # =====================================================
 
-def limpiar(valor):
-    if not valor:
-        return ""
+def convertir_hora(texto):
+    texto = normalizar(texto)
+    texto = texto.replace(".", "").replace(" ", "")
 
-    return re.sub(
-        r"\s+",
-        " ",
-        str(valor),
-    ).strip()
-
-
-# =====================================================
-# CONVERSIÓN CORRECTA AM / PM
-# =====================================================
-
-def convertir_hora(hora_texto):
     coincidencia = re.search(
-        r"\b(\d{1,2}):(\d{2})\s*(am|pm)\b",
-        hora_texto,
-        flags=re.IGNORECASE,
+        r"\b?(\d{1,2}):(\d{2})(am|pm)\b",
+        texto,
+        flags=re.IGNORECASE
     )
+
+    if not coincidencia:
+        coincidencia = re.search(
+            r"(\d{1,2}):(\d{2})(am|pm)",
+            texto,
+            flags=re.IGNORECASE
+        )
 
     if not coincidencia:
         return None
@@ -283,16 +257,12 @@ def convertir_hora(hora_texto):
     minuto = int(coincidencia.group(2))
     periodo = coincidencia.group(3).lower()
 
-    if not 1 <= hora <= 12:
-        return None
-
-    if not 0 <= minuto <= 59:
+    if not 1 <= hora <= 12 or not 0 <= minuto <= 59:
         return None
 
     if periodo == "am":
         if hora == 12:
             hora = 0
-
     else:
         if hora != 12:
             hora += 12
@@ -301,26 +271,19 @@ def convertir_hora(hora_texto):
 
 
 # =====================================================
-# EXTRACCIÓN DE PROGRAMAS
+# EXTRAER PROGRAMACIÓN
 # =====================================================
 
 def extraer_programas(html, fecha):
     soup = BeautifulSoup(html, "html.parser")
-
     lista = soup.select_one("ul.broadcasts")
 
     if lista is None:
-        raise RuntimeError(
-            "No se encontró ul.broadcasts."
-        )
+        raise RuntimeError("No se encontró ul.broadcasts.")
 
-    elementos = lista.find_all(
-        "li",
-        recursive=False,
-    )
+    elementos = lista.find_all("li", recursive=False)
 
     programas = []
-
     ultimo_minuto = None
     dia_actual = fecha
 
@@ -343,29 +306,31 @@ def extraer_programas(html, fecha):
         hora_convertida = convertir_hora(hora_texto)
 
         if hora_convertida is None:
+            print("Hora no reconocida:", hora_texto)
             continue
 
         hora, minuto = hora_convertida
-
         minutos_del_dia = hora * 60 + minuto
 
-        # Detectar correctamente el paso de medianoche.
+        # Si la hora retrocede, se ha cruzado la medianoche.
         if ultimo_minuto is not None:
             if minutos_del_dia < ultimo_minuto:
                 dia_actual += timedelta(days=1)
+                print(
+                    "Cambio de día detectado:",
+                    dia_actual,
+                    hora_texto
+                )
 
         inicio = datetime.combine(
             dia_actual,
             dt_time(hour=hora, minute=minuto),
-            tzinfo=ZONA,
+            tzinfo=ZONA
         )
 
-        # Evitar registros repetidos o fuera de orden.
+        # Ignorar duplicados y horarios desordenados.
         if programas and inicio <= programas[-1]["inicio"]:
-            print(
-                "Horario repetido o desordenado ignorado:",
-                hora_texto,
-            )
+            print("Horario repetido ignorado:", hora_texto)
             continue
 
         ultimo_minuto = minutos_del_dia
@@ -401,15 +366,13 @@ def extraer_programas(html, fecha):
             r"temporada\s+(\d+)\s+episodio\s+(\d+)"
             r"(?:\s*[-–:]\s*(.*))?",
             subtitulo,
-            flags=re.IGNORECASE,
+            flags=re.IGNORECASE
         )
 
         if patron:
             temporada = patron.group(1)
             episodio = patron.group(2)
-            titulo_episodio = limpiar(
-                patron.group(3) or ""
-            )
+            titulo_episodio = limpiar(patron.group(3) or "")
 
         programas.append({
             "inicio": inicio,
@@ -420,13 +383,14 @@ def extraer_programas(html, fecha):
             "temporada": temporada,
             "episodio": episodio,
             "url": url_programa,
+            "fecha_consulta": fecha,
         })
 
     return programas
 
 
 # =====================================================
-# CONSTRUCCIÓN XMLTV
+# XMLTV
 # =====================================================
 
 def fecha_xml(instante):
@@ -498,7 +462,6 @@ def crear_nodo_programa(datos, final):
     })
 
     agregar_texto(nodo, "title", datos["titulo"])
-
     agregar_descripcion_episodio(nodo, datos)
 
     temporada = datos["temporada"]
@@ -513,19 +476,49 @@ def crear_nodo_programa(datos, final):
         if episodio:
             partes.append(f"Episodio {episodio}")
 
-        elemento = ET.SubElement(
-            nodo,
-            "episode-num",
-        )
-
+        elemento = ET.SubElement(nodo, "episode-num")
         elemento.text = " ".join(partes)
 
     return nodo
 
 
 # =====================================================
-# CARGAR XML
+# CARGAR Y ACTUALIZAR XML
 # =====================================================
+
+def actualizar_canal(root):
+    canal = next(
+        (
+            elemento
+            for elemento in root.findall("channel")
+            if elemento.get("id") == CANAL
+        ),
+        None
+    )
+
+    if canal is None:
+        canal = ET.SubElement(root, "channel", {"id": CANAL})
+
+    nombres = canal.findall("display-name")
+
+    if nombres:
+        nombres[0].text = NOMBRE
+
+        for extra in nombres[1:]:
+            canal.remove(extra)
+    else:
+        agregar_texto(canal, "display-name", NOMBRE, None)
+
+    iconos = canal.findall("icon")
+
+    if iconos:
+        iconos[0].set("src", LOGO)
+
+        for extra in iconos[1:]:
+            canal.remove(extra)
+    else:
+        ET.SubElement(canal, "icon", {"src": LOGO})
+
 
 def cargar_xml():
     if ARCHIVO.exists():
@@ -540,7 +533,7 @@ def cargar_xml():
             print("XML anterior dañado. Se creará uno nuevo.")
 
     root = ET.Element("tv", {
-        "generator-info-name": "EPG Disney mi.tv"
+        "generator-info-name": "EPG Disney Multicountry mi.tv"
     })
 
     actualizar_canal(root)
@@ -548,66 +541,11 @@ def cargar_xml():
     return root
 
 
-# =====================================================
-# ACTUALIZACIÓN DEL CANAL
-# =====================================================
-
-def actualizar_canal(root):
-    canal = next(
-        (
-            elemento
-            for elemento in root.findall("channel")
-            if elemento.get("id") == CANAL
-        ),
-        None,
-    )
-
-    if canal is None:
-        canal = ET.SubElement(
-            root,
-            "channel",
-            {"id": CANAL},
-        )
-
-    nombres = canal.findall("display-name")
-
-    if nombres:
-        nombres[0].text = NOMBRE
-
-        for extra in nombres[1:]:
-            canal.remove(extra)
-    else:
-        agregar_texto(
-            canal,
-            "display-name",
-            NOMBRE,
-            None,
-        )
-
-    iconos = canal.findall("icon")
-
-    if iconos:
-        iconos[0].set("src", LOGO)
-
-        for extra in iconos[1:]:
-            canal.remove(extra)
-    else:
-        ET.SubElement(
-            canal,
-            "icon",
-            {"src": LOGO},
-        )
-
-
-# =====================================================
-# LEER FECHAS DEL XML ANTERIOR
-# =====================================================
-
 def obtener_inicio_xml(nodo):
     try:
         inicio = datetime.strptime(
             nodo.get("start", ""),
-            "%Y%m%d%H%M%S %z",
+            "%Y%m%d%H%M%S %z"
         )
 
         return inicio.astimezone(ZONA)
@@ -627,31 +565,21 @@ def main():
     medianoche = datetime.combine(
         fecha_inicio,
         dt_time.min,
-        tzinfo=ZONA,
+        tzinfo=ZONA
     )
 
-    limite = medianoche + timedelta(
-        days=MAX_DIAS + 1
-    )
+    limite = medianoche + timedelta(days=MAX_DIAS + 1)
 
     fechas_objetivo = [
         fecha_inicio + timedelta(days=i)
         for i in range(MAX_DIAS + 1)
     ]
 
-    fecha_adicional = fecha_inicio + timedelta(
-        days=MAX_DIAS + 1
-    )
-
-    fechas_consulta = fechas_objetivo + [
-        fecha_adicional
-    ]
-
     print("=" * 60)
     print("GENERADOR EPG DISNEY MULTICOUNTRY")
     print("=" * 60)
     print("Fecha local:", ahora.isoformat())
-    print("Zona horaria: America/Guayaquil")
+    print("Zona horaria: Ecuador UTC-05:00")
     print("Desde:", medianoche.isoformat())
     print("Hasta:", limite.isoformat())
 
@@ -660,45 +588,38 @@ def main():
     fechas_vacias = []
     fechas_error = []
 
-    # Consultar y verificar cada fecha.
-    for fecha in fechas_consulta:
+    # Consultar los siete días.
+    for fecha in fechas_objetivo:
         fecha_texto = fecha.strftime("%Y-%m-%d")
 
         print("\n" + "-" * 60)
         print("Consultando:", fecha_texto)
 
-        html = obtener_html(fecha, fecha_inicio)
-
-        if html is None:
-            fechas_error.append(fecha_texto)
-            continue
-
         try:
-            # Verificar que Mi.tv realmente entregó el día solicitado.
+            html = obtener_html(fecha, fecha_inicio)
+
+            if html is None:
+                fechas_error.append(fecha_texto)
+                continue
+
             fecha_real = obtener_fecha_encabezado(
                 html,
-                fecha,
+                fecha
             )
 
             registros = extraer_programas(
                 html,
-                fecha_real,
+                fecha_real
             )
 
             print("Programas encontrados:", len(registros))
 
             if registros:
                 todos.extend(registros)
-
-                if fecha in fechas_objetivo:
-                    fechas_actualizables.add(fecha)
+                fechas_actualizables.add(fecha)
             else:
                 fechas_vacias.append(fecha_texto)
-
-                print(
-                    "No hay programación válida. "
-                    "Se conservarán los datos anteriores."
-                )
+                print("No hay programas válidos para esta fecha.")
 
         except Exception as error:
             fechas_error.append(fecha_texto)
@@ -706,37 +627,55 @@ def main():
 
         time.sleep(0.5)
 
-    # No modificar el XML si no hay fechas válidas.
     if not fechas_actualizables:
         print("\nACTUALIZACIÓN CANCELADA")
         print("No se recibieron fechas válidas.")
         print("El XML anterior permanece intacto.")
         return
 
-    # Quitar duplicados por fecha y hora.
+    # =================================================
+    # DEDUPLICAR SIN PERDER LOS PROGRAMAS DE MADRUGADA
+    # =================================================
+
+    # Se prefiere el registro obtenido al consultar su propio día.
     unicos = {}
 
     for programa in todos:
         clave = programa["inicio"]
 
-        if clave not in unicos:
+        anterior = unicos.get(clave)
+
+        if anterior is None:
+            unicos[clave] = programa
+            continue
+
+        if programa["fecha_consulta"] == programa["inicio"].date():
             unicos[clave] = programa
 
-    programas = sorted(
+    todos_calculo = sorted(
         unicos.values(),
-        key=lambda p: p["inicio"],
+        key=lambda p: p["inicio"]
     )
 
-    # Conservar únicamente los programas de fechas objetivo
-    # que fueron consultadas y verificadas correctamente.
-    programas = [
-        p for p in programas
+    # No se filtran aquí los programas de madrugada.
+    # Se necesitan para calcular los finales de los programas
+    # del día anterior.
+
+    programas_nuevos = [
+        p for p in todos_calculo
         if p["inicio"].date() in fechas_actualizables
+        and medianoche <= p["inicio"] < limite
     ]
+
+    print("\nProgramas disponibles para calcular:", len(todos_calculo))
+    print("Programas dentro del período:", len(programas_nuevos))
 
     root = cargar_xml()
 
-    # Obtener los horarios antiguos que se conservarán.
+    # =================================================
+    # CONSERVAR LOS DÍAS QUE NO SE ACTUALIZARON
+    # =================================================
+
     inicios_conservados = []
 
     for nodo in root.findall("programme"):
@@ -751,50 +690,44 @@ def main():
         if inicio.date() not in fechas_actualizables:
             inicios_conservados.append(inicio)
 
-    inicios_nuevos = [
-        programa["inicio"]
-        for programa in programas
+    inicios_calculo = [
+        p["inicio"] for p in todos_calculo
     ]
+
+    # =================================================
+    # CREAR PROGRAMAS Y CALCULAR SU FINAL
+    # =================================================
 
     nuevos_nodos = []
     sin_final = 0
 
-    # Calcular la hora final usando el siguiente programa.
-    for programa in programas:
+    for programa in programas_nuevos:
         inicio = programa["inicio"]
 
-        if inicio < medianoche or inicio >= limite:
-            continue
-
         siguientes_nuevos = [
-            valor
-            for valor in inicios_nuevos
+            valor for valor in inicios_calculo
             if valor > inicio
         ]
 
         final_nuevo = (
             min(siguientes_nuevos)
-            if siguientes_nuevos
-            else None
+            if siguientes_nuevos else None
         )
 
         siguientes_conservados = [
-            valor
-            for valor in inicios_conservados
+            valor for valor in inicios_conservados
             if valor > inicio
         ]
 
         final_conservado = (
             min(siguientes_conservados)
-            if siguientes_conservados
-            else None
+            if siguientes_conservados else None
         )
 
         candidatos = [
-            valor
-            for valor in (
+            valor for valor in (
                 final_nuevo,
-                final_conservado,
+                final_conservado
             )
             if valor is not None
         ]
@@ -805,10 +738,7 @@ def main():
 
         final = min(candidatos)
 
-        nodo = crear_nodo_programa(
-            programa,
-            final,
-        )
+        nodo = crear_nodo_programa(programa, final)
 
         if nodo is not None:
             nuevos_nodos.append(nodo)
@@ -818,7 +748,10 @@ def main():
         print("El XML anterior permanece intacto.")
         return
 
-    # Eliminar los registros antiguos de las fechas verificadas.
+    # =================================================
+    # REEMPLAZAR SOLAMENTE LOS DÍAS ACTUALIZADOS
+    # =================================================
+
     eliminados = 0
 
     for nodo in list(root.findall("programme")):
@@ -834,13 +767,15 @@ def main():
             root.remove(nodo)
             eliminados += 1
 
-    # Insertar programación nueva.
     for nodo in nuevos_nodos:
         root.append(nodo)
 
     actualizar_canal(root)
 
-    # Ordenar cronológicamente.
+    # =================================================
+    # ORDENAR Y GUARDAR
+    # =================================================
+
     nodos = root.findall("programme")
 
     for nodo in nodos:
@@ -850,14 +785,13 @@ def main():
         nodos,
         key=lambda p: (
             p.get("start", ""),
-            p.get("channel", ""),
-        ),
+            p.get("channel", "")
+        )
     ):
         root.append(nodo)
 
     ET.indent(root, space="    ")
 
-    # Guardar de forma segura.
     temporal = ARCHIVO.with_suffix(
         ARCHIVO.suffix + ".tmp"
     )
@@ -865,20 +799,20 @@ def main():
     ET.ElementTree(root).write(
         temporal,
         encoding="utf-8",
-        xml_declaration=True,
+        xml_declaration=True
     )
 
     temporal.replace(ARCHIVO)
 
-    # Resumen.
+    # =================================================
+    # RESUMEN
+    # =================================================
+
     print("\n" + "=" * 60)
     print("EXTRACCIÓN TERMINADA")
     print("=" * 60)
 
-    print(
-        "Fechas actualizadas:",
-        len(fechas_actualizables),
-    )
+    print("Fechas actualizadas:", len(fechas_actualizables))
 
     for fecha in sorted(fechas_actualizables):
         print("Actualizada:", fecha)
@@ -894,13 +828,9 @@ def main():
         print("Error:", fecha)
 
     print("Programas nuevos:", len(nuevos_nodos))
-    print("Registros reemplazados:", eliminados)
+    print("Registros antiguos reemplazados:", eliminados)
     print("Programas sin hora final:", sin_final)
-    print(
-        "Programas acumulados:",
-        len(root.findall("programme")),
-    )
-
+    print("Programas acumulados:", len(root.findall("programme")))
     print("Archivo:", ARCHIVO)
     print("Canal:", CANAL)
     print("Zona horaria: -0500")
