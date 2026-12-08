@@ -57,9 +57,16 @@ def obtener_fechas():
 
 
 def formato_xmltv(fecha, hora):
+    """
+    Formato XMLTV:
+    YYYYMMDDHHMMSS + espacio + zona horaria
+    Ejemplo: 20261201010100 -0500
+    """
+
     return (
         fecha.strftime("%Y%m%d")
         + hora
+        + "00 "
         + ZONA_HORARIA
     )
 
@@ -87,7 +94,9 @@ def consultar_mitv(fecha, sesion):
         respuesta.raise_for_status()
 
         if not respuesta.text.strip():
-            raise ValueError("Mi.tv devolvió una respuesta vacía.")
+            raise ValueError(
+                "Mi.tv devolvió una respuesta vacía."
+            )
 
         return respuesta.text
 
@@ -290,7 +299,7 @@ def extraer_programas(html, fecha):
 
 
 # =========================================================
-# CREAR ESTRUCTURA XML DESDE CERO
+# CREAR XML DESDE CERO
 # =========================================================
 
 def crear_xml():
@@ -331,7 +340,7 @@ def crear_xml():
 
 
 # =========================================================
-# CONVERTIR PROGRAMAS A XMLTV
+# AGREGAR PROGRAMAS AL XML
 # =========================================================
 
 def agregar_programas(raiz, todos_los_programas):
@@ -344,7 +353,7 @@ def agregar_programas(raiz, todos_los_programas):
             todos_los_programas[fecha]
         )
 
-    # Orden cronológico incluyendo el cambio de día
+    # Orden cronológico
     programas.sort(
         key=lambda p: (
             p["fecha"],
@@ -352,7 +361,7 @@ def agregar_programas(raiz, todos_los_programas):
         )
     )
 
-    # Evitar inicios duplicados
+    # Eliminar duplicados
     unicos = []
     vistos = set()
 
@@ -369,7 +378,10 @@ def agregar_programas(raiz, todos_los_programas):
             minuto
         )
 
-        clave = (inicio, programa["titulo"])
+        clave = (
+            inicio,
+            programa["titulo"]
+        )
 
         if clave in vistos:
             continue
@@ -380,7 +392,7 @@ def agregar_programas(raiz, todos_los_programas):
 
         unicos.append(programa)
 
-    # Crear los elementos XML
+    # Crear elementos XMLTV
     for indice, programa in enumerate(unicos):
 
         inicio = programa["inicio"]
@@ -389,11 +401,10 @@ def agregar_programas(raiz, todos_los_programas):
             "start": formato_xmltv(
                 inicio.date(),
                 inicio.strftime("%H%M")
-            ),
-            "channel": CANAL_ID
+            )
         }
 
-        # El siguiente programa determina el final
+        # Hora de finalización: siguiente programa
         if indice + 1 < len(unicos):
 
             siguiente = unicos[indice + 1]
@@ -405,6 +416,9 @@ def agregar_programas(raiz, todos_los_programas):
                     fin.date(),
                     fin.strftime("%H%M")
                 )
+
+        # Channel después de start y stop
+        atributos["channel"] = CANAL_ID
 
         elemento = ET.SubElement(
             raiz,
@@ -432,7 +446,7 @@ def agregar_programas(raiz, todos_los_programas):
 
 
 # =========================================================
-# GUARDAR XML
+# GUARDAR Y VALIDAR XML
 # =========================================================
 
 def guardar_xml(raiz):
@@ -454,13 +468,26 @@ def guardar_xml(raiz):
         xml_declaration=True
     )
 
-    # Comprobar que el archivo generado sea XML válido
-    ET.parse(temporal)
+    # Comprobar XML válido
+    comprobacion = ET.parse(temporal)
+    raiz_comprobada = comprobacion.getroot()
+
+    cantidad = len(
+        raiz_comprobada.findall("programme")
+    )
+
+    if cantidad == 0:
+        temporal.unlink(missing_ok=True)
+
+        raise RuntimeError(
+            "El XML no contiene programas."
+        )
 
     temporal.replace(ARCHIVO_XML)
 
     print()
-    print(f"XML creado correctamente: {ARCHIVO_XML}")
+    print(f"XML creado: {ARCHIVO_XML}")
+    print(f"Programas escritos: {cantidad}")
 
 
 # =========================================================
@@ -481,25 +508,29 @@ def main():
     sesion = requests.Session()
     sesion.headers.update(HEADERS)
 
-    # Consultar todas las fechas
-    for fecha in fechas:
+    try:
 
-        html = consultar_mitv(
-            fecha,
-            sesion
-        )
+        # Consultar las ocho fechas
+        for fecha in fechas:
 
-        programas = extraer_programas(
-            html,
-            fecha
-        )
+            html = consultar_mitv(
+                fecha,
+                sesion
+            )
 
-        todos_los_programas[fecha] = programas
+            programas = extraer_programas(
+                html,
+                fecha
+            )
 
-    sesion.close()
+            todos_los_programas[fecha] = programas
 
-    # Verificar que estén las ocho fechas
+    finally:
+        sesion.close()
+
+    # Verificar las ocho fechas
     if len(todos_los_programas) != DIAS_BUSQUEDA:
+
         raise RuntimeError(
             "No se consiguieron todas las fechas. "
             "No se creará el XML."
@@ -523,13 +554,10 @@ def main():
 
     print()
     print("=" * 60)
-    print("PROCESO FINALIZADO CORRECTAMENTE")
+    print("PROCESO FINALIZADO")
     print(f"Fechas consultadas: {len(fechas)}")
     print(f"Total de programas: {total}")
-    print(
-        f"Periodo: {FECHA_INICIAL} "
-        f"al {fechas[-1]}"
-    )
+    print(f"Periodo: {fechas[0]} al {fechas[-1]}")
     print("=" * 60)
 
 
