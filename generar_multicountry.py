@@ -6,7 +6,6 @@ import xml.etree.ElementTree as ET
 from bs4 import BeautifulSoup
 from datetime import date, datetime, timedelta
 from pathlib import Path
-from urllib.parse import urljoin
 
 
 # =========================================================
@@ -26,16 +25,22 @@ LOGO = (
     "Special:FilePath/2025_Disney_Channel_logo.svg"
 )
 
-URL_BASE = "https://mi.tv/co/async/channel/disney-multicountry"
+URL_BASE = (
+    "https://mi.tv/co/async/channel/"
+    "disney-multicountry"
+)
 
-ZONA_XMLTV = "-0500"
+ZONA_HORARIA = "-0500"
 
 HEADERS = {
     "User-Agent": (
         "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
         "AppleWebKit/537.36 Chrome/120.0 Safari/537.36"
     ),
-    "Referer": "https://mi.tv/co/canales/disney-multicountry",
+    "Referer": (
+        "https://mi.tv/co/canales/"
+        "disney-multicountry"
+    ),
     "X-Requested-With": "XMLHttpRequest",
 }
 
@@ -44,7 +49,7 @@ HEADERS = {
 # FECHAS
 # =========================================================
 
-def fechas_a_consultar():
+def obtener_fechas():
     return [
         FECHA_INICIAL + timedelta(days=i)
         for i in range(DIAS_BUSQUEDA)
@@ -52,90 +57,122 @@ def fechas_a_consultar():
 
 
 def formato_xmltv(fecha, hora):
-    return fecha.strftime("%Y%m%d") + hora + ZONA_XMLTV
+    return (
+        fecha.strftime("%Y%m%d")
+        + hora
+        + ZONA_HORARIA
+    )
 
 
 # =========================================================
 # CONSULTAR MI.TV
 # =========================================================
 
-def consultar_mitv(fecha):
-    url = f"{URL_BASE}/{fecha.isoformat()}/-300"
+def consultar_mitv(fecha, sesion):
 
-    print(f"Consultando Mi.tv: {fecha}")
+    url = (
+        f"{URL_BASE}/"
+        f"{fecha.isoformat()}/-300"
+    )
+
+    print()
+    print(f"Consultando: {fecha}")
 
     try:
-        respuesta = requests.get(
+        respuesta = sesion.get(
             url,
-            headers=HEADERS,
-            timeout=30
+            timeout=40
         )
 
         respuesta.raise_for_status()
 
         if not respuesta.text.strip():
-            print("Respuesta vacía.")
-            return None
+            raise ValueError("Mi.tv devolvió una respuesta vacía.")
 
         return respuesta.text
 
-    except requests.RequestException as error:
-        print(f"Error consultando {fecha}: {error}")
-        return None
+    except Exception as error:
+        raise RuntimeError(
+            f"No se pudo consultar Mi.tv para {fecha}: {error}"
+        )
 
 
 # =========================================================
-# EXTRAER PROGRAMAS
+# LIMPIAR TEXTOS
 # =========================================================
 
 def limpiar(texto):
+
     if not texto:
         return ""
 
-    return re.sub(r"\s+", " ", texto).strip()
+    return re.sub(
+        r"\s+",
+        " ",
+        texto
+    ).strip()
 
+
+# =========================================================
+# EXTRAER HORARIOS
+# =========================================================
 
 def extraer_hora(elemento):
+
     if elemento is None:
         return None
 
-    valor = elemento.get("datetime", "")
-    if valor:
-        coincidencia = re.search(r"(\d{1,2}):(\d{2})", valor)
-        if coincidencia:
-            return (
-                int(coincidencia.group(1)),
-                int(coincidencia.group(2))
-            )
+    valores = [
+        elemento.get("datetime", ""),
+        elemento.get("data-time", ""),
+        elemento.get_text(" ", strip=True)
+    ]
 
-    texto = limpiar(elemento.get_text(" ", strip=True))
-    coincidencia = re.search(r"(\d{1,2}):(\d{2})", texto)
+    for valor in valores:
 
-    if not coincidencia:
-        return None
+        coincidencia = re.search(
+            r"(?<!\d)(\d{1,2}):(\d{2})(?!\d)",
+            valor
+        )
 
-    hora = int(coincidencia.group(1))
-    minuto = int(coincidencia.group(2))
+        if not coincidencia:
+            continue
 
-    if hora > 23 or minuto > 59:
-        return None
+        hora = int(coincidencia.group(1))
+        minuto = int(coincidencia.group(2))
 
-    return hora, minuto
+        if 0 <= hora <= 23 and 0 <= minuto <= 59:
+            return hora, minuto
 
+    return None
+
+
+# =========================================================
+# EXTRAER PROGRAMAS DE MI.TV
+# =========================================================
 
 def extraer_programas(html, fecha):
-    soup = BeautifulSoup(html, "html.parser")
+
+    soup = BeautifulSoup(
+        html,
+        "html.parser"
+    )
 
     lista = soup.select_one("ul.broadcasts")
 
     if lista is None:
-        print(f"No se encontró la programación de {fecha}.")
-        return []
+        raise RuntimeError(
+            f"No se encontró ul.broadcasts para {fecha}. "
+            "La estructura recibida de Mi.tv puede haber cambiado."
+        )
 
     elementos = lista.select(":scope > li")
 
     if not elementos:
-        elementos = lista.select("li")
+        elementos = lista.find_all(
+            "li",
+            recursive=True
+        )
 
     programas = []
 
@@ -146,6 +183,7 @@ def extraer_programas(html, fecha):
         if "native" in clases:
             continue
 
+        # Horario
         elemento_hora = li.select_one(".time")
 
         hora = extraer_hora(elemento_hora)
@@ -153,6 +191,7 @@ def extraer_programas(html, fecha):
         if hora is None:
             continue
 
+        # Título
         elemento_titulo = (
             li.select_one("h2")
             or li.select_one("a.program-link")
@@ -162,22 +201,40 @@ def extraer_programas(html, fecha):
             continue
 
         titulo = limpiar(
-            elemento_titulo.get_text(" ", strip=True)
+            elemento_titulo.get_text(
+                " ",
+                strip=True
+            )
         )
 
         if not titulo:
             continue
 
-        subtitulo_elemento = li.select_one(".sub-title")
-        sinopsis_elemento = li.select_one(".synopsis")
+        # Subtítulo
+        elemento_subtitulo = li.select_one(".sub-title")
 
-        subtitulo = limpiar(
-            subtitulo_elemento.get_text(" ", strip=True)
-        ) if subtitulo_elemento else ""
+        subtitulo = ""
 
-        sinopsis = limpiar(
-            sinopsis_elemento.get_text(" ", strip=True)
-        ) if sinopsis_elemento else ""
+        if elemento_subtitulo:
+            subtitulo = limpiar(
+                elemento_subtitulo.get_text(
+                    " ",
+                    strip=True
+                )
+            )
+
+        # Sinopsis
+        elemento_sinopsis = li.select_one(".synopsis")
+
+        sinopsis = ""
+
+        if elemento_sinopsis:
+            sinopsis = limpiar(
+                elemento_sinopsis.get_text(
+                    " ",
+                    strip=True
+                )
+            )
 
         if subtitulo and subtitulo.lower() not in titulo.lower():
             titulo = f"{titulo} - {subtitulo}"
@@ -186,227 +243,192 @@ def extraer_programas(html, fecha):
             "fecha": fecha,
             "hora": hora,
             "titulo": titulo,
-            "sinopsis": sinopsis,
+            "sinopsis": sinopsis
         })
 
-    # Orden cronológico
-    programas.sort(key=lambda p: p["hora"])
+    # Ordenar por horario
+    programas.sort(
+        key=lambda p: p["hora"]
+    )
 
     # Eliminar duplicados
     resultado = []
     vistos = set()
 
     for programa in programas:
+
         clave = (
-            programa["fecha"],
             programa["hora"],
             programa["titulo"]
         )
 
-        if clave not in vistos:
-            vistos.add(clave)
-            resultado.append(programa)
+        if clave in vistos:
+            continue
+
+        vistos.add(clave)
+        resultado.append(programa)
+
+    if not resultado:
+        raise RuntimeError(
+            f"No se encontraron programas para {fecha}. "
+            "No se generará un XML incompleto."
+        )
 
     print(
-        f"Programas encontrados para {fecha}: "
-        f"{len(resultado)}"
+        f"Programas encontrados: {len(resultado)}"
     )
+
+    for programa in resultado:
+        hora, minuto = programa["hora"]
+
+        print(
+            f"  {hora:02d}:{minuto:02d} "
+            f"- {programa['titulo']}"
+        )
 
     return resultado
 
 
 # =========================================================
-# CARGAR XML
+# CREAR ESTRUCTURA XML DESDE CERO
 # =========================================================
 
-def cargar_xml():
-    if ARCHIVO_XML.exists():
-        try:
-            contenido = ARCHIVO_XML.read_text(
-                encoding="utf-8"
-            ).strip()
+def crear_xml():
 
-            if contenido:
-                arbol = ET.parse(ARCHIVO_XML)
-                raiz = arbol.getroot()
+    raiz = ET.Element(
+        "tv",
+        {
+            "generator-info-name": "Disney Multicountry EPG",
+            "generator-info-url": "https://mi.tv/"
+        }
+    )
 
-                if raiz.tag != "tv":
-                    raise ValueError(
-                        "El elemento principal del XML no es tv."
-                    )
+    canal = ET.SubElement(
+        raiz,
+        "channel",
+        {
+            "id": CANAL_ID
+        }
+    )
 
-                print("XML anterior cargado correctamente.")
-                return raiz
+    ET.SubElement(
+        canal,
+        "display-name",
+        {
+            "lang": "es"
+        }
+    ).text = CANAL_NOMBRE
 
-        except ET.ParseError:
-            print(
-                "XML incompleto o dañado. "
-                "Se creará uno nuevo."
-            )
-
-    raiz = ET.Element("tv", {
-        "generator-info-name": "Disney Multicountry EPG",
-        "generator-info-url": "https://mi.tv/"
-    })
+    ET.SubElement(
+        canal,
+        "icon",
+        {
+            "src": LOGO
+        }
+    )
 
     return raiz
 
 
 # =========================================================
-# CREAR CANAL
+# CONVERTIR PROGRAMAS A XMLTV
 # =========================================================
 
-def actualizar_canal(raiz):
-    for canal in raiz.findall("channel"):
-        if canal.get("id") in (
-            CANAL_ID,
-            "DCLA.multicountry"
-        ):
-            raiz.remove(canal)
+def agregar_programas(raiz, todos_los_programas):
 
-    canal = ET.SubElement(
-        raiz,
-        "channel",
-        {"id": CANAL_ID}
-    )
+    programas = []
 
-    ET.SubElement(canal, "display-name").text = CANAL_NOMBRE
-    ET.SubElement(
-        canal,
-        "icon",
-        {"src": LOGO}
-    )
+    for fecha in sorted(todos_los_programas):
 
-
-# =========================================================
-# CREAR PROGRAMA XMLTV
-# =========================================================
-
-def crear_programa(raiz, programa, siguiente=None):
-
-    fecha = programa["fecha"]
-    hora, minuto = programa["hora"]
-
-    inicio = datetime(
-        fecha.year,
-        fecha.month,
-        fecha.day,
-        hora,
-        minuto
-    )
-
-    atributos = {
-        "start": formato_xmltv(fecha, f"{hora:02d}{minuto:02d}"),
-        "channel": CANAL_ID
-    }
-
-    if siguiente is not None:
-        fecha_fin = siguiente["fecha"]
-        hora_fin, minuto_fin = siguiente["hora"]
-
-        fin = datetime(
-            fecha_fin.year,
-            fecha_fin.month,
-            fecha_fin.day,
-            hora_fin,
-            minuto_fin
+        programas.extend(
+            todos_los_programas[fecha]
         )
 
-        if fin > inicio:
-            atributos["stop"] = formato_xmltv(
-                fecha_fin,
-                f"{hora_fin:02d}{minuto_fin:02d}"
-            )
-
-    elemento = ET.SubElement(
-        raiz,
-        "programme",
-        atributos
+    # Orden cronológico incluyendo el cambio de día
+    programas.sort(
+        key=lambda p: (
+            p["fecha"],
+            p["hora"]
+        )
     )
 
-    ET.SubElement(
-        elemento,
-        "title",
-        {"lang": "es"}
-    ).text = programa["titulo"]
+    # Evitar inicios duplicados
+    unicos = []
+    vistos = set()
 
-    if programa["sinopsis"]:
+    for programa in programas:
+
+        fecha = programa["fecha"]
+        hora, minuto = programa["hora"]
+
+        inicio = datetime(
+            fecha.year,
+            fecha.month,
+            fecha.day,
+            hora,
+            minuto
+        )
+
+        clave = (inicio, programa["titulo"])
+
+        if clave in vistos:
+            continue
+
+        vistos.add(clave)
+
+        programa["inicio"] = inicio
+
+        unicos.append(programa)
+
+    # Crear los elementos XML
+    for indice, programa in enumerate(unicos):
+
+        inicio = programa["inicio"]
+
+        atributos = {
+            "start": formato_xmltv(
+                inicio.date(),
+                inicio.strftime("%H%M")
+            ),
+            "channel": CANAL_ID
+        }
+
+        # El siguiente programa determina el final
+        if indice + 1 < len(unicos):
+
+            siguiente = unicos[indice + 1]
+            fin = siguiente["inicio"]
+
+            if fin > inicio:
+
+                atributos["stop"] = formato_xmltv(
+                    fin.date(),
+                    fin.strftime("%H%M")
+                )
+
+        elemento = ET.SubElement(
+            raiz,
+            "programme",
+            atributos
+        )
+
         ET.SubElement(
             elemento,
-            "desc",
-            {"lang": "es"}
-        ).text = programa["sinopsis"]
+            "title",
+            {
+                "lang": "es"
+            }
+        ).text = programa["titulo"]
 
+        if programa["sinopsis"]:
 
-# =========================================================
-# ACTUALIZAR PROGRAMACIÓN
-# =========================================================
-
-def actualizar_xml(raiz, programas_por_fecha):
-
-    fechas = set(programas_por_fecha.keys())
-
-    # Guardar programación de fechas que no se actualizarán.
-    anteriores = []
-
-    for programa in raiz.findall("programme"):
-
-        inicio = programa.get("start", "")
-
-        if len(inicio) < 8:
-            continue
-
-        try:
-            fecha_programa = datetime.strptime(
-                inicio[:8],
-                "%Y%m%d"
-            ).date()
-        except ValueError:
-            continue
-
-        # Eliminar los programas anteriores de las fechas
-        # que se consultaron correctamente.
-        if fecha_programa in fechas:
-            raiz.remove(programa)
-        else:
-            anteriores.append(programa)
-
-    nuevos = []
-
-    for fecha in sorted(fechas):
-        programas = programas_por_fecha[fecha]
-
-        for indice, programa in enumerate(programas):
-
-            siguiente = None
-
-            if indice + 1 < len(programas):
-                siguiente = programas[indice + 1]
-
-            nuevos.append((programa, siguiente))
-
-    # Crear los programas nuevos.
-    for programa, siguiente in nuevos:
-        crear_programa(
-            raiz,
-            programa,
-            siguiente
-        )
-
-    # Ordenar toda la programación por fecha y hora.
-    programas_xml = raiz.findall("programme")
-
-    programas_xml.sort(
-        key=lambda p: p.get("start", "")
-    )
-
-    for programa in programas_xml:
-        raiz.remove(programa)
-
-    for programa in programas_xml:
-        raiz.append(programa)
-
-    print("Programación XML actualizada.")
+            ET.SubElement(
+                elemento,
+                "desc",
+                {
+                    "lang": "es"
+                }
+            ).text = programa["sinopsis"]
 
 
 # =========================================================
@@ -419,11 +441,12 @@ def guardar_xml(raiz):
 
     ET.indent(
         arbol,
-        space="  ",
-        level=0
+        space="  "
     )
 
-    temporal = ARCHIVO_XML.with_suffix(".xml.tmp")
+    temporal = ARCHIVO_XML.with_name(
+        ARCHIVO_XML.name + ".tmp"
+    )
 
     arbol.write(
         temporal,
@@ -431,9 +454,13 @@ def guardar_xml(raiz):
         xml_declaration=True
     )
 
+    # Comprobar que el archivo generado sea XML válido
+    ET.parse(temporal)
+
     temporal.replace(ARCHIVO_XML)
 
-    print(f"Archivo guardado: {ARCHIVO_XML}")
+    print()
+    print(f"XML creado correctamente: {ARCHIVO_XML}")
 
 
 # =========================================================
@@ -442,69 +469,68 @@ def guardar_xml(raiz):
 
 def main():
 
-    print("=" * 55)
+    print("=" * 60)
     print("DISNEY MULTICOUNTRY")
-    print("ACTUALIZACIÓN DEL 1 AL 8 DE DICIEMBRE DE 2026")
-    print("=" * 55)
+    print("CREACIÓN DEL XML DESDE CERO")
+    print("=" * 60)
 
-    raiz = cargar_xml()
+    fechas = obtener_fechas()
 
-    programas_por_fecha = {}
+    todos_los_programas = {}
 
-    for fecha in fechas_a_consultar():
+    sesion = requests.Session()
+    sesion.headers.update(HEADERS)
 
-        html = consultar_mitv(fecha)
+    # Consultar todas las fechas
+    for fecha in fechas:
 
-        if html is None:
-            print(
-                f"No se actualizará {fecha}: "
-                "falló la consulta."
-            )
-            continue
+        html = consultar_mitv(
+            fecha,
+            sesion
+        )
 
         programas = extraer_programas(
             html,
             fecha
         )
 
-        if not programas:
-            print(
-                f"No se actualizará {fecha}: "
-                "no se encontraron programas."
-            )
-            continue
+        todos_los_programas[fecha] = programas
 
-        programas_por_fecha[fecha] = programas
+    sesion.close()
 
-    if not programas_por_fecha:
-        print(
-            "No se encontró programación válida. "
-            "El XML no será modificado."
+    # Verificar que estén las ocho fechas
+    if len(todos_los_programas) != DIAS_BUSQUEDA:
+        raise RuntimeError(
+            "No se consiguieron todas las fechas. "
+            "No se creará el XML."
         )
-        return
 
-    actualizar_canal(raiz)
+    # Crear XML nuevo
+    raiz = crear_xml()
 
-    actualizar_xml(
+    agregar_programas(
         raiz,
-        programas_por_fecha
+        todos_los_programas
     )
 
     guardar_xml(raiz)
 
-    print("=" * 55)
-    print("PROCESO FINALIZADO")
-    print(
-        f"Fechas actualizadas: "
-        f"{len(programas_por_fecha)} de {DIAS_BUSQUEDA}"
+    # Resumen
+    total = sum(
+        len(programas)
+        for programas in todos_los_programas.values()
     )
 
-    for fecha, programas in sorted(
-        programas_por_fecha.items()
-    ):
-        print(f"{fecha}: {len(programas)} programas")
-
-    print("=" * 55)
+    print()
+    print("=" * 60)
+    print("PROCESO FINALIZADO CORRECTAMENTE")
+    print(f"Fechas consultadas: {len(fechas)}")
+    print(f"Total de programas: {total}")
+    print(
+        f"Periodo: {FECHA_INICIAL} "
+        f"al {fechas[-1]}"
+    )
+    print("=" * 60)
 
 
 if __name__ == "__main__":
