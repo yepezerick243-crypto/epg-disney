@@ -14,13 +14,23 @@ from bs4 import BeautifulSoup
 # CONFIGURACIÓN
 # =========================
 
-URL = "https://mi.tv/co/async/channel/disney-multicountry/-300"
+BASE_URL = "https://mi.tv/co/canales/disney-multicountry"
 
 CHANNEL_ID = "DisneyChannel.mx"
 CHANNEL_NAME = "Disney Channel"
 
-OUTPUT_FILE = "guide.xml"
+# Usar el XML que ya existe en el repositorio
+OUTPUT_FILE = Path("disney_multicountry.xml")
+
 TIMEZONE = ZoneInfo("America/Guayaquil")
+
+# Hoy + los próximos 7 días = 8 días
+DAYS_TO_FETCH = 8
+
+# mi.tv organiza la programación aproximadamente desde las 5 a. m.
+# Los horarios anteriores a las 5 a. m. se asignan al día siguiente
+# de la página consultada.
+DAY_START_HOUR = 5
 
 logging.basicConfig(
     level=logging.INFO,
@@ -32,7 +42,10 @@ logging.basicConfig(
 # DESCARGAR PROGRAMACIÓN
 # =========================
 
-def download_page():
+def download_page(day):
+    date_text = day.strftime("%Y-%m-%d")
+    url = f"{BASE_URL}/{date_text}"
+
     headers = {
         "User-Agent": (
             "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
@@ -42,8 +55,10 @@ def download_page():
         "Referer": "https://mi.tv/co/",
     }
 
+    logging.info("Descargando programación: %s", date_text)
+
     response = requests.get(
-        URL,
+        url,
         headers=headers,
         timeout=40
     )
@@ -51,7 +66,9 @@ def download_page():
     response.raise_for_status()
 
     if not response.text.strip():
-        raise RuntimeError("mi.tv devolvió una página vacía")
+        raise RuntimeError(
+            f"mi.tv devolvió una página vacía para {date_text}"
+        )
 
     return response.text
 
@@ -92,10 +109,38 @@ def parse_time(text):
 
 
 # =========================
+# SEPARAR TÍTULO Y DESCRIPCIÓN
+# =========================
+
+def split_program_content(content):
+    title_match = re.split(
+        r"\s+(?=Temporada\s+\d+|Episodio\s+\d+)",
+        content,
+        maxsplit=1,
+        flags=re.IGNORECASE
+    )
+
+    if len(title_match) > 1:
+        title = title_match[0]
+        description = title_match[1]
+    else:
+        parts = content.split(" - ", 1)
+
+        if len(parts) > 1:
+            title = parts[0]
+            description = parts[1]
+        else:
+            title = content
+            description = ""
+
+    return clean_text(title), clean_text(description)
+
+
+# =========================
 # EXTRAER PROGRAMAS
 # =========================
 
-def extract_programs(html):
+def extract_programs(html, page_date):
     soup = BeautifulSoup(html, "html.parser")
 
     found = []
@@ -110,7 +155,6 @@ def extract_programs(html):
             continue
 
         hour, minute, position = parsed_time
-
         content = clean_text(text[position:])
 
         if not content:
@@ -123,111 +167,180 @@ def extract_programs(html):
 
         seen.add(key)
 
-        # Separar el nombre del programa
-        title_match = re.split(
-            r"\s+(?=Temporada\s+\d+|Episodio\s+\d+)",
-            content,
-            maxsplit=1,
-            flags=re.IGNORECASE
+        title, description = split_program_content(content)
+
+        # Los programas de madrugada pertenecen al día siguiente
+        # de la página consultada.
+        program_date = page_date
+
+        if hour < DAY_START_HOUR:
+            program_date += timedelta(days=1)
+
+        start_local = datetime(
+            program_date.year,
+            program_date.month,
+            program_date.day,
+            hour,
+            minute,
+            tzinfo=TIMEZONE
         )
-
-        if len(title_match) > 1:
-            title = title_match[0]
-            description = title_match[1]
-        else:
-            # Alternativa si no aparece temporada
-            parts = content.split(" - ", 1)
-
-            if len(parts) > 1:
-                title = parts[0]
-                description = parts[1]
-            else:
-                title = content
-                description = ""
 
         found.append({
-            "hour": hour,
-            "minute": minute,
-            "title": clean_text(title),
-            "description": clean_text(description),
+            "start": start_local,
+            "title": title,
+            "description": description,
         })
-
-    # Ordenar por horario
-    found.sort(
-        key=lambda item: (
-            item["hour"],
-            item["minute"]
-        )
-    )
 
     if not found:
         raise RuntimeError(
-            "No se encontraron programas en la página de mi.tv. "
-            "Puede haber cambiado el HTML."
+            f"No se encontraron programas para {page_date}. "
+            "Se conservará el XML anterior."
         )
+
+    found.sort(key=lambda item: item["start"])
+
+    logging.info(
+        "Programas encontrados para %s: %s",
+        page_date.strftime("%Y-%m-%d"),
+        len(found)
+    )
 
     return found
 
 
 # =========================
-# CONVERTIR A XMLTV
+# LEER XML EXISTENTE
 # =========================
 
-def create_xml(programs):
-    root = ET.Element("tv")
+def load_existing_xml():
+    if not OUTPUT_FILE.exists():
+        logging.warning(
+            "No existe %s. Se creará el archivo.",
+            OUTPUT_FILE
+        )
 
-    root.set("source-info-name", "mi.tv")
-    root.set("source-info-url", "https://mi.tv")
+        root = ET.Element("tv")
+        root.set("source-info-name", "mi.tv")
+        root.set("source-info-url", "https://mi.tv")
 
-    channel = ET.SubElement(
-        root,
-        "channel",
-        id=CHANNEL_ID
+        return ET.ElementTree(root)
+
+    logging.info("Usando XML existente: %s", OUTPUT_FILE)
+
+    tree = ET.parse(OUTPUT_FILE)
+    root = tree.getroot()
+
+    # Asegurar que el canal exista
+    channel = root.find(
+        f"./channel[@id='{CHANNEL_ID}']"
     )
 
-    ET.SubElement(
-        channel,
-        "display-name"
-    ).text = CHANNEL_NAME
+    if channel is None:
+        channel = ET.SubElement(
+            root,
+            "channel",
+            id=CHANNEL_ID
+        )
 
-    today = datetime.now(TIMEZONE).date()
+        ET.SubElement(
+            channel,
+            "display-name"
+        ).text = CHANNEL_NAME
 
-    starts = []
-    current_date = today
-    previous_minutes = None
+    return tree
+
+
+# =========================
+# LEER FECHA XMLTV
+# =========================
+
+def parse_xmltv_datetime(value):
+    try:
+        parsed = datetime.strptime(
+            value.strip(),
+            "%Y%m%d%H%M%S %z"
+        )
+
+        return parsed.astimezone(TIMEZONE)
+
+    except (ValueError, AttributeError):
+        return None
+
+
+# =========================
+# ACTUALIZAR XML EXISTENTE
+# =========================
+
+def update_xml(programs, today):
+    tree = load_existing_xml()
+    root = tree.getroot()
+
+    end_date = today + timedelta(days=DAYS_TO_FETCH - 1)
+
+    now = datetime.now(TIMEZONE)
+
+    # Eliminar únicamente los programas que vamos a actualizar:
+    # desde hoy hasta el día 8, sin borrar programas pasados.
+    #
+    # Se conservan:
+    # - Todas las fechas anteriores a hoy.
+    # - Los programas de hoy que ya terminaron.
+    # - Los programas futuros que estén fuera de la ventana.
+    #
+    # Se reemplazan:
+    # - Los programas futuros de hoy.
+    # - Los programas de los próximos 7 días.
+
+    for element in list(root.findall("programme")):
+        if element.get("channel") != CHANNEL_ID:
+            continue
+
+        start_text = element.get("start", "")
+        start = parse_xmltv_datetime(start_text)
+
+        if start is None:
+            continue
+
+        program_date = start.date()
+
+        if today <= program_date <= end_date:
+            # No borrar programas que ya pasaron.
+            if start >= now:
+                root.remove(element)
+
+    # Ordenar y evitar duplicados por fecha/hora.
+    unique_programs = {}
 
     for program in programs:
-        minutes = (
-            program["hour"] * 60
-            + program["minute"]
-        )
+        start = program["start"]
 
-        # Si el horario vuelve a una hora anterior,
-        # corresponde al día siguiente.
-        if (
-            previous_minutes is not None
-            and minutes < previous_minutes
-        ):
-            current_date += timedelta(days=1)
+        if start.date() < today:
+            continue
 
-        start_local = datetime(
-            current_date.year,
-            current_date.month,
-            current_date.day,
-            program["hour"],
-            program["minute"],
-            tzinfo=TIMEZONE
-        )
+        if start.date() > end_date:
+            continue
 
-        starts.append(start_local)
+        # No volver a agregar horarios de hoy que ya pasaron.
+        # Se mantienen los que estaban guardados en el XML.
+        if start.date() == today and start < now:
+            continue
 
-        previous_minutes = minutes
+        key = start.strftime("%Y%m%d%H%M%S %z")
 
-    for index, program in enumerate(programs):
-        start = starts[index]
+        if key not in unique_programs:
+            unique_programs[key] = program
 
-        if index + 1 < len(starts):
-            stop = starts[index + 1]
+    ordered_programs = sorted(
+        unique_programs.values(),
+        key=lambda item: item["start"]
+    )
+
+    # Crear los nuevos elementos XMLTV.
+    for index, program in enumerate(ordered_programs):
+        start = program["start"]
+
+        if index + 1 < len(ordered_programs):
+            stop = ordered_programs[index + 1]["start"]
         else:
             stop = start + timedelta(minutes=30)
 
@@ -255,11 +368,31 @@ def create_xml(programs):
                 lang="es"
             ).text = program["description"]
 
-    tree = ET.ElementTree(root)
-    ET.indent(tree, space="  ")
+    # Ordenar todos los programas del XML por fecha y hora.
+    programmes = root.findall("programme")
 
-    # Guardar primero en un archivo temporal
-    temp_file = OUTPUT_FILE + ".tmp"
+    def sort_key(element):
+        parsed = parse_xmltv_datetime(
+            element.get("start", "")
+        )
+
+        if parsed is None:
+            return datetime.min.replace(tzinfo=TIMEZONE)
+
+        return parsed
+
+    programmes.sort(key=sort_key)
+
+    for element in programmes:
+        root.remove(element)
+
+    for element in programmes:
+        root.append(element)
+
+    # Guardar temporalmente y validar antes de reemplazar.
+    temp_file = OUTPUT_FILE.with_suffix(".xml.tmp")
+
+    ET.indent(tree, space="  ")
 
     tree.write(
         temp_file,
@@ -267,15 +400,26 @@ def create_xml(programs):
         xml_declaration=True
     )
 
-    # Validar que el XML pueda abrirse
+    # Comprobar que el XML temporal sea válido.
     ET.parse(temp_file)
 
-    # Reemplazar el archivo anterior solo si es válido
-    Path(temp_file).replace(OUTPUT_FILE)
+    # Reemplazar el XML existente solo después de validar.
+    temp_file.replace(OUTPUT_FILE)
 
     logging.info(
-        "XMLTV generado correctamente: %s programas",
-        len(programs)
+        "XML actualizado correctamente: %s",
+        OUTPUT_FILE
+    )
+
+    logging.info(
+        "Ventana actualizada: %s hasta %s",
+        today.strftime("%Y-%m-%d"),
+        end_date.strftime("%Y-%m-%d")
+    )
+
+    logging.info(
+        "Programas nuevos agregados: %s",
+        len(ordered_programs)
     )
 
 
@@ -284,23 +428,32 @@ def create_xml(programs):
 # =========================
 
 def main():
-    logging.info("Descargando programación de mi.tv...")
+    today = datetime.now(TIMEZONE).date()
 
-    html = download_page()
+    logging.info("Actualizando EPG Disney Channel...")
+    logging.info("Fecha de hoy: %s", today)
+    logging.info("Se buscarán 8 días.")
 
-    logging.info("Extrayendo programas...")
+    all_programs = []
 
-    programs = extract_programs(html)
+    # Consultar hoy y los próximos 7 días.
+    for offset in range(DAYS_TO_FETCH):
+        page_date = today + timedelta(days=offset)
 
-    for program in programs:
-        logging.info(
-            "%02d:%02d - %s",
-            program["hour"],
-            program["minute"],
-            program["title"]
+        html = download_page(page_date)
+
+        programs = extract_programs(
+            html,
+            page_date
         )
 
-    create_xml(programs)
+        all_programs.extend(programs)
+
+    # Actualizar el XML existente sin borrar el historial.
+    update_xml(
+        all_programs,
+        today
+    )
 
 
 if __name__ == "__main__":
